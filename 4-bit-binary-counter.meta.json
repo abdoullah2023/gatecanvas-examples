@@ -1,0 +1,17 @@
+{
+  "id": "4-bit-binary-counter",
+  "title": "4-Bit Binary Counter",
+  "description": "Explore a 4-bit asynchronous binary up counter built from four T flip-flops. Enable counting with the toggle switch and watch the four LEDs represent values from 0 to 15 as the 1 Hz clock pulses. Each inverted Q output clocks the next stage, dividing the frequency by two. The counter wraps from 1111 to 0000. Use Reset State to return all bits to zero.",
+  "category": "Memory",
+  "difficulty": "intermediate",
+  "tags": [
+    "binary-counter",
+    "counter",
+    "t-flip-flop",
+    "sequential-logic",
+    "clock",
+    "frequency-divider",
+    "ripple-counter"
+  ],
+  "published": true
+}

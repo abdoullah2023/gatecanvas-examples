@@ -2,7 +2,7 @@
   "format": "digital-logic-simulator-project",
   "version": 4,
   "name": "p1",
-  "savedAt": "2026-11-25T23:07:00.680Z",
+  "savedAt": "2026-11-28T09:31:36.602Z",
   "circuit": {
     "components": [
       {
@@ -1786,6 +1786,73 @@
             "bitWidth": 1
           }
         }
+      },
+      {
+        "id": "INPUT-847",
+        "name": "INPUT",
+        "pos": {
+          "x": -1.943525262928807,
+          "y": -14.608833741790125
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 64,
+              "useBusMode": true
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": true,
+            "valueBits": [
+              false
+            ]
+          }
+        }
+      },
+      {
+        "id": "OUTPUT-848",
+        "name": "OUTPUT",
+        "pos": {
+          "x": -0.7148167937692281,
+          "y": -14.608833741790125
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-value": {
+              "maxExpandedTerminals": 64,
+              "useBusMode": true
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": true
+          }
+        }
       }
     ],
     "simulationSemantics": "strict",
@@ -2178,9 +2245,18 @@
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-845",
         "endTerminalId": "JUNCTION-846"
+      },
+      {
+        "id": "wire268",
+        "startComponentIndex": 48,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 47,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_OUTPUT-848-input",
+        "endTerminalId": "Terminal_INPUT-847-output"
       }
     ],
-    "nextComponentId": 847,
+    "nextComponentId": 849,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
