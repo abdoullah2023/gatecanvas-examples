@@ -2,7 +2,7 @@
   "format": "digital-logic-simulator-project",
   "version": 4,
   "name": "4-Bit Ripple Carry Adder",
-  "savedAt": "2026-11-19T19:04:43.771Z",
+  "savedAt": "2026-11-28T19:20:18.282Z",
   "circuit": {
     "components": [
       {
@@ -10,7 +10,7 @@
         "name": "RADIX_CONVERTER",
         "pos": {
           "x": -5.377832438048591,
-          "y": 5.899987141593577
+          "y": 5.880869494534754
         },
         "groupName": null,
         "geometry": {
@@ -37,7 +37,8 @@
             "useBusMode": true,
             "showBinary": false,
             "showDecimal": true,
-            "showHexadecimal": false
+            "showHexadecimal": false,
+            "showFormatLabels": true
           }
         }
       },
@@ -46,7 +47,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -4.413356400573053,
-          "y": 5.899987141593577
+          "y": 5.880869494534754
         },
         "groupName": null,
         "geometry": {
@@ -70,7 +71,7 @@
         "name": "RADIX_CONVERTER",
         "pos": {
           "x": -5.377832438048591,
-          "y": 4.342612097328296
+          "y": 4.3234944502694725
         },
         "groupName": null,
         "geometry": {
@@ -97,7 +98,8 @@
             "useBusMode": true,
             "showBinary": false,
             "showDecimal": true,
-            "showHexadecimal": false
+            "showHexadecimal": false,
+            "showFormatLabels": true
           }
         }
       },
@@ -106,7 +108,7 @@
         "name": "INPUT",
         "pos": {
           "x": -5.37783243804859,
-          "y": 5.299987141593579
+          "y": 5.280869494534756
         },
         "groupName": null,
         "geometry": {
@@ -144,7 +146,7 @@
         "name": "INPUT",
         "pos": {
           "x": -5.377832438048592,
-          "y": 3.742612097328294
+          "y": 3.723494450269471
         },
         "groupName": null,
         "geometry": {
@@ -182,7 +184,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -3.0715800832025963,
-          "y": 3.8183696730858685
+          "y": 3.7992520260270455
         },
         "groupName": null,
         "geometry": {
@@ -206,7 +208,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -4.413356400573053,
-          "y": 4.342612097328296
+          "y": 4.3234944502694725
         },
         "groupName": null,
         "geometry": {
@@ -230,7 +232,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -4.413356400573053,
-          "y": 5.299987141593576
+          "y": 5.280869494534753
         },
         "groupName": null,
         "geometry": {
@@ -254,7 +256,7 @@
         "name": "SPLITTER",
         "pos": {
           "x": -4.106660068593533,
-          "y": 3.742612097328294
+          "y": 3.723494450269471
         },
         "groupName": null,
         "geometry": {
@@ -278,7 +280,9 @@
           "state": {
             "bitWidth": 4,
             "terminalSpacing": null,
-            "centerInput": true
+            "centerInput": true,
+            "flipX": false,
+            "flipY": false
           }
         }
       },
@@ -287,7 +291,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.7968091882232478,
-          "y": 5.224229565836001
+          "y": 5.205111918777178
         },
         "groupName": null,
         "geometry": {
@@ -311,7 +315,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.711271792862753,
-          "y": 5.37574471735115
+          "y": 5.356627070292327
         },
         "groupName": null,
         "geometry": {
@@ -335,7 +339,7 @@
         "name": "SPLITTER",
         "pos": {
           "x": -4.106660068593533,
-          "y": 5.299987141593576
+          "y": 5.280869494534753
         },
         "groupName": null,
         "geometry": {
@@ -359,7 +363,9 @@
           "state": {
             "bitWidth": 4,
             "terminalSpacing": null,
-            "centerInput": true
+            "centerInput": true,
+            "flipX": false,
+            "flipY": false
           }
         }
       },
@@ -368,7 +374,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.127233026770195,
-          "y": 3.9698848246010208
+          "y": 3.950767177542195
         },
         "groupName": null,
         "geometry": {
@@ -433,7 +439,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.2680561057504325,
-          "y": 3.969884824601017
+          "y": 3.950767177542194
         },
         "groupName": null,
         "geometry": {
@@ -526,7 +532,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.986409947789958,
-          "y": 4.939024574748654
+          "y": 4.958142221807465
         },
         "groupName": null,
         "geometry": {
@@ -550,7 +556,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.127233026770195,
-          "y": 5.527259868866302
+          "y": 5.508142221807477
         },
         "groupName": null,
         "geometry": {
@@ -574,7 +580,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.882346583583742,
-          "y": 5.072714414320849
+          "y": 5.053596767262026
         },
         "groupName": null,
         "geometry": {
@@ -598,7 +604,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -4.413356400573053,
-          "y": 3.742612097328294
+          "y": 3.723494450269471
         },
         "groupName": null,
         "geometry": {
@@ -622,7 +628,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -3.1571174785630913,
-          "y": 3.66685452157072
+          "y": 3.6477368745118968
         },
         "groupName": null,
         "geometry": {
@@ -674,7 +680,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.986409947789958,
-          "y": 3.3816495304833722
+          "y": 3.4007671775421837
         },
         "groupName": null,
         "geometry": {
@@ -698,7 +704,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -3.2426548739235863,
-          "y": 3.5153393700555675
+          "y": 3.4962217229967445
         },
         "groupName": null,
         "geometry": {
@@ -722,7 +728,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.268056105750432,
-          "y": 3.3816495304833722
+          "y": 3.4007671775421837
         },
         "groupName": null,
         "geometry": {
@@ -746,7 +752,7 @@
         "name": "AND_GATE",
         "pos": {
           "x": 1.0544131311902782,
-          "y": 3.9698848246010208
+          "y": 3.9507671775421946
         },
         "groupName": null,
         "geometry": {
@@ -787,7 +793,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": 3.3816495304833722
+          "y": 3.4007671775421837
         },
         "groupName": null,
         "geometry": {
@@ -811,7 +817,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": 3.6757671775421947
+          "y": 3.67576717754218
         },
         "groupName": null,
         "geometry": {
@@ -915,7 +921,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": 5.527259868866302
+          "y": 5.508142221807477
         },
         "groupName": null,
         "geometry": {
@@ -939,7 +945,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": 4.264002471659843
+          "y": 4.225767177542192
         },
         "groupName": null,
         "geometry": {
@@ -963,7 +969,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": 4.939024574748657
+          "y": 4.958142221807469
         },
         "groupName": null,
         "geometry": {
@@ -1011,7 +1017,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.1272330267701953,
-          "y": 2.04633896271271
+          "y": 2.0272213156538843
         },
         "groupName": null,
         "geometry": {
@@ -1035,7 +1041,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.9864099477899584,
-          "y": 1.458103668595058
+          "y": 1.4772213156538694
         },
         "groupName": null,
         "geometry": {
@@ -1141,7 +1147,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.1272330267701953,
-          "y": 0.4889639184474248
+          "y": 0.46984627138859913
         },
         "groupName": null,
         "geometry": {
@@ -1189,7 +1195,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": 2.04633896271271
+          "y": 2.0272213156538843
         },
         "groupName": null,
         "geometry": {
@@ -1213,7 +1219,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": 0.7830815655062509
+          "y": 0.744846271388599
         },
         "groupName": null,
         "geometry": {
@@ -1237,7 +1243,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": 1.4581036685950615
+          "y": 1.477221315653873
         },
         "groupName": null,
         "geometry": {
@@ -1261,7 +1267,7 @@
         "name": "AND_GATE",
         "pos": {
           "x": 1.0544131311902778,
-          "y": 0.4889639184474248
+          "y": 0.4698462713885987
         },
         "groupName": null,
         "geometry": {
@@ -1408,7 +1414,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.9864099477899584,
-          "y": -0.09927137567022015
+          "y": -0.08015372861140868
         },
         "groupName": null,
         "geometry": {
@@ -1432,7 +1438,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": -0.09927137567022015
+          "y": -0.08015372861140868
         },
         "groupName": null,
         "geometry": {
@@ -1480,7 +1486,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -3.0715800832025963,
-          "y": -0.09927137567022015
+          "y": -0.08015372861140868
         },
         "groupName": null,
         "geometry": {
@@ -1504,7 +1510,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.711271792862753,
-          "y": 2.04633896271271
+          "y": 2.0272213156538843
         },
         "groupName": null,
         "geometry": {
@@ -1552,7 +1558,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": 0.19484627138860233
+          "y": 0.19484627138858768
         },
         "groupName": null,
         "geometry": {
@@ -1826,7 +1832,9 @@
           "state": {
             "bitWidth": 4,
             "terminalSpacing": null,
-            "centerInput": true
+            "centerInput": true,
+            "flipX": false,
+            "flipY": false
           }
         }
       },
@@ -1900,7 +1908,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.127233026770195,
-          "y": -1.4345819434408895
+          "y": -1.4536995904997152
         },
         "groupName": null,
         "geometry": {
@@ -1924,7 +1932,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.7968091882232478,
-          "y": -1.4345819434408895
+          "y": -1.4536995904997152
         },
         "groupName": null,
         "geometry": {
@@ -1972,7 +1980,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": -1.4345819434408895
+          "y": -1.4536995904997152
         },
         "groupName": null,
         "geometry": {
@@ -2087,7 +2095,8 @@
             "useBusMode": true,
             "showBinary": false,
             "showDecimal": true,
-            "showHexadecimal": false
+            "showHexadecimal": false,
+            "showFormatLabels": true
           }
         }
       },
@@ -2122,7 +2131,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.986409947789958,
-          "y": -2.0228172375585416
+          "y": -2.00369959049973
         },
         "groupName": null,
         "geometry": {
@@ -2170,7 +2179,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": -2.6978393406473486
+          "y": -2.7360746347650005
         },
         "groupName": null,
         "geometry": {
@@ -2194,7 +2203,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": -2.0228172375585416
+          "y": -2.00369959049973
         },
         "groupName": null,
         "geometry": {
@@ -2218,7 +2227,7 @@
         "name": "AND_GATE",
         "pos": {
           "x": 1.0544131311902787,
-          "y": -2.9919569877061747
+          "y": -3.011074634765001
         },
         "groupName": null,
         "geometry": {
@@ -2300,7 +2309,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.127233026770195,
-          "y": -2.9919569877061747
+          "y": -3.0110746347650004
         },
         "groupName": null,
         "geometry": {
@@ -2348,7 +2357,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": -3.2860746347650007
+          "y": -3.2860746347650154
         },
         "groupName": null,
         "geometry": {
@@ -2372,7 +2381,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -3.1571174785630913,
-          "y": -3.5801922818238268
+          "y": -3.5610746347650153
         },
         "groupName": null,
         "geometry": {
@@ -2396,7 +2405,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.986409947789958,
-          "y": -3.5801922818238268
+          "y": -3.5610746347650153
         },
         "groupName": null,
         "geometry": {
@@ -2461,7 +2470,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": -3.5801922818238268
+          "y": -3.5610746347650153
         },
         "groupName": null,
         "geometry": {
@@ -2537,7 +2546,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.1272330267701953,
-          "y": -4.915502849594489
+          "y": -4.934620496653315
         },
         "groupName": null,
         "geometry": {
@@ -2602,7 +2611,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.882346583583742,
-          "y": -4.915502849594489
+          "y": -4.934620496653315
         },
         "groupName": null,
         "geometry": {
@@ -2667,7 +2676,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": -4.915502849594489
+          "y": -4.934620496653315
         },
         "groupName": null,
         "geometry": {
@@ -2763,7 +2772,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.9864099477899584,
-          "y": -5.503738143712141
+          "y": -5.48462049665333
         },
         "groupName": null,
         "geometry": {
@@ -2787,7 +2796,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": -5.503738143712141
+          "y": -5.48462049665333
         },
         "groupName": null,
         "geometry": {
@@ -2811,7 +2820,7 @@
         "name": "AND_GATE",
         "pos": {
           "x": 1.0544131311902778,
-          "y": -6.472877893859774
+          "y": -6.4919955409186
         },
         "groupName": null,
         "geometry": {
@@ -2852,7 +2861,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": -6.178760246800948
+          "y": -6.2169955409185995
         },
         "groupName": null,
         "geometry": {
@@ -2958,7 +2967,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -2.1272330267701953,
-          "y": -6.472877893859774
+          "y": -6.4919955409186
         },
         "groupName": null,
         "geometry": {
@@ -3006,7 +3015,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -3.2426548739235863,
-          "y": -7.061113187977412
+          "y": -7.041995540918601
         },
         "groupName": null,
         "geometry": {
@@ -3030,7 +3039,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -1.9864099477899584,
-          "y": -7.061113187977412
+          "y": -7.041995540918601
         },
         "groupName": null,
         "geometry": {
@@ -3054,7 +3063,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.32058686880972154,
-          "y": -7.061113187977412
+          "y": -7.041995540918601
         },
         "groupName": null,
         "geometry": {
@@ -3078,7 +3087,7 @@
         "name": "JUNCTION",
         "pos": {
           "x": -0.07644355764466759,
-          "y": -6.7669955409186
+          "y": -6.766995540918614
         },
         "groupName": null,
         "geometry": {
@@ -3234,7 +3243,7 @@
         "name": "TEXT",
         "pos": {
           "x": -6.39418255043757,
-          "y": 5.299987141593579
+          "y": 5.280869494534756
         },
         "groupName": null,
         "geometry": {
@@ -3262,7 +3271,7 @@
         "name": "TEXT",
         "pos": {
           "x": -6.39418255043757,
-          "y": 3.742612097328294
+          "y": 3.723494450269471
         },
         "groupName": null,
         "geometry": {
@@ -4470,7 +4479,6 @@
         "endTerminalId": "JUNCTION-520"
       }
     ],
-    "guides": [],
     "nextComponentId": 530,
     "selectedComponentIds": [],
     "componentState": {
@@ -4482,9 +4490,9 @@
   },
   "workspace": {
     "center": {
-      "x": 1.3085513884866642,
-      "y": 0.5551767297279284
+      "x": -0.22434431973784025,
+      "y": 2.6203744455052544
     },
-    "zoom": 0.860707976425056
+    "zoom": 0.9999999999999913
   }
 }

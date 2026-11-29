@@ -2,7 +2,7 @@
   "format": "digital-logic-simulator-project",
   "version": 4,
   "name": "4-Bit Binary Counter",
-  "savedAt": "2026-11-28T10:38:08.692Z",
+  "savedAt": "2026-11-28T23:12:41.342Z",
   "circuit": {
     "components": [
       {
@@ -94,7 +94,8 @@
           "state": {
             "bitWidth": 1,
             "useBusMode": false,
-            "isOn": true
+            "isOn": true,
+            "valueTextSize": 150
           }
         }
       },
@@ -134,8 +135,8 @@
           "state": {
             "initialState": 0,
             "clockEdge": "rising",
-            "storedValue": 1,
-            "previousClockValue": 0
+            "storedValue": 0,
+            "previousClockValue": 1
           }
         }
       },
@@ -214,8 +215,8 @@
           "state": {
             "initialState": 0,
             "clockEdge": "rising",
-            "storedValue": 0,
-            "previousClockValue": 0
+            "storedValue": 1,
+            "previousClockValue": 1
           }
         }
       },
@@ -295,7 +296,7 @@
             "initialState": 0,
             "clockEdge": "rising",
             "storedValue": 0,
-            "previousClockValue": 1
+            "previousClockValue": 0
           }
         }
       },
@@ -374,7 +375,7 @@
           "state": {
             "initialState": 0,
             "clockEdge": "rising",
-            "storedValue": 0,
+            "storedValue": 1,
             "previousClockValue": 1
           }
         }
@@ -428,7 +429,7 @@
         "groupName": "group_1795861351316",
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -456,7 +457,7 @@
         "groupName": "group_1795861351316",
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -484,7 +485,7 @@
         "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -512,7 +513,7 @@
         "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -1176,9 +1177,19 @@
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
-      "lockedGroups": [],
+      "lockedGroups": [
+        {
+          "id": 1,
+          "componentIds": [
+            "TEXT-29",
+            "TEXT-30",
+            "TEXT-32",
+            "TEXT-31"
+          ]
+        }
+      ],
       "nextHiddenGroupId": 1,
-      "nextLockedGroupId": 1
+      "nextLockedGroupId": 2
     }
   },
   "workspace": {
