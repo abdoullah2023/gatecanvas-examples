@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "SR Latch (NOR Gates)",
-  "savedAt": "2026-11-21T20:43:58.807Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -637,5 +635,25 @@
       "y": 0.42491836419122353
     },
     "zoom": 1.0798870460608012
+  },
+  "meta": {
+    "id": "sr-latch",
+    "title": "SR Latch (NOR Gates)",
+    "description": "Build a 1-bit memory cell with two cross-coupled NOR gates. Toggle Set (S) and Reset (R), observe Q and Q BAR, and test how the latch holds its previous state when both inputs are low. Avoid setting S and R high together.",
+    "category": "Memory",
+    "difficulty": "beginner",
+    "tags": [
+      "sr-latch",
+      "memory",
+      "sequential-logic",
+      "nor",
+      "set",
+      "reset",
+      "feedback"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-21T20:43:58.807Z"
   }
 }

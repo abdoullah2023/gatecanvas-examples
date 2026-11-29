@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "Full Subtractor Using Logic Gates",
-  "savedAt": "2026-11-20T20:52:20.769Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -1269,5 +1267,29 @@
       "y": 2.1014053435468383
     },
     "zoom": 1.1291847735529157
+  },
+  "meta": {
+    "id": "full-subtractor-logic-gates",
+    "title": "Full Subtractor Using Logic Gates",
+    "description": "Subtract B and Borrow In (Bin) from one-bit input A using XOR, NOT, AND, and OR gates. Toggle A, B, and Bin; the Difference and Borrow Out LEDs show the result.",
+    "category": "Arithmetic",
+    "difficulty": "beginner",
+    "tags": [
+      "subtraction",
+      "binary",
+      "logic-gates",
+      "borrow",
+      "xor",
+      "and",
+      "not",
+      "full-subtractor",
+      "borrow-in",
+      "or",
+      "1-bit"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-20T20:52:20.769Z"
   }
 }

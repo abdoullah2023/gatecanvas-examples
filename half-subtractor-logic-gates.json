@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "Half Subtractor Using Logic Gates",
-  "savedAt": "2026-11-20T20:23:07.105Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -627,5 +625,27 @@
       "y": 0.046734599132105974
     },
     "zoom": 1.1037425305918687
+  },
+  "meta": {
+    "id": "half-subtractor-logic-gates",
+    "title": "Half Subtractor Using Logic Gates",
+    "description": "Subtract two 1-bit inputs A and B using XOR, NOT, and AND gates. Toggle the switches to see Difference (A XOR B) and Borrow Out (NOT A AND B) on separate LEDs.",
+    "category": "Arithmetic",
+    "difficulty": "beginner",
+    "tags": [
+      "subtraction",
+      "binary",
+      "logic-gates",
+      "borrow",
+      "xor",
+      "and",
+      "not",
+      "half-subtractor",
+      "1-bit"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-20T20:23:07.105Z"
   }
 }

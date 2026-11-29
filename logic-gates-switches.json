@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "logic-gates-switches.project",
-  "savedAt": "2026-11-19T12:50:54.991Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -3385,5 +3383,29 @@
       "y": -5.191732197349359
     },
     "zoom": 0.7408182206817177
+  },
+  "meta": {
+    "id": "logic-gates-switches",
+    "title": "7 Logic Gates Using Switches",
+    "description": "Build all seven basic logic gates—NOT, AND, OR, NAND, NOR, XOR, and XNOR—using only Analog SPDT switches. Toggle the inputs and explore how switching circuits implement Boolean logic without built-in logic gates.",
+    "category": "Logic Gates",
+    "difficulty": "beginner",
+    "tags": [
+      "logic gates",
+      "switches",
+      "spdt",
+      "boolean logic",
+      "not",
+      "and",
+      "or",
+      "nand",
+      "nor",
+      "xor",
+      "xnor"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-19T12:50:54.991Z"
   }
 }

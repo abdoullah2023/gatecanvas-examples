@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "Half Adder",
-  "savedAt": "2026-11-23T06:06:26.526Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -440,5 +438,21 @@
       "y": 0.22845373713174394
     },
     "zoom": 2.117000016612674
+  },
+  "meta": {
+    "id": "half-adder",
+    "title": "Half Adder",
+    "description": "Add two one-bit inputs. Toggle A and B and watch the XOR gate produce the sum and the AND gate produce the carry.",
+    "category": "Arithmetic",
+    "difficulty": "beginner",
+    "tags": [
+      "addition",
+      "xor",
+      "and"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-23T06:06:26.526Z"
   }
 }

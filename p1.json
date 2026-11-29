@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "p1",
-  "savedAt": "2026-11-29T18:36:06.755Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -1132,5 +1130,16 @@
       "y": 0.30438080985438914
     },
     "zoom": 1.2390407842655342
+  },
+  "meta": {
+    "id": "f42decdc-085e-4263-89ae-db9c8bf53eb0",
+    "title": "p1",
+    "description": "",
+    "author": "",
+    "category": null,
+    "difficulty": null,
+    "tags": [],
+    "createdAt": null,
+    "updatedAt": "2026-11-29T18:36:06.755Z"
   }
 }

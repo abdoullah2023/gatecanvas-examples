@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "4-Bit Adder / Subtractor Using Logic Gates",
-  "savedAt": "2026-11-21T04:35:05.782Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -3027,5 +3025,30 @@
       "y": -0.8068132346027709
     },
     "zoom": 1.349858807576003
+  },
+  "meta": {
+    "id": "adder-subtractor-4bit-logic-gates",
+    "title": "4-Bit Adder / Subtractor Using Logic Gates",
+    "description": "Add and subtract two 4-bit unsigned binary inputs using a mode switch and four Full Adder subcircuits built from XOR, AND and OR logic gates. Mode 0 adds A+B; Mode 1 computes A-B using two's complement. Toggle A0-A3, B0-B3 and Mode to observe S0-S3 and Cout. In subtraction mode, Cout=1 indicates no borrow. No built-in Adder/Subtractor is used.",
+    "category": "Arithmetic",
+    "difficulty": "intermediate",
+    "tags": [
+      "4-bit",
+      "addition",
+      "subtraction",
+      "adder-subtractor",
+      "twos-complement",
+      "full-adder",
+      "xor",
+      "and",
+      "or",
+      "not",
+      "ripple-carry",
+      "logic-gates"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-21T04:35:05.782Z"
   }
 }

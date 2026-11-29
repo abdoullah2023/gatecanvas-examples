@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "D-latch",
-  "savedAt": "2026-11-22T04:58:18.850Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -910,5 +908,24 @@
       "y": 2.014993171725527
     },
     "zoom": 1.3498588075759999
+  },
+  "meta": {
+    "id": "d-latch",
+    "title": "Gated D Latch (NAND Gates)",
+    "description": "Explore a 1-bit memory circuit built from four NAND gates and an inverter. Flip the data switch and watch the output LEDs. Q follows the data input while the clock is high and holds its last value while the clock is low. The second LED shows the complementary output.",
+    "category": "Memory",
+    "difficulty": "beginner",
+    "tags": [
+      "d-latch",
+      "memory",
+      "sequential-logic",
+      "nand",
+      "clock",
+      "feedback"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-22T04:58:18.850Z"
   }
 }

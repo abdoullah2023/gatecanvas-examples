@@ -1,8 +1,6 @@
 {
   "format": "digital-logic-simulator-project",
-  "version": 4,
-  "name": "full-adder.project",
-  "savedAt": "2026-11-20T22:27:17.076Z",
+  "version": 5,
   "circuit": {
     "components": [
       {
@@ -1187,5 +1185,24 @@
       "y": 0.5495934767183416
     },
     "zoom": 2.1170000166126703
+  },
+  "meta": {
+    "id": "full-adder",
+    "title": "Full Adder",
+    "description": "Add three one-bit inputs: A, B, and Carry In. Toggle the inputs and watch the XOR gates calculate the sum while the AND and OR gates generate the carry output.",
+    "category": "Arithmetic",
+    "difficulty": "beginner",
+    "tags": [
+      "addition",
+      "full-adder",
+      "xor",
+      "and",
+      "or",
+      "carry"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-20T22:27:17.076Z"
   }
 }
