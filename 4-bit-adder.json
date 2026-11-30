@@ -3197,7 +3197,7 @@
             "bottom": false
           },
           "state": {
-            "text": "4-Bit Ripple Carry Adder",
+            "text": "4-Bit Adder",
             "fontSize": 0.5,
             "color": "#e9e9e9",
             "bold": true,
@@ -3226,7 +3226,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Four cascaded full adders",
+            "text": "Four Cascaded Full Adders",
             "fontSize": 0.2,
             "color": "#a9c0d7",
             "bold": false,
@@ -3255,7 +3255,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Change the two 4-bit inputs and observe Sum and Cout.",
+            "text": "Change inputs A and B to observe the sum and carry-out.",
             "fontSize": 0.2,
             "color": "#bdae98",
             "bold": false,
@@ -4495,8 +4495,8 @@
   },
   "meta": {
     "id": "4-bit-ripple-carry-adder",
-    "title": "4-Bit Ripple Carry Adder",
-    "description": "Four cascaded full adders add two 4-bit inputs and show the sum and carry-out. The initial carry is tied low.",
+    "title": "4-Bit Adder",
+    "description": "Adds two 4-bit binary numbers using four cascaded full adders. The initial carry is tied low, and the final carry-out indicates an unsigned sum greater than 15.",
     "category": "Arithmetic",
     "difficulty": "intermediate",
     "tags": [
