@@ -3,7 +3,7 @@
   "version": 5,
   "meta": {
     "id": "full-adder",
-    "title": "Full Adder",
+    "title": "Full-adder",
     "description": "Add three one-bit inputs: A, B, and Carry In. Toggle the inputs and watch the XOR gates calculate the sum while the AND and OR gates generate the carry output.",
     "category": "Arithmetic",
     "difficulty": "beginner",
@@ -18,7 +18,7 @@
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-11-30T03:17:18.547Z"
+    "updatedAt": "2026-11-30T03:22:36.659Z"
   },
   "circuit": {
     "components": [
@@ -1205,9 +1205,9 @@
   },
   "workspace": {
     "center": {
-      "x": -0.27963924412195074,
-      "y": 0.5495934767183416
+      "x": -1.9753966954486122,
+      "y": 0.42338251402102706
     },
-    "zoom": 2.1170000166126703
+    "zoom": 1.1618342427282806
   }
 }
