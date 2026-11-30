@@ -1,0 +1,868 @@
+{
+  "format": "digital-logic-simulator-project",
+  "version": 5,
+  "meta": {
+    "id": "1-bit-binary-comparator-using-logic-gates",
+    "title": "1-Bit Binary Comparator Using Logic Gates",
+    "description": "Compare two 1-bit inputs A and B using only NOT, AND, and XNOR logic gates. Toggle the switches and observe three LEDs showing A > B, A = B, and A < B.",
+    "category": "Arithmetic",
+    "difficulty": "beginner",
+    "tags": [
+      "comparator",
+      "logic-gates",
+      "1-bit",
+      "binary",
+      "xnor",
+      "and",
+      "not",
+      "magnitude"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-30T20:01:05.457Z"
+  },
+  "circuit": {
+    "components": [
+      {
+        "id": "TOGGLE_SWITCH-23",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -16.17273646438739,
+          "y": 1.8714663264184244
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "attachedLabel": {
+            "text": "A",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": false
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-25",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -13.446896872497577,
+          "y": 1.8714663264184244
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "AND_GATE-26",
+        "name": "AND_GATE",
+        "pos": {
+          "x": -12.50636509438281,
+          "y": 1.596466326418425
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "INVERTER_GATE-28",
+        "name": "INVERTER_GATE",
+        "pos": {
+          "x": -14.572316668442486,
+          "y": 1.3214663264184245
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 0.8,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 1,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "LED-29",
+        "name": "LED",
+        "pos": {
+          "x": -10.95636509438281,
+          "y": 1.596466326418425
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "attachedLabel": {
+            "text": "A > B",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-31",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -13.446896872497577,
+          "y": 0.5964663264184256
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "XNOR_GATE-32",
+        "name": "XNOR_GATE",
+        "pos": {
+          "x": -12.50636509438281,
+          "y": 0.3214663264184243
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "LED-34",
+        "name": "LED",
+        "pos": {
+          "x": -10.95636509438281,
+          "y": 0.3214663264184243
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "attachedLabel": {
+            "text": "A = B",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-35",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -13.446896872497577,
+          "y": 0.046466326418423964
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "INVERTER_GATE-36",
+        "name": "INVERTER_GATE",
+        "pos": {
+          "x": -14.572316668442486,
+          "y": -0.6785336735815756
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 0.8,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 1,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "AND_GATE-37",
+        "name": "AND_GATE",
+        "pos": {
+          "x": -12.50636509438281,
+          "y": -0.9535336735815759
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "LED-38",
+        "name": "LED",
+        "pos": {
+          "x": -10.95636509438281,
+          "y": -0.9535336735815759
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "attachedLabel": {
+            "text": "A < B",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "TOGGLE_SWITCH-40",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -16.17273646438739,
+          "y": -1.2285336735815764
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "attachedLabel": {
+            "text": "B",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": false
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-43",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -13.446896872497577,
+          "y": -1.2285336735815764
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "TEXT-44",
+        "name": "TEXT",
+        "pos": {
+          "x": -13.564550779385101,
+          "y": 3.8039663264184247
+        },
+        "groupName": "group_1796068801811",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "1-Bit Binary Comparator Using Logic Gates",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-45",
+        "name": "TEXT",
+        "pos": {
+          "x": -13.564550779385101,
+          "y": 3.2864663264184246
+        },
+        "groupName": "group_1796068801811",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "Three outputs compare two one-bit values",
+            "fontSize": 0.2,
+            "color": "#a9c0d7",
+            "bold": false,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-46",
+        "name": "TEXT",
+        "pos": {
+          "x": -13.564550779385101,
+          "y": -3.1435336735815764
+        },
+        "groupName": "group_1796068824139",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "Toggle A and B to see which comparison is true.",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true
+          }
+        }
+      },
+      {
+        "id": "TEXT-47",
+        "name": "TEXT",
+        "pos": {
+          "x": -13.564550779385101,
+          "y": -3.501785602971039
+        },
+        "groupName": "group_1796068824139",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "Greater = A ∧ ¬B   •   Equal = ¬(A ⊕ B)   •   Less = ¬A ∧ B",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-54",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -15.697736464387392,
+          "y": 1.8714663264184244
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-57",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -15.697736464387392,
+          "y": -1.2285336735815764
+        },
+        "groupName": "group_1796068794545",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      }
+    ],
+    "simulationSemantics": "strict",
+    "pixelArtworks": [],
+    "subcircuitDefinitions": [],
+    "wires": [
+      {
+        "id": "wire12",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 1,
+        "startTerminalId": "Terminal_INVERTER_GATE-28-output-1-1",
+        "endTerminalId": "Terminal_AND_GATE-26-input-2-1"
+      },
+      {
+        "id": "wire13",
+        "startComponentIndex": 9,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 10,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INVERTER_GATE-36-output-1-1",
+        "endTerminalId": "Terminal_AND_GATE-37-input-1-1"
+      },
+      {
+        "id": "wire14",
+        "startComponentIndex": 2,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 4,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_AND_GATE-26-output-1-1",
+        "endTerminalId": "Terminal_LED-29-input-1-1"
+      },
+      {
+        "id": "wire15",
+        "startComponentIndex": 6,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 7,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_XNOR_GATE-32-output-1-1",
+        "endTerminalId": "Terminal_LED-34-input-1-1"
+      },
+      {
+        "id": "wire16",
+        "startComponentIndex": 10,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 11,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_AND_GATE-37-output-1-1",
+        "endTerminalId": "Terminal_LED-38-input-1-1"
+      },
+      {
+        "id": "wire17",
+        "startComponentIndex": 6,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 8,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_XNOR_GATE-32-input-2-1",
+        "endTerminalId": "JUNCTION-35"
+      },
+      {
+        "id": "wire19",
+        "startComponentIndex": 13,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 10,
+        "endTerminalIndex": 1,
+        "startTerminalId": "JUNCTION-43",
+        "endTerminalId": "Terminal_AND_GATE-37-input-2-1"
+      },
+      {
+        "id": "wire20",
+        "startComponentIndex": 8,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 13,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-35",
+        "endTerminalId": "JUNCTION-43"
+      },
+      {
+        "id": "wire21",
+        "startComponentIndex": 6,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 5,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_XNOR_GATE-32-input-1-1",
+        "endTerminalId": "JUNCTION-31"
+      },
+      {
+        "id": "wire23",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-25",
+        "endTerminalId": "Terminal_AND_GATE-26-input-1-1"
+      },
+      {
+        "id": "wire24",
+        "startComponentIndex": 5,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 1,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-31",
+        "endTerminalId": "JUNCTION-25"
+      },
+      {
+        "id": "wire34",
+        "startComponentIndex": 0,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 18,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-23-output-1-1",
+        "endTerminalId": "JUNCTION-54"
+      },
+      {
+        "id": "wire35",
+        "startComponentIndex": 18,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 1,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-54",
+        "endTerminalId": "JUNCTION-25"
+      },
+      {
+        "id": "wire36",
+        "startComponentIndex": 9,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 18,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INVERTER_GATE-36-input-1-1",
+        "endTerminalId": "JUNCTION-54"
+      },
+      {
+        "id": "wire39",
+        "startComponentIndex": 13,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 19,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-43",
+        "endTerminalId": "JUNCTION-57"
+      },
+      {
+        "id": "wire40",
+        "startComponentIndex": 19,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 12,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-57",
+        "endTerminalId": "Terminal_TOGGLE_SWITCH-40-output-1-1"
+      },
+      {
+        "id": "wire41",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 19,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INVERTER_GATE-28-input-1-1",
+        "endTerminalId": "JUNCTION-57"
+      }
+    ],
+    "nextComponentId": 59,
+    "selectedComponentIds": [],
+    "componentState": {
+      "hiddenGroups": [],
+      "lockedGroups": [],
+      "nextHiddenGroupId": 1,
+      "nextLockedGroupId": 1
+    }
+  },
+  "workspace": {
+    "center": {
+      "x": -13.986955645897678,
+      "y": 0.4035912320644393
+    },
+    "zoom": 1.1100957204455475
+  }
+}
