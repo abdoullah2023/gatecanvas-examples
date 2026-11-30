@@ -1,6 +1,25 @@
 {
   "format": "digital-logic-simulator-project",
   "version": 5,
+  "meta": {
+    "id": "4-bit-ripple-carry-adder",
+    "title": "4-Bit Adder",
+    "description": "Adds two 4-bit binary numbers using four cascaded full adders. The initial carry is tied low, and the final carry-out indicates an unsigned sum greater than 15.",
+    "category": "Arithmetic",
+    "difficulty": "intermediate",
+    "tags": [
+      "addition",
+      "binary",
+      "full-adder",
+      "ripple-carry",
+      "arithmetic",
+      "4-bit"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-30T17:52:16.405Z"
+  },
   "circuit": {
     "components": [
       {
@@ -110,33 +129,6 @@
         },
         "groupName": null,
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 64,
-              "useBusMode": true
-            }
-          },
-          "state": {
-            "bitWidth": 4,
-            "useBusMode": true,
-            "valueBits": [
-              false,
-              false,
-              false,
-              false
-            ]
-          },
           "attachedLabel": {
             "text": "A",
             "prefixNumber": null,
@@ -149,18 +141,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "INPUT-410",
-        "name": "INPUT",
-        "pos": {
-          "x": -5.377832438048592,
-          "y": 3.723494450269471
-        },
-        "groupName": null,
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -187,7 +168,18 @@
               false,
               false
             ]
-          },
+          }
+        }
+      },
+      {
+        "id": "INPUT-410",
+        "name": "INPUT",
+        "pos": {
+          "x": -5.377832438048592,
+          "y": 3.723494450269471
+        },
+        "groupName": null,
+        "geometry": {
           "attachedLabel": {
             "text": "B",
             "prefixNumber": null,
@@ -200,6 +192,33 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 64,
+              "useBusMode": true
+            }
+          },
+          "state": {
+            "bitWidth": 4,
+            "useBusMode": true,
+            "valueBits": [
+              false,
+              false,
+              false,
+              false
+            ]
           }
         }
       },
@@ -2077,6 +2096,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "Cout",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -2091,19 +2123,6 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
-          "attachedLabel": {
-            "text": "Cout",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "right",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -3140,6 +3159,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "Sum",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -3160,19 +3192,6 @@
           "state": {
             "bitWidth": 4,
             "useBusMode": true
-          },
-          "attachedLabel": {
-            "text": "Sum",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "right",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -3183,7 +3202,7 @@
           "x": 0.19652346592670167,
           "y": 7.375220779472171
         },
-        "groupName": null,
+        "groupName": "group_1796061106623",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3210,9 +3229,9 @@
         "name": "TEXT",
         "pos": {
           "x": 0.19652346592670167,
-          "y": 6.845220779472171
+          "y": 6.857720779472171
         },
-        "groupName": null,
+        "groupName": "group_1796061106623",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3239,9 +3258,9 @@
         "name": "TEXT",
         "pos": {
           "x": 0.19652346592670167,
-          "y": -7.7869955409186
+          "y": -7.7969955409186005
         },
-        "groupName": null,
+        "groupName": "group_1796061101414",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3270,7 +3289,7 @@
           "x": 0.19652346592670167,
           "y": -8.1269955409186
         },
-        "groupName": null,
+        "groupName": "group_1796061101414",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -4488,28 +4507,9 @@
   },
   "workspace": {
     "center": {
-      "x": 0.327138700301704,
-      "y": -0.2821373807232149
+      "x": -5.517825009875504,
+      "y": -1.5517247456561218
     },
-    "zoom": 0.7148163753497038
-  },
-  "meta": {
-    "id": "4-bit-ripple-carry-adder",
-    "title": "4-Bit Adder",
-    "description": "Adds two 4-bit binary numbers using four cascaded full adders. The initial carry is tied low, and the final carry-out indicates an unsigned sum greater than 15.",
-    "category": "Arithmetic",
-    "difficulty": "intermediate",
-    "tags": [
-      "addition",
-      "binary",
-      "full-adder",
-      "ripple-carry",
-      "arithmetic",
-      "4-bit"
-    ],
-    "published": true,
-    "author": "",
-    "createdAt": null,
-    "updatedAt": "2026-11-28T19:20:18.282Z"
+    "zoom": 0.6152481559427364
   }
 }
