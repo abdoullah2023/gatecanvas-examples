@@ -1,6 +1,33 @@
 {
   "format": "digital-logic-simulator-project",
   "version": 5,
+  "meta": {
+    "id": "4-bit-adder-subtractor",
+    "title": "4-Bit Adder / Subtractor Using Logic Gates",
+    "description": "Add and subtract two 4-bit unsigned binary inputs using a mode switch and four Full Adder subcircuits built from XOR, AND and OR logic gates. Mode 0 adds A+B; Mode 1 computes A-B using two's complement. Toggle A0-A3, B0-B3 and Mode to observe S0-S3 and Cout. In subtraction mode, Cout=1 indicates no borrow. No built-in Adder/Subtractor is used.",
+    "category": "Arithmetic",
+    "difficulty": "intermediate",
+    "tags": [
+      "4-bit",
+      "addition",
+      "subtraction",
+      "adder-subtractor",
+      "twos-complement",
+      "full-adder",
+      "xor",
+      "and",
+      "or",
+      "not",
+      "ripple-carry",
+      "logic-gates"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-30T23:22:46.207Z",
+    "fileName": "4-bit-adder-subtractor",
+    "autoFileName": false
+  },
   "circuit": {
     "components": [
       {
@@ -12,6 +39,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "B3",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -34,19 +74,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "B3",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -83,6 +110,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "A3",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -105,19 +145,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "A3",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -212,6 +239,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "B2",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -234,19 +274,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "B2",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -283,6 +310,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "A2",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -305,19 +345,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "A2",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -416,22 +443,6 @@
         },
         "groupName": null,
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 90,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalSide": "right",
-          "state": {
-            "color": "#edc500",
-            "glowEnabled": true
-          },
           "attachedLabel": {
             "text": "Cout",
             "prefixNumber": null,
@@ -444,6 +455,22 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalSide": "right",
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
           }
         }
       },
@@ -486,7 +513,19 @@
           },
           "state": {
             "definitionId": "subcircuit-1795213934890-3",
-            "runtimeState": []
+            "runtimeState": [
+              {
+                "id": "INPUT-116",
+                "name": "INPUT",
+                "configuration": 3011077277,
+                "state": {
+                  "valueBits": [
+                    true
+                  ]
+                },
+                "transient": null
+              }
+            ]
           }
         }
       },
@@ -540,6 +579,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "B1",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -562,19 +614,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "B1",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -611,6 +650,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "A1",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -633,19 +685,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "A1",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -658,22 +697,6 @@
         },
         "groupName": null,
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalSide": "top",
-          "state": {
-            "color": "#edc500",
-            "glowEnabled": true
-          },
           "attachedLabel": {
             "text": "S2",
             "prefixNumber": null,
@@ -686,18 +709,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "LED-307",
-        "name": "LED",
-        "pos": {
-          "x": -3.6408843209244193,
-          "y": -2.7171024601922626
-        },
-        "groupName": null,
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -713,7 +725,18 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
+          }
+        }
+      },
+      {
+        "id": "LED-307",
+        "name": "LED",
+        "pos": {
+          "x": -3.6408843209244193,
+          "y": -2.7171024601922626
+        },
+        "groupName": null,
+        "geometry": {
           "attachedLabel": {
             "text": "S3",
             "prefixNumber": null,
@@ -726,6 +749,22 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalSide": "top",
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
           }
         }
       },
@@ -845,6 +884,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "S1",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -860,19 +912,6 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
-          "attachedLabel": {
-            "text": "S1",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "right",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -885,6 +924,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "B0",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -907,19 +959,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": true
-          },
-          "attachedLabel": {
-            "text": "B0",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -932,6 +971,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "S0",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -947,19 +999,6 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
-          "attachedLabel": {
-            "text": "S0",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "right",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -1020,6 +1059,19 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "A0",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -1042,19 +1094,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": true
-          },
-          "attachedLabel": {
-            "text": "A0",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -1067,9 +1106,22 @@
         },
         "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "Mode",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
-          "rotation": 270,
+          "rotation": 3,
           "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
@@ -1089,19 +1141,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "Mode",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -2845,7 +2884,6 @@
         "endTerminalId": "Terminal_LED-297-input-1-1"
       }
     ],
-    "guides": [],
     "nextComponentId": 330,
     "selectedComponentIds": [],
     "componentState": {
@@ -2857,34 +2895,9 @@
   },
   "workspace": {
     "center": {
-      "x": -1.3250153269247817,
-      "y": 0.038491386670534665
+      "x": 0.015831805434741848,
+      "y": -0.38587724543944374
     },
-    "zoom": 1.3299184065156018
-  },
-  "meta": {
-    "id": "4-bit-adder-subtractor",
-    "title": "4-Bit Adder / Subtractor Using Logic Gates",
-    "description": "Add and subtract two 4-bit unsigned binary inputs using a mode switch and four Full Adder subcircuits built from XOR, AND and OR logic gates. Mode 0 adds A+B; Mode 1 computes A-B using two's complement. Toggle A0-A3, B0-B3 and Mode to observe S0-S3 and Cout. In subtraction mode, Cout=1 indicates no borrow. No built-in Adder/Subtractor is used.",
-    "category": "Arithmetic",
-    "difficulty": "intermediate",
-    "tags": [
-      "4-bit",
-      "addition",
-      "subtraction",
-      "adder-subtractor",
-      "twos-complement",
-      "full-adder",
-      "xor",
-      "and",
-      "or",
-      "not",
-      "ripple-carry",
-      "logic-gates"
-    ],
-    "published": true,
-    "author": "",
-    "createdAt": null,
-    "updatedAt": "2026-11-21T04:35:05.782Z"
+    "zoom": 1.1446713804824808
   }
 }
