@@ -1,6 +1,29 @@
 {
   "format": "digital-logic-simulator-project",
   "version": 5,
+  "meta": {
+    "id": "1-to-4-demultiplexer-2-select-bits",
+    "title": "1-to-4 Demultiplexer (2 Select Bits)",
+    "description": "Use S1 and S0 to route data input D to one of four active-high outputs.",
+    "category": "Data Routing",
+    "difficulty": "beginner",
+    "tags": [
+      "demultiplexer",
+      "demux",
+      "1-to-4",
+      "select-bits",
+      "data-routing",
+      "and",
+      "not",
+      "one-bit"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-30T20:35:39.347Z",
+    "fileName": "1-to-4-demultiplexer-2-select-bits",
+    "autoFileName": true
+  },
   "circuit": {
     "components": [
       {
@@ -12,6 +35,19 @@
         },
         "groupName": "group_1795137473959",
         "geometry": {
+          "attachedLabel": {
+            "text": "D",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -33,19 +69,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "D",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -58,28 +81,6 @@
         },
         "groupName": "group_1795137291263",
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 1,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": false,
-            "isOn": false
-          },
           "attachedLabel": {
             "text": "S0",
             "prefixNumber": null,
@@ -92,18 +93,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "TOGGLE_SWITCH-3",
-        "name": "TOGGLE_SWITCH",
-        "pos": {
-          "x": -1.68998535129302,
-          "y": -3.768574635164773
-        },
-        "groupName": "group_1795137288359",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 1,
@@ -125,7 +115,18 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
+          }
+        }
+      },
+      {
+        "id": "TOGGLE_SWITCH-3",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -1.68998535129302,
+          "y": -3.768574635164773
+        },
+        "groupName": "group_1795137288359",
+        "geometry": {
           "attachedLabel": {
             "text": "S1",
             "prefixNumber": null,
@@ -138,6 +139,28 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": false
           }
         }
       },
@@ -404,21 +427,6 @@
         },
         "groupName": "group_1795137143696",
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "color": "#edc500",
-            "glowEnabled": true
-          },
           "attachedLabel": {
             "text": "Y0",
             "prefixNumber": null,
@@ -431,6 +439,21 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
           }
         }
       },
@@ -443,21 +466,6 @@
         },
         "groupName": "group_1795137152336",
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "color": "#edc500",
-            "glowEnabled": true
-          },
           "attachedLabel": {
             "text": "Y1",
             "prefixNumber": null,
@@ -470,6 +478,21 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
           }
         }
       },
@@ -482,21 +505,6 @@
         },
         "groupName": "group_1795137155320",
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "color": "#edc500",
-            "glowEnabled": true
-          },
           "attachedLabel": {
             "text": "Y2",
             "prefixNumber": null,
@@ -509,18 +517,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "LED-13",
-        "name": "LED",
-        "pos": {
-          "x": 1.5900425405908634,
-          "y": -0.8999999999999995
-        },
-        "groupName": "group_1795137159437",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -535,7 +532,18 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
+          }
+        }
+      },
+      {
+        "id": "LED-13",
+        "name": "LED",
+        "pos": {
+          "x": 1.5900425405908634,
+          "y": -0.8999999999999995
+        },
+        "groupName": "group_1795137159437",
+        "geometry": {
           "attachedLabel": {
             "text": "Y3",
             "prefixNumber": null,
@@ -548,6 +556,21 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
           }
         }
       },
@@ -1326,7 +1349,6 @@
         "endTerminalId": "JUNCTION-40"
       }
     ],
-    "guides": [],
     "nextComponentId": 54,
     "selectedComponentIds": [],
     "componentState": {
@@ -1338,30 +1360,9 @@
   },
   "workspace": {
     "center": {
-      "x": -1.7280465455347254,
-      "y": 0.038034110989042344
+      "x": 0.600021142872068,
+      "y": 1.0587427452066511
     },
-    "zoom": 1.0223829133935316
-  },
-  "meta": {
-    "id": "1-to-4-demultiplexer-2-select-bits",
-    "title": "1-to-4 Demultiplexer (2 Select Bits)",
-    "description": "Use S1 and S0 to route data input D to one of four active-high outputs.",
-    "category": "Data Routing",
-    "difficulty": "beginner",
-    "tags": [
-      "demultiplexer",
-      "demux",
-      "1-to-4",
-      "select-bits",
-      "data-routing",
-      "and",
-      "not",
-      "one-bit"
-    ],
-    "published": true,
-    "author": "",
-    "createdAt": null,
-    "updatedAt": "2026-11-20T02:03:51.558Z"
+    "zoom": 1.3800725803594724
   }
 }
