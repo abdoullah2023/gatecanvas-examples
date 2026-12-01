@@ -1,16 +1,37 @@
 {
   "format": "digital-logic-simulator-project",
   "version": 5,
+  "meta": {
+    "id": "jk-flip-flop-nand-gates",
+    "title": "JK Flip-Flop (NAND Gates)",
+    "description": "Explore a rising-edge JK flip-flop built from eight NAND gates and an inverter. Change J and K and watch Q and its complement on the LEDs. At the next rising clock edge, 00 holds, 01 resets, 10 sets, and 11 toggles Q.",
+    "category": "Memory",
+    "difficulty": "intermediate",
+    "tags": [
+      "jk-flip-flop",
+      "memory",
+      "sequential-logic",
+      "nand",
+      "clock",
+      "feedback"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-12-01T09:50:29.811Z",
+    "fileName": "jk-flip-flop-nand-gates",
+    "autoFileName": true
+  },
   "circuit": {
     "components": [
       {
-        "id": "NAND_GATE-789",
-        "name": "NAND_GATE",
+        "id": "TEXT-848",
+        "name": "TEXT",
         "pos": {
-          "x": 11.047688230822896,
-          "y": -1.5883893772430735
+          "x": 14.873223369670718,
+          "y": 2.3790615455256647
         },
-        "groupName": null,
+        "groupName": "group_1796118586585",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -23,35 +44,23 @@
             "top": false,
             "bottom": false
           },
-          "terminalsGroup": {
-            "input-1": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "input-2": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "output-1": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
           "state": {
-            "inputCount": 2,
-            "bitWidth": 1,
-            "useBusMode": false
+            "text": "JK Flip-Flop (NAND Gates)",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
           }
         }
       },
       {
-        "id": "NAND_GATE-790",
-        "name": "NAND_GATE",
+        "id": "TEXT-849",
+        "name": "TEXT",
         "pos": {
-          "x": 11.047688230822896,
-          "y": -3.145104822221945
+          "x": 14.873223369670718,
+          "y": 1.8615615455256649
         },
-        "groupName": null,
+        "groupName": "group_1796118586585",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -64,35 +73,23 @@
             "top": false,
             "bottom": false
           },
-          "terminalsGroup": {
-            "input-1": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "input-2": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "output-1": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
           "state": {
-            "inputCount": 2,
-            "bitWidth": 1,
-            "useBusMode": false
+            "text": "Rising-edge 1-bit memory built from NAND gates",
+            "fontSize": 0.2,
+            "color": "#a9c0d7",
+            "bold": false,
+            "italic": false
           }
         }
       },
       {
-        "id": "NAND_GATE-791",
-        "name": "NAND_GATE",
+        "id": "TEXT-850",
+        "name": "TEXT",
         "pos": {
-          "x": 9.281794284754874,
-          "y": -3.420104822221946
+          "x": 14.873223369670718,
+          "y": -6.3434384544743345
         },
-        "groupName": null,
+        "groupName": "group_1796118593256",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -105,35 +102,23 @@
             "top": false,
             "bottom": false
           },
-          "terminalsGroup": {
-            "input-1": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "input-2": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "output-1": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
           "state": {
-            "inputCount": 2,
-            "bitWidth": 1,
-            "useBusMode": false
+            "text": "On the rising edge, JK = 00 holds, 01 resets, 10 sets, and 11 toggles.",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true
           }
         }
       },
       {
-        "id": "NAND_GATE-792",
-        "name": "NAND_GATE",
+        "id": "TEXT-851",
+        "name": "TEXT",
         "pos": {
-          "x": 9.281794284754874,
-          "y": -1.3133893772430734
+          "x": 14.873223369670718,
+          "y": -6.673438454474335
         },
-        "groupName": null,
+        "groupName": "group_1796118593256",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -146,36 +131,37 @@
             "top": false,
             "bottom": false
           },
-          "terminalsGroup": {
-            "input-1": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "input-2": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "output-1": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
           "state": {
-            "inputCount": 2,
-            "bitWidth": 1,
-            "useBusMode": false
+            "text": "Q(next) = (J ∧ ¬Q) ∨ (¬K ∧ Q)",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true
           }
         }
       },
       {
-        "id": "NAND_GATE-793",
-        "name": "NAND_GATE",
+        "id": "TOGGLE_SWITCH-852",
+        "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.444006392618828,
-          "y": -1.0383893772430735
+          "x": 10.473223369670706,
+          "y": -0.1659384544743352
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
+          "attachedLabel": {
+            "text": "J",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -188,35 +174,40 @@
             "bottom": false
           },
           "terminalsGroup": {
-            "input-1": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "input-2": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "output-1": {
+            "output-value": {
               "maxExpandedTerminals": 1,
               "useBusMode": false
             }
           },
           "state": {
-            "inputCount": 2,
             "bitWidth": 1,
-            "useBusMode": false
+            "useBusMode": false,
+            "isOn": true
           }
         }
       },
       {
-        "id": "NAND_GATE-794",
-        "name": "NAND_GATE",
+        "id": "TOGGLE_SWITCH-853",
+        "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.444006392618828,
-          "y": -3.6951048222219445
+          "x": 10.473223369670706,
+          "y": -3.8159384544743347
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
+          "attachedLabel": {
+            "text": "K",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -229,35 +220,40 @@
             "bottom": false
           },
           "terminalsGroup": {
-            "input-1": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "input-2": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "output-1": {
+            "output-value": {
               "maxExpandedTerminals": 1,
               "useBusMode": false
             }
           },
           "state": {
-            "inputCount": 2,
             "bitWidth": 1,
-            "useBusMode": false
+            "useBusMode": false,
+            "isOn": true
           }
         }
       },
       {
-        "id": "NAND_GATE-795",
-        "name": "NAND_GATE",
+        "id": "CLOCK-854",
+        "name": "CLOCK",
         "pos": {
-          "x": 5.606218500482779,
-          "y": -3.970104822221944
+          "x": 10.473223369670706,
+          "y": -1.9909384544743354
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
+          "attachedLabel": {
+            "text": "CLK",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -270,38 +266,27 @@
             "bottom": false
           },
           "terminalsGroup": {
-            "input-1": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "input-2": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
-            },
-            "output-1": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            },
-            "input-3": {
-              "maxExpandedTerminals": 8,
-              "useBusMode": false
+            "output-value": {
+              "maxExpandedTerminals": 1
             }
           },
           "state": {
-            "inputCount": 3,
             "bitWidth": 1,
-            "useBusMode": false
+            "useBusMode": false,
+            "frequencyHz": 1,
+            "dutyCycle": 0.5,
+            "running": true
           }
         }
       },
       {
-        "id": "NAND_GATE-796",
+        "id": "NAND_GATE-858",
         "name": "NAND_GATE",
         "pos": {
-          "x": 5.606218500482779,
-          "y": -0.7633893772430733
+          "x": 12.023223369670706,
+          "y": -0.1659384544743352
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -340,13 +325,13 @@
         }
       },
       {
-        "id": "INVERTER_GATE-797",
+        "id": "INVERTER_GATE-859",
         "name": "INVERTER_GATE",
         "pos": {
-          "x": 5.606218500482779,
-          "y": -2.366747099732509
+          "x": 12.023223369670706,
+          "y": -1.9909384544743354
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -377,13 +362,13 @@
         }
       },
       {
-        "id": "LED-798",
-        "name": "LED",
+        "id": "NAND_GATE-863",
+        "name": "NAND_GATE",
         "pos": {
-          "x": 12.463582176890919,
-          "y": -1.5883893772430735
+          "x": 13.923223369670712,
+          "y": -0.44093845447433555
         },
-        "groupName": "group_1795388194346",
+        "groupName": "group_1796118599950",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -396,10 +381,286 @@
             "top": false,
             "bottom": false
           },
-          "state": {
-            "color": "#edc500",
-            "glowEnabled": true
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
           },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "NAND_GATE-866",
+        "name": "NAND_GATE",
+        "pos": {
+          "x": 13.923223369670712,
+          "y": -3.540938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "NAND_GATE-872",
+        "name": "NAND_GATE",
+        "pos": {
+          "x": 15.823223369670718,
+          "y": -3.2659384544743366
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "NAND_GATE-873",
+        "name": "NAND_GATE",
+        "pos": {
+          "x": 15.823223369670718,
+          "y": -0.715938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "NAND_GATE-875",
+        "name": "NAND_GATE",
+        "pos": {
+          "x": 12.023223369670706,
+          "y": -3.8159384544743347
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            },
+            "input-3": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 3,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "NAND_GATE-883",
+        "name": "NAND_GATE",
+        "pos": {
+          "x": 17.723223369670723,
+          "y": -0.9909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "NAND_GATE-884",
+        "name": "NAND_GATE",
+        "pos": {
+          "x": 17.723223369670723,
+          "y": -2.9909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "LED-892",
+        "name": "LED",
+        "pos": {
+          "x": 19.273223369670728,
+          "y": -0.9909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
           "attachedLabel": {
             "text": "Q",
             "prefixNumber": null,
@@ -412,18 +673,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "LED-799",
-        "name": "LED",
-        "pos": {
-          "x": 12.463582176890919,
-          "y": -3.145104822221945
-        },
-        "groupName": "group_1795388194346",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -438,7 +688,18 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
+          }
+        }
+      },
+      {
+        "id": "LED-893",
+        "name": "LED",
+        "pos": {
+          "x": 19.273223369670728,
+          "y": -2.9909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
           "attachedLabel": {
             "text": "Q̅",
             "prefixNumber": null,
@@ -451,829 +712,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-800",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 11.930635203856907,
-          "y": -2.645104822221945
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
           },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-801",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 10.164741257788885,
-          "y": -2.0883893772430735
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-802",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 11.930635203856907,
-          "y": -2.0883893772430735
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-803",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 10.164741257788885,
-          "y": -2.645104822221945
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-806",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.398847311720862,
-          "y": -2.366747099732509
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-807",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.32695336565284,
-          "y": -3.1951048222219445
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-808",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 6.489165473516791,
-          "y": -1.5383893772430735
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-809",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.32695336565284,
-          "y": -1.5383893772430735
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-810",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 6.561059419584816,
-          "y": -3.1951048222219445
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-811",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 10.164741257788885,
-          "y": -2.870104822221945
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-812",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 10.164741257788885,
-          "y": -1.8633893772430734
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-813",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 10.164741257788885,
-          "y": -4.59969407276652
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-814",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 4.723271527448767,
-          "y": -4.59969407276652
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-815",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 4.723271527448767,
-          "y": -0.13380012669849567
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-816",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 10.164741257788885,
-          "y": -0.13380012669849567
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "TOGGLE_SWITCH-817",
-        "name": "TOGGLE_SWITCH",
-        "pos": {
-          "x": 4.190324554414754,
-          "y": -0.7633893772430733
-        },
-        "groupName": "group_1795388190698",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": false,
-            "isOn": true
-          },
-          "attachedLabel": {
-            "text": "J",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
-          }
-        }
-      },
-      {
-        "id": "TOGGLE_SWITCH-818",
-        "name": "TOGGLE_SWITCH",
-        "pos": {
-          "x": 4.190324554414754,
-          "y": -3.970104822221944
-        },
-        "groupName": "group_1795388190698",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": false,
-            "isOn": false
-          },
-          "attachedLabel": {
-            "text": "K",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
-          }
-        }
-      },
-      {
-        "id": "CLOCK-819",
-        "name": "CLOCK",
-        "pos": {
-          "x": 4.190324554414754,
-          "y": -2.366747099732509
-        },
-        "groupName": "group_1795388190698",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 1
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": false,
-            "frequencyHz": 1,
-            "dutyCycle": 0.5,
-            "running": true
-          },
-          "attachedLabel": {
-            "text": "CLK",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-834",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 4.723271527448767,
-          "y": -2.366747099732509
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-835",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 4.723271527448767,
-          "y": -3.629396857620174
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-836",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 4.723271527448767,
-          "y": -1.1040973418448434
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-837",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 4.723271527448767,
-          "y": -0.42268141264130343
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-838",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 4.723271527448767,
-          "y": -4.310812786823714
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-839",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.32695336565284,
-          "y": -3.695104822221946
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-840",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.32695336565284,
-          "y": -1.0383893772430732
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-841",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.398847311720862,
-          "y": -3.145104822221946
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-842",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.398847311720862,
-          "y": -1.5883893772430735
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-843",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 11.930635203856907,
-          "y": -3.145104822221945
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-844",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 11.930635203856907,
-          "y": -1.5883893772430735
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-845",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 6.561059419584816,
-          "y": -3.4201048222219446
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-846",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 6.489165473516791,
-          "y": -1.3133893772430736
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "TEXT-848",
-        "name": "TEXT",
-        "pos": {
-          "x": 8.326953365652836,
-          "y": 0.8224413905724576
-        },
-        "groupName": null,
-        "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -1286,27 +725,23 @@
             "bottom": false
           },
           "state": {
-            "text": "JK Flip-Flop (NAND Gates)",
-            "fontSize": 0.5,
-            "color": "#e9e9e9",
-            "bold": true,
-            "italic": false
+            "color": "#edc500",
+            "glowEnabled": true
           }
         }
       },
       {
-        "id": "TEXT-849",
-        "name": "TEXT",
+        "id": "JUNCTION-895",
+        "name": "JUNCTION",
         "pos": {
-          "x": 8.326953365652836,
-          "y": 0.2924413905724576
+          "x": 18.548223369670723,
+          "y": -0.9909384544743354
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 0,
-          "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
             "left": false,
@@ -1315,27 +750,22 @@
             "bottom": false
           },
           "state": {
-            "text": "Rising-edge 1-bit memory built from NAND gates",
-            "fontSize": 0.2,
-            "color": "#a9c0d7",
-            "bold": false,
-            "italic": false
+            "bitWidth": 1
           }
         }
       },
       {
-        "id": "TEXT-850",
-        "name": "TEXT",
+        "id": "JUNCTION-896",
+        "name": "JUNCTION",
         "pos": {
-          "x": 8.326953365652836,
-          "y": -5.175935590037474
+          "x": 18.548223369670723,
+          "y": -1.4909384544743354
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 0,
-          "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
             "left": false,
@@ -1344,27 +774,22 @@
             "bottom": false
           },
           "state": {
-            "text": "On the rising edge, JK = 00 holds, 01 resets, 10 sets, and 11 toggles.",
-            "fontSize": 0.2,
-            "color": "#bdae98",
-            "bold": false,
-            "italic": true
+            "bitWidth": 1
           }
         }
       },
       {
-        "id": "TEXT-851",
-        "name": "TEXT",
+        "id": "JUNCTION-897",
+        "name": "JUNCTION",
         "pos": {
-          "x": 8.326953365652836,
-          "y": -5.515935590037474
+          "x": 16.9295873307014,
+          "y": -2.4909384544743354
         },
-        "groupName": null,
+        "groupName": "group_1796118599950",
         "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 0,
-          "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
             "left": false,
@@ -1373,11 +798,607 @@
             "bottom": false
           },
           "state": {
-            "text": "Q(next) = (J ∧ ¬Q) ∨ (¬K ∧ Q)",
-            "fontSize": 0.2,
-            "color": "#bdae98",
-            "bold": false,
-            "italic": true
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-898",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 16.9295873307014,
+          "y": -2.7159384544743355
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-899",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 18.548223369670723,
+          "y": -2.9909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-900",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 18.548223369670723,
+          "y": -2.4909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-901",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 16.9295873307014,
+          "y": -1.4909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-902",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 16.9295873307014,
+          "y": -1.2659384544743353
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-903",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 15.029587330701393,
+          "y": -2.9909384544743367
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-904",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 15.029587330701393,
+          "y": -0.990938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-905",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 15.029587330701393,
+          "y": -1.9909384544743354
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-906",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 14.748223369670711,
+          "y": -3.5409384544743356
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-907",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 14.748223369670711,
+          "y": -3.040938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-908",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 13.129587330701387,
+          "y": -0.9409384544743356
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-909",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 13.129587330701387,
+          "y": -0.7159384544743356
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-910",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 14.748223369670711,
+          "y": -0.44093845447433544
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-911",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 14.748223369670711,
+          "y": -0.9409384544743356
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-912",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 13.129587330701387,
+          "y": -3.040938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-913",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 13.129587330701387,
+          "y": -3.2659384544743353
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-914",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 11.22841952209341,
+          "y": -4.156646419076105
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-915",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 11.22841952209341,
+          "y": -4.565938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-916",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 16.9295873307014,
+          "y": -4.565938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-917",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 11.22841952209341,
+          "y": 0.1747695101274347
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-918",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 11.22841952209341,
+          "y": 0.5840615455256648
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-919",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 16.9295873307014,
+          "y": 0.5840615455256648
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-920",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 11.22841952209341,
+          "y": -0.5066464190761052
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-921",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 11.22841952209341,
+          "y": -3.4752304898725646
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-922",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 11.22841952209341,
+          "y": -1.990938454474335
+        },
+        "groupName": "group_1796118599950",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
           }
         }
       }
@@ -1387,448 +1408,448 @@
     "subcircuitDefinitions": [],
     "wires": [
       {
-        "id": "wire213",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 3,
-        "endTerminalIndex": 2,
-        "startTerminalId": "Terminal_NAND_GATE-789-input-1-1",
-        "endTerminalId": "Terminal_NAND_GATE-792-output-1-1"
-      },
-      {
-        "id": "wire214",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 35,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_NAND_GATE-792-input-1-1",
-        "endTerminalId": "JUNCTION-840"
-      },
-      {
-        "id": "wire215",
-        "startComponentIndex": 4,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 7,
-        "endTerminalIndex": 3,
-        "startTerminalId": "Terminal_NAND_GATE-793-input-1-1",
-        "endTerminalId": "Terminal_NAND_GATE-796-output-1-1"
-      },
-      {
-        "id": "wire216",
-        "startComponentIndex": 6,
-        "startTerminalIndex": 3,
-        "endComponentIndex": 5,
-        "endTerminalIndex": 1,
-        "startTerminalId": "Terminal_NAND_GATE-795-output-1-1",
-        "endTerminalId": "Terminal_NAND_GATE-794-input-2-1"
-      },
-      {
-        "id": "wire217",
-        "startComponentIndex": 34,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-839",
-        "endTerminalId": "Terminal_NAND_GATE-791-input-2-1"
-      },
-      {
-        "id": "wire218",
-        "startComponentIndex": 2,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 1,
-        "startTerminalId": "Terminal_NAND_GATE-791-output-1-1",
-        "endTerminalId": "Terminal_NAND_GATE-790-input-2-1"
-      },
-      {
-        "id": "wire219",
-        "startComponentIndex": 10,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 38,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_LED-799-input-1-1",
-        "endTerminalId": "JUNCTION-843"
-      },
-      {
-        "id": "wire220",
-        "startComponentIndex": 39,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 9,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-844",
-        "endTerminalId": "Terminal_LED-798-input-1-1"
-      },
-      {
-        "id": "wire221",
-        "startComponentIndex": 38,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 11,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-843",
-        "endTerminalId": "JUNCTION-800"
-      },
-      {
-        "id": "wire222",
-        "startComponentIndex": 11,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 12,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-800",
-        "endTerminalId": "JUNCTION-801"
-      },
-      {
-        "id": "wire223",
-        "startComponentIndex": 12,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 21,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-801",
-        "endTerminalId": "JUNCTION-812"
-      },
-      {
-        "id": "wire224",
-        "startComponentIndex": 39,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 13,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-844",
-        "endTerminalId": "JUNCTION-802"
-      },
-      {
-        "id": "wire225",
-        "startComponentIndex": 13,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 14,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-802",
-        "endTerminalId": "JUNCTION-803"
-      },
-      {
-        "id": "wire226",
+        "id": "wire277",
         "startComponentIndex": 14,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 20,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 18,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-803",
-        "endTerminalId": "JUNCTION-811"
+        "startTerminalId": "Terminal_NAND_GATE-883-output-1-1",
+        "endTerminalId": "JUNCTION-895"
       },
       {
-        "id": "wire232",
-        "startComponentIndex": 8,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 15,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INVERTER_GATE-797-output-1-1",
-        "endTerminalId": "JUNCTION-806"
-      },
-      {
-        "id": "wire233",
-        "startComponentIndex": 34,
+        "id": "wire278",
+        "startComponentIndex": 18,
         "startTerminalIndex": 0,
         "endComponentIndex": 16,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-839",
-        "endTerminalId": "JUNCTION-807"
+        "startTerminalId": "JUNCTION-895",
+        "endTerminalId": "Terminal_LED-892-input-1-1"
       },
       {
-        "id": "wire234",
-        "startComponentIndex": 16,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 17,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-807",
-        "endTerminalId": "JUNCTION-808"
-      },
-      {
-        "id": "wire235",
-        "startComponentIndex": 17,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 41,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-808",
-        "endTerminalId": "JUNCTION-846"
-      },
-      {
-        "id": "wire236",
-        "startComponentIndex": 35,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 18,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-840",
-        "endTerminalId": "JUNCTION-809"
-      },
-      {
-        "id": "wire237",
+        "id": "wire279",
         "startComponentIndex": 18,
         "startTerminalIndex": 0,
         "endComponentIndex": 19,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-809",
-        "endTerminalId": "JUNCTION-810"
+        "startTerminalId": "JUNCTION-895",
+        "endTerminalId": "JUNCTION-896"
       },
       {
-        "id": "wire239",
+        "id": "wire280",
+        "startComponentIndex": 19,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 20,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-896",
+        "endTerminalId": "JUNCTION-897"
+      },
+      {
+        "id": "wire281",
         "startComponentIndex": 20,
         "startTerminalIndex": 0,
-        "endComponentIndex": 1,
+        "endComponentIndex": 21,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-811",
-        "endTerminalId": "Terminal_NAND_GATE-790-input-1-1"
+        "startTerminalId": "JUNCTION-897",
+        "endTerminalId": "JUNCTION-898"
       },
       {
-        "id": "wire240",
+        "id": "wire282",
         "startComponentIndex": 21,
         "startTerminalIndex": 0,
-        "endComponentIndex": 0,
-        "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-812",
-        "endTerminalId": "Terminal_NAND_GATE-789-input-2-1"
+        "endComponentIndex": 15,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-898",
+        "endTerminalId": "Terminal_NAND_GATE-884-input-1-1"
       },
       {
-        "id": "wire241",
-        "startComponentIndex": 20,
+        "id": "wire283",
+        "startComponentIndex": 17,
         "startTerminalIndex": 0,
         "endComponentIndex": 22,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-811",
-        "endTerminalId": "JUNCTION-813"
+        "startTerminalId": "Terminal_LED-893-input-1-1",
+        "endTerminalId": "JUNCTION-899"
       },
       {
-        "id": "wire242",
+        "id": "wire284",
+        "startComponentIndex": 22,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 15,
+        "endTerminalIndex": 2,
+        "startTerminalId": "JUNCTION-899",
+        "endTerminalId": "Terminal_NAND_GATE-884-output-1-1"
+      },
+      {
+        "id": "wire285",
         "startComponentIndex": 22,
         "startTerminalIndex": 0,
         "endComponentIndex": 23,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-813",
-        "endTerminalId": "JUNCTION-814"
+        "startTerminalId": "JUNCTION-899",
+        "endTerminalId": "JUNCTION-900"
       },
       {
-        "id": "wire243",
+        "id": "wire286",
         "startComponentIndex": 23,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 33,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-814",
-        "endTerminalId": "JUNCTION-838"
-      },
-      {
-        "id": "wire244",
-        "startComponentIndex": 32,
         "startTerminalIndex": 0,
         "endComponentIndex": 24,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-837",
-        "endTerminalId": "JUNCTION-815"
+        "startTerminalId": "JUNCTION-900",
+        "endTerminalId": "JUNCTION-901"
       },
       {
-        "id": "wire245",
+        "id": "wire287",
         "startComponentIndex": 24,
         "startTerminalIndex": 0,
         "endComponentIndex": 25,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-815",
-        "endTerminalId": "JUNCTION-816"
+        "startTerminalId": "JUNCTION-901",
+        "endTerminalId": "JUNCTION-902"
       },
       {
-        "id": "wire246",
+        "id": "wire288",
         "startComponentIndex": 25,
         "startTerminalIndex": 0,
-        "endComponentIndex": 21,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-816",
-        "endTerminalId": "JUNCTION-812"
+        "endComponentIndex": 14,
+        "endTerminalIndex": 1,
+        "startTerminalId": "JUNCTION-902",
+        "endTerminalId": "Terminal_NAND_GATE-883-input-2-1"
       },
       {
-        "id": "wire247",
-        "startComponentIndex": 29,
+        "id": "wire289",
+        "startComponentIndex": 14,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 12,
+        "endTerminalIndex": 2,
+        "startTerminalId": "Terminal_NAND_GATE-883-input-1-1",
+        "endTerminalId": "Terminal_NAND_GATE-873-output-1-1"
+      },
+      {
+        "id": "wire290",
+        "startComponentIndex": 11,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 15,
+        "endTerminalIndex": 1,
+        "startTerminalId": "Terminal_NAND_GATE-872-output-1-1",
+        "endTerminalId": "Terminal_NAND_GATE-884-input-2-1"
+      },
+      {
+        "id": "wire292",
+        "startComponentIndex": 10,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 13,
+        "endTerminalIndex": 3,
+        "startTerminalId": "Terminal_NAND_GATE-866-input-2-1",
+        "endTerminalId": "Terminal_NAND_GATE-875-output-1-1"
+      },
+      {
+        "id": "wire293",
+        "startComponentIndex": 7,
+        "startTerminalIndex": 3,
+        "endComponentIndex": 9,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NAND_GATE-858-output-1-1",
+        "endTerminalId": "Terminal_NAND_GATE-863-input-1-1"
+      },
+      {
+        "id": "wire295",
+        "startComponentIndex": 11,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 26,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NAND_GATE-872-input-1-1",
+        "endTerminalId": "JUNCTION-903"
+      },
+      {
+        "id": "wire297",
+        "startComponentIndex": 27,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 12,
+        "endTerminalIndex": 1,
+        "startTerminalId": "JUNCTION-904",
+        "endTerminalId": "Terminal_NAND_GATE-873-input-2-1"
+      },
+      {
+        "id": "wire298",
+        "startComponentIndex": 26,
         "startTerminalIndex": 0,
         "endComponentIndex": 28,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-834",
-        "endTerminalId": "Terminal_CLOCK-819-output"
+        "startTerminalId": "JUNCTION-903",
+        "endTerminalId": "JUNCTION-905"
       },
       {
-        "id": "wire248",
-        "startComponentIndex": 6,
-        "startTerminalIndex": 1,
+        "id": "wire299",
+        "startComponentIndex": 28,
+        "startTerminalIndex": 0,
         "endComponentIndex": 27,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_NAND_GATE-795-input-2-1",
-        "endTerminalId": "Terminal_TOGGLE_SWITCH-818-output-1-1"
+        "startTerminalId": "JUNCTION-905",
+        "endTerminalId": "JUNCTION-904"
       },
       {
-        "id": "wire249",
-        "startComponentIndex": 7,
+        "id": "wire300",
+        "startComponentIndex": 8,
         "startTerminalIndex": 1,
-        "endComponentIndex": 26,
+        "endComponentIndex": 28,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_NAND_GATE-796-input-2-1",
-        "endTerminalId": "Terminal_TOGGLE_SWITCH-817-output-1-1"
+        "startTerminalId": "Terminal_INVERTER_GATE-859-output-1-1",
+        "endTerminalId": "JUNCTION-905"
       },
       {
-        "id": "wire253",
-        "startComponentIndex": 30,
-        "startTerminalIndex": 0,
+        "id": "wire301",
+        "startComponentIndex": 11,
+        "startTerminalIndex": 1,
         "endComponentIndex": 29,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-835",
-        "endTerminalId": "JUNCTION-834"
+        "startTerminalId": "Terminal_NAND_GATE-872-input-2-1",
+        "endTerminalId": "JUNCTION-906"
       },
       {
-        "id": "wire254",
+        "id": "wire302",
         "startComponentIndex": 29,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 10,
+        "endTerminalIndex": 2,
+        "startTerminalId": "JUNCTION-906",
+        "endTerminalId": "Terminal_NAND_GATE-866-output-1-1"
+      },
+      {
+        "id": "wire303",
+        "startComponentIndex": 29,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 30,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-906",
+        "endTerminalId": "JUNCTION-907"
+      },
+      {
+        "id": "wire304",
+        "startComponentIndex": 30,
         "startTerminalIndex": 0,
         "endComponentIndex": 31,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-834",
-        "endTerminalId": "JUNCTION-836"
+        "startTerminalId": "JUNCTION-907",
+        "endTerminalId": "JUNCTION-908"
       },
       {
-        "id": "wire258",
-        "startComponentIndex": 19,
+        "id": "wire305",
+        "startComponentIndex": 31,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 32,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-908",
+        "endTerminalId": "JUNCTION-909"
+      },
+      {
+        "id": "wire306",
+        "startComponentIndex": 32,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 9,
+        "endTerminalIndex": 1,
+        "startTerminalId": "JUNCTION-909",
+        "endTerminalId": "Terminal_NAND_GATE-863-input-2-1"
+      },
+      {
+        "id": "wire307",
+        "startComponentIndex": 9,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 33,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NAND_GATE-863-output-1-1",
+        "endTerminalId": "JUNCTION-910"
+      },
+      {
+        "id": "wire308",
+        "startComponentIndex": 33,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 12,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-910",
+        "endTerminalId": "Terminal_NAND_GATE-873-input-1-1"
+      },
+      {
+        "id": "wire309",
+        "startComponentIndex": 33,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 34,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-910",
+        "endTerminalId": "JUNCTION-911"
+      },
+      {
+        "id": "wire310",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 35,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-911",
+        "endTerminalId": "JUNCTION-912"
+      },
+      {
+        "id": "wire311",
+        "startComponentIndex": 35,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-912",
+        "endTerminalId": "JUNCTION-913"
+      },
+      {
+        "id": "wire312",
+        "startComponentIndex": 36,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 10,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-913",
+        "endTerminalId": "Terminal_NAND_GATE-866-input-1-1"
+      },
+      {
+        "id": "wire313",
+        "startComponentIndex": 13,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 37,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NAND_GATE-875-input-3-1",
+        "endTerminalId": "JUNCTION-914"
+      },
+      {
+        "id": "wire314",
+        "startComponentIndex": 37,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 38,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-914",
+        "endTerminalId": "JUNCTION-915"
+      },
+      {
+        "id": "wire315",
+        "startComponentIndex": 38,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 39,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-915",
+        "endTerminalId": "JUNCTION-916"
+      },
+      {
+        "id": "wire316",
+        "startComponentIndex": 39,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 21,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-916",
+        "endTerminalId": "JUNCTION-898"
+      },
+      {
+        "id": "wire317",
+        "startComponentIndex": 7,
         "startTerminalIndex": 0,
         "endComponentIndex": 40,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-810",
-        "endTerminalId": "JUNCTION-845"
+        "startTerminalId": "Terminal_NAND_GATE-858-input-1-1",
+        "endTerminalId": "JUNCTION-917"
       },
       {
-        "id": "wire259",
-        "startComponentIndex": 37,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 15,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-842",
-        "endTerminalId": "JUNCTION-806"
-      },
-      {
-        "id": "wire260",
-        "startComponentIndex": 36,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 15,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-841",
-        "endTerminalId": "JUNCTION-806"
-      },
-      {
-        "id": "wire261",
-        "startComponentIndex": 29,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 8,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-834",
-        "endTerminalId": "Terminal_INVERTER_GATE-797-input-1-1"
-      },
-      {
-        "id": "wire262",
-        "startComponentIndex": 30,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-835",
-        "endTerminalId": "Terminal_NAND_GATE-795-input-1-1"
-      },
-      {
-        "id": "wire263",
-        "startComponentIndex": 31,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 7,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-836",
-        "endTerminalId": "Terminal_NAND_GATE-796-input-3-1"
-      },
-      {
-        "id": "wire264",
-        "startComponentIndex": 32,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 7,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-837",
-        "endTerminalId": "Terminal_NAND_GATE-796-input-1-1"
-      },
-      {
-        "id": "wire265",
-        "startComponentIndex": 33,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-838",
-        "endTerminalId": "Terminal_NAND_GATE-795-input-3-1"
-      },
-      {
-        "id": "wire266",
-        "startComponentIndex": 34,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 5,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-839",
-        "endTerminalId": "Terminal_NAND_GATE-794-output-1-1"
-      },
-      {
-        "id": "wire267",
-        "startComponentIndex": 35,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 4,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-840",
-        "endTerminalId": "Terminal_NAND_GATE-793-output-1-1"
-      },
-      {
-        "id": "wire268",
-        "startComponentIndex": 36,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-841",
-        "endTerminalId": "Terminal_NAND_GATE-791-input-1-1"
-      },
-      {
-        "id": "wire269",
-        "startComponentIndex": 37,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 3,
-        "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-842",
-        "endTerminalId": "Terminal_NAND_GATE-792-input-2-1"
-      },
-      {
-        "id": "wire270",
-        "startComponentIndex": 38,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-843",
-        "endTerminalId": "Terminal_NAND_GATE-790-output-1-1"
-      },
-      {
-        "id": "wire271",
-        "startComponentIndex": 39,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 0,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-844",
-        "endTerminalId": "Terminal_NAND_GATE-789-output-1-1"
-      },
-      {
-        "id": "wire272",
+        "id": "wire318",
         "startComponentIndex": 40,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 41,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-845",
-        "endTerminalId": "Terminal_NAND_GATE-794-input-1-1"
+        "startTerminalId": "JUNCTION-917",
+        "endTerminalId": "JUNCTION-918"
       },
       {
-        "id": "wire274",
+        "id": "wire319",
         "startComponentIndex": 41,
         "startTerminalIndex": 0,
-        "endComponentIndex": 4,
+        "endComponentIndex": 42,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-918",
+        "endTerminalId": "JUNCTION-919"
+      },
+      {
+        "id": "wire320",
+        "startComponentIndex": 42,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 25,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-919",
+        "endTerminalId": "JUNCTION-902"
+      },
+      {
+        "id": "wire321",
+        "startComponentIndex": 7,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 43,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NAND_GATE-858-input-3-1",
+        "endTerminalId": "JUNCTION-920"
+      },
+      {
+        "id": "wire323",
+        "startComponentIndex": 44,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 13,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-921",
+        "endTerminalId": "Terminal_NAND_GATE-875-input-1-1"
+      },
+      {
+        "id": "wire324",
+        "startComponentIndex": 43,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 45,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-920",
+        "endTerminalId": "JUNCTION-922"
+      },
+      {
+        "id": "wire325",
+        "startComponentIndex": 45,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 44,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-922",
+        "endTerminalId": "JUNCTION-921"
+      },
+      {
+        "id": "wire326",
+        "startComponentIndex": 8,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 45,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INVERTER_GATE-859-input-1-1",
+        "endTerminalId": "JUNCTION-922"
+      },
+      {
+        "id": "wire327",
+        "startComponentIndex": 45,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 6,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-922",
+        "endTerminalId": "Terminal_CLOCK-854-output"
+      },
+      {
+        "id": "wire328",
+        "startComponentIndex": 13,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 5,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NAND_GATE-875-input-2-1",
+        "endTerminalId": "Terminal_TOGGLE_SWITCH-853-output-1-1"
+      },
+      {
+        "id": "wire329",
+        "startComponentIndex": 4,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 7,
         "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-846",
-        "endTerminalId": "Terminal_NAND_GATE-793-input-2-1"
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-852-output-1-1",
+        "endTerminalId": "Terminal_NAND_GATE-858-input-2-1"
       }
     ],
-    "nextComponentId": 852,
+    "nextComponentId": 923,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
@@ -1839,28 +1860,9 @@
   },
   "workspace": {
     "center": {
-      "x": 8.219922115652835,
-      "y": -2.2529970997325086
+      "x": 15.859818541606534,
+      "y": -1.7806086532040726
     },
-    "zoom": 1.529208444370002
-  },
-  "meta": {
-    "id": "jk-flip-flop-nand-gates",
-    "title": "JK Flip-Flop (NAND Gates)",
-    "description": "Explore a rising-edge JK flip-flop built from eight NAND gates and an inverter. Change J and K and watch Q and its complement on the LEDs. At the next rising clock edge, 00 holds, 01 resets, 10 sets, and 11 toggles Q.",
-    "category": "Memory",
-    "difficulty": "intermediate",
-    "tags": [
-      "jk-flip-flop",
-      "memory",
-      "sequential-logic",
-      "nand",
-      "clock",
-      "feedback"
-    ],
-    "published": true,
-    "author": "",
-    "createdAt": null,
-    "updatedAt": "2026-11-22T23:02:54.171Z"
+    "zoom": 0.8392473882834978
   }
 }
