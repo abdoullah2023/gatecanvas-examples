@@ -1,0 +1,603 @@
+{
+  "format": "digital-logic-simulator-project",
+  "version": 5,
+  "circuit": {
+    "components": [
+      {
+        "id": "NOR_GATE-15",
+        "name": "NOR_GATE",
+        "pos": {
+          "x": -0.4743205729040847,
+          "y": 0.5791506918185602
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "NOR_GATE-16",
+        "name": "NOR_GATE",
+        "pos": {
+          "x": -0.4743205729040847,
+          "y": -0.9208493081814398
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-17",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 0.22567942709591526,
+          "y": 0.07915069181856016
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-18",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -1.1743205729040846,
+          "y": -0.42084930818143984
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-19",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 0.22567942709591526,
+          "y": -0.42084930818143984
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-20",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -1.1743205729040846,
+          "y": 0.07915069181856016
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "LED-21",
+        "name": "LED",
+        "pos": {
+          "x": 1.0088927003355177,
+          "y": 0.57915069181856
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          },
+          "attachedLabel": {
+            "text": "Q",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          }
+        }
+      },
+      {
+        "id": "LED-22",
+        "name": "LED",
+        "pos": {
+          "x": 1.0088927003355177,
+          "y": -0.9208493081814398
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          },
+          "attachedLabel": {
+            "text": "Q̅",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          }
+        }
+      },
+      {
+        "id": "TOGGLE_SWITCH-24",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -1.957533846143687,
+          "y": 0.8541506918185602
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": false
+          },
+          "attachedLabel": {
+            "text": "R",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          }
+        }
+      },
+      {
+        "id": "TOGGLE_SWITCH-26",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -1.957533846143687,
+          "y": -1.1958493081814399
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": true
+          },
+          "attachedLabel": {
+            "text": "S",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-27",
+        "name": "TEXT",
+        "pos": {
+          "x": -0.4743205729040848,
+          "y": 2.0041506918185603
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "SR Latch (NOR Gates)",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-28",
+        "name": "TEXT",
+        "pos": {
+          "x": -0.4743205729040848,
+          "y": 1.47415069181856
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "Active-high Set and Reset inputs",
+            "fontSize": 0.2,
+            "color": "#a9c0d7",
+            "bold": false,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-29",
+        "name": "TEXT",
+        "pos": {
+          "x": -0.4743205729040848,
+          "y": -1.9658493081814399
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "S = R = 0 holds the saved bit. Avoid S = R = 1.",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true
+          }
+        }
+      },
+      {
+        "id": "TEXT-30",
+        "name": "TEXT",
+        "pos": {
+          "x": -0.4743205729040848,
+          "y": -2.3058493081814397
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "Q = ¬(R ∨ Q̅)   •   Q̅ = ¬(S ∨ Q)",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true
+          }
+        }
+      }
+    ],
+    "simulationSemantics": "strict",
+    "pixelArtworks": [],
+    "subcircuitDefinitions": [],
+    "wires": [
+      {
+        "id": "wire1",
+        "startComponentIndex": 0,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NOR_GATE-15-output-1-1",
+        "endTerminalId": "JUNCTION-17"
+      },
+      {
+        "id": "wire2",
+        "startComponentIndex": 2,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 3,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-17",
+        "endTerminalId": "JUNCTION-18"
+      },
+      {
+        "id": "wire3",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 1,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-18",
+        "endTerminalId": "Terminal_NOR_GATE-16-input-1-1"
+      },
+      {
+        "id": "wire4",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 4,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NOR_GATE-16-output-1-1",
+        "endTerminalId": "JUNCTION-19"
+      },
+      {
+        "id": "wire5",
+        "startComponentIndex": 4,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 5,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-19",
+        "endTerminalId": "JUNCTION-20"
+      },
+      {
+        "id": "wire6",
+        "startComponentIndex": 5,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 0,
+        "endTerminalIndex": 1,
+        "startTerminalId": "JUNCTION-20",
+        "endTerminalId": "Terminal_NOR_GATE-15-input-2-1"
+      },
+      {
+        "id": "wire7",
+        "startComponentIndex": 8,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 0,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-24-output-1-1",
+        "endTerminalId": "Terminal_NOR_GATE-15-input-1-1"
+      },
+      {
+        "id": "wire9",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 7,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NOR_GATE-16-output-1-1",
+        "endTerminalId": "Terminal_LED-22-input-1-1"
+      },
+      {
+        "id": "wire10",
+        "startComponentIndex": 0,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 6,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_NOR_GATE-15-output-1-1",
+        "endTerminalId": "Terminal_LED-21-input-1-1"
+      },
+      {
+        "id": "wire11",
+        "startComponentIndex": 9,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 1,
+        "endTerminalIndex": 1,
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-26-output-1-1",
+        "endTerminalId": "Terminal_NOR_GATE-16-input-2-1"
+      }
+    ],
+    "guides": [],
+    "nextComponentId": 31,
+    "selectedComponentIds": [],
+    "componentState": {
+      "hiddenGroups": [],
+      "lockedGroups": [],
+      "nextHiddenGroupId": 1,
+      "nextLockedGroupId": 1
+    }
+  },
+  "workspace": {
+    "center": {
+      "x": -0.4743205729040845,
+      "y": -0.057099308181440024
+    },
+    "zoom": 2.044887780548628
+  },
+  "meta": {
+    "id": "sr-latch-nor-gates",
+    "title": "SR Latch (NOR Gates)",
+    "description": "Build a 1-bit memory cell with two cross-coupled NOR gates. Toggle Set (S) and Reset (R), observe Q and Q BAR, and test how the latch holds its previous state when both inputs are low. Avoid setting S and R high together.",
+    "category": "Memory",
+    "difficulty": "beginner",
+    "tags": [
+      "sr-latch",
+      "memory",
+      "sequential-logic",
+      "nor",
+      "set",
+      "reset",
+      "feedback"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-11-21T20:43:58.807Z"
+  }
+}
