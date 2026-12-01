@@ -23,7 +23,7 @@
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-12-01T18:48:42.556Z",
+    "updatedAt": "2026-12-01T18:51:25.931Z",
     "fileName": "8-logic-gates-using-switches",
     "autoFileName": true
   },
@@ -33,13 +33,13 @@
         "id": "RECTANGLE-685",
         "name": "RECTANGLE",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": 0.35405254709868395
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -67,13 +67,13 @@
         "id": "RECTANGLE-682",
         "name": "RECTANGLE",
         "pos": {
-          "x": 2.42566574382261,
+          "x": 2.5137373493050585,
           "y": 0.35405254709868506
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -101,13 +101,13 @@
         "id": "RECTANGLE-679",
         "name": "RECTANGLE",
         "pos": {
-          "x": 2.42566574382261,
+          "x": 2.5137373493050585,
           "y": -4.822997646487621
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -135,13 +135,13 @@
         "id": "RECTANGLE-660",
         "name": "RECTANGLE",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": -4.822997646487621
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -169,13 +169,13 @@
         "id": "RECTANGLE-655",
         "name": "RECTANGLE",
         "pos": {
-          "x": 2.4256657438226106,
+          "x": 2.513737349305059,
           "y": -10.102997245029657
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -203,13 +203,13 @@
         "id": "RECTANGLE-645",
         "name": "RECTANGLE",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": -10.102997245029657
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -237,13 +237,13 @@
         "id": "RECTANGLE-637",
         "name": "RECTANGLE",
         "pos": {
-          "x": 2.42566574382261,
+          "x": 2.5137373493050585,
           "y": -15.553683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -271,13 +271,13 @@
         "id": "RECTANGLE-626",
         "name": "RECTANGLE",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": -15.555164487984701
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
-          "locked": false,
+          "locked": true,
           "rotation": 0,
           "size": 1,
           "terminalsInverted": false,
@@ -305,10 +305,10 @@
         "id": "ANALOG_SPDT_SWITCH-609",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 9.849084569921047,
+          "x": 9.77030522484025,
           "y": -15.370164487984699
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -522,10 +522,10 @@
         "id": "PUSH_BUTTON-338",
         "name": "PUSH_BUTTON",
         "pos": {
-          "x": 7.252946142007418,
+          "x": 7.174166796926621,
           "y": 0.33373780263826824
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -568,10 +568,10 @@
         "id": "SOURCE-339",
         "name": "SOURCE",
         "pos": {
-          "x": 9.00621627156143,
+          "x": 8.927436926480633,
           "y": 1.7731236506377241
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -600,10 +600,10 @@
         "id": "GROUND-340",
         "name": "GROUND",
         "pos": {
-          "x": 9.00621627156143,
+          "x": 8.927436926480633,
           "y": -1.065018556440355
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -632,10 +632,10 @@
         "id": "ANALOG_SPDT_SWITCH-343",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 9.433097297652198,
+          "x": 9.354317952571401,
           "y": 0.35405254709868395
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -675,10 +675,10 @@
         "id": "LED-351",
         "name": "LED",
         "pos": {
-          "x": 11.1330972976522,
+          "x": 11.054317952571402,
           "y": 0.35405254709868395
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "NOT",
@@ -714,10 +714,10 @@
         "id": "JUNCTION-417",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.00621627156143,
+          "x": 8.927436926480633,
           "y": 0.24905254709868396
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -738,10 +738,10 @@
         "id": "JUNCTION-423",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.433097297652198,
+          "x": 9.354317952571401,
           "y": -0.12094745290131625
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -762,10 +762,10 @@
         "id": "JUNCTION-424",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.669656784606813,
+          "x": 8.590877439526016,
           "y": -0.12094745290131625
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -786,10 +786,10 @@
         "id": "JUNCTION-425",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.669656784606813,
+          "x": 8.590877439526016,
           "y": 0.33373780263826824
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -810,10 +810,10 @@
         "id": "JUNCTION-445",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.00621627156143,
+          "x": 8.927436926480633,
           "y": 0.4590525470986839
         },
-        "groupName": "group_1796148619213",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -834,10 +834,10 @@
         "id": "PUSH_BUTTON-448",
         "name": "PUSH_BUTTON",
         "pos": {
-          "x": 0.49023629620104714,
+          "x": 0.5783079016834956,
           "y": 0.3540525470986853
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -880,10 +880,10 @@
         "id": "SOURCE-449",
         "name": "SOURCE",
         "pos": {
-          "x": 2.2199302388818953,
+          "x": 2.3080018443643437,
           "y": 1.7731236506377237
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -913,10 +913,10 @@
         "id": "JUNCTION-450",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.8976546783987889,
+          "x": 1.9857262838812373,
           "y": 0.3540525470986853
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -937,10 +937,10 @@
         "id": "JUNCTION-451",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.082989549551709,
+          "x": 2.1710611550341574,
           "y": 0.45905254709868526
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -961,10 +961,10 @@
         "id": "JUNCTION-453",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.8976546783987889,
+          "x": 1.9857262838812373,
           "y": -0.12094745290131481
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -985,10 +985,10 @@
         "id": "JUNCTION-454",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.2199302388818953,
+          "x": 2.3080018443643437,
           "y": 0.2490525470986853
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1009,10 +1009,10 @@
         "id": "ANALOG_SPDT_SWITCH-455",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.661095191444174,
+          "x": 2.7491667969266222,
           "y": 0.3540525470986853
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1052,10 +1052,10 @@
         "id": "JUNCTION-456",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.661095191444174,
+          "x": 2.7491667969266222,
           "y": -0.12094745290131481
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1076,10 +1076,10 @@
         "id": "GROUND-458",
         "name": "GROUND",
         "pos": {
-          "x": 2.082989549551709,
+          "x": 2.1710611550341574,
           "y": -1.0650185564403538
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1109,10 +1109,10 @@
         "id": "LED-459",
         "name": "LED",
         "pos": {
-          "x": 4.361095191444173,
+          "x": 4.4491667969266215,
           "y": 0.3540525470986853
         },
-        "groupName": "group_1796148625785",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "BUF",
@@ -1148,10 +1148,10 @@
         "id": "GROUND-467",
         "name": "GROUND",
         "pos": {
-          "x": 2.2050954753895993,
+          "x": 2.2931670808720477,
           "y": -6.242068750026659
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1181,10 +1181,10 @@
         "id": "JUNCTION-468",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.2050954753895993,
+          "x": 2.2931670808720477,
           "y": -4.532997646487622
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1205,10 +1205,10 @@
         "id": "ANALOG_SPDT_SWITCH-470",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.6319765014803678,
+          "x": 2.720048106962816,
           "y": -4.63799764648762
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1248,10 +1248,10 @@
         "id": "JUNCTION-472",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.6319765014803678,
+          "x": 2.720048106962816,
           "y": -5.112997646487621
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1272,10 +1272,10 @@
         "id": "LED-473",
         "name": "LED",
         "pos": {
-          "x": 4.361095191444172,
+          "x": 4.449166796926621,
           "y": -4.822997646487621
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "AND",
@@ -1311,10 +1311,10 @@
         "id": "TOGGLE_SWITCH-474",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.49023629620104625,
+          "x": 0.5783079016834947,
           "y": -5.112997646487621
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -1357,10 +1357,10 @@
         "id": "TOGGLE_SWITCH-476",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.49023629620104625,
+          "x": 0.5783079016834947,
           "y": -4.532997646487622
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -1403,10 +1403,10 @@
         "id": "JUNCTION-492",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.9305513195123152,
+          "x": 2.0186229249947636,
           "y": -4.532997646487622
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1427,10 +1427,10 @@
         "id": "JUNCTION-493",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.9305513195123152,
+          "x": 2.0186229249947636,
           "y": -4.74299764648762
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1451,10 +1451,10 @@
         "id": "TOGGLE_SWITCH-494",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.49023629620104714,
+          "x": 0.5783079016834956,
           "y": -9.812997245029656
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -1497,10 +1497,10 @@
         "id": "JUNCTION-497",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.0678233974509577,
+          "x": 2.155895002933406,
           "y": -10.022997245029655
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1521,10 +1521,10 @@
         "id": "ANALOG_SPDT_SWITCH-499",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.494704423541726,
+          "x": 2.5827760290241746,
           "y": -9.917997245029657
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1564,10 +1564,10 @@
         "id": "TOGGLE_SWITCH-500",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.49023629620104714,
+          "x": 0.5783079016834956,
           "y": -10.392997245029656
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -1610,10 +1610,10 @@
         "id": "JUNCTION-501",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.494704423541726,
+          "x": 2.5827760290241746,
           "y": -10.392997245029656
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1634,10 +1634,10 @@
         "id": "LED-502",
         "name": "LED",
         "pos": {
-          "x": 4.361095191444172,
+          "x": 4.449166796926621,
           "y": -10.102997245029657
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "OR",
@@ -1673,10 +1673,10 @@
         "id": "SOURCE-503",
         "name": "SOURCE",
         "pos": {
-          "x": 2.0678233974509577,
+          "x": 2.155895002933406,
           "y": -8.683926141490621
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1705,10 +1705,10 @@
         "id": "TOGGLE_SWITCH-520",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.49023629620104714,
+          "x": 0.5783079016834956,
           "y": -15.263683236278625
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -1751,10 +1751,10 @@
         "id": "ANALOG_SPDT_SWITCH-522",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.182818387056975,
+          "x": 2.2708899925394235,
           "y": -15.368683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1794,10 +1794,10 @@
         "id": "TOGGLE_SWITCH-523",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.49023629620104714,
+          "x": 0.5783079016834956,
           "y": -15.843683236278627
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -1840,10 +1840,10 @@
         "id": "LED-525",
         "name": "LED",
         "pos": {
-          "x": 4.361095191444172,
+          "x": 4.449166796926621,
           "y": -15.553683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "XOR",
@@ -1879,10 +1879,10 @@
         "id": "ANALOG_SPDT_SWITCH-527",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 3.0935444049988474,
+          "x": 3.181616010481296,
           "y": -15.368683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1922,10 +1922,10 @@
         "id": "JUNCTION-529",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.182818387056975,
+          "x": 2.2708899925394235,
           "y": -15.843683236278627
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1946,10 +1946,10 @@
         "id": "JUNCTION-530",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.6121275370759456,
+          "x": 1.700199142558394,
           "y": -15.843683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1970,10 +1970,10 @@
         "id": "JUNCTION-531",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.6121275370759456,
+          "x": 1.700199142558394,
           "y": -15.263683236278625
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1994,10 +1994,10 @@
         "id": "GROUND-536",
         "name": "GROUND",
         "pos": {
-          "x": 1.7623013219968855,
+          "x": 1.850372927479334,
           "y": -16.972754339817666
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2026,10 +2026,10 @@
         "id": "JUNCTION-537",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.432818387056975,
+          "x": 2.5208899925394235,
           "y": -15.843683236278627
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2050,10 +2050,10 @@
         "id": "SOURCE-541",
         "name": "SOURCE",
         "pos": {
-          "x": 1.7623013219968855,
+          "x": 1.850372927479334,
           "y": -14.134612132739587
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2082,10 +2082,10 @@
         "id": "JUNCTION-542",
         "name": "JUNCTION",
         "pos": {
-          "x": 3.0935444049988474,
+          "x": 3.181616010481296,
           "y": -15.973123666528766
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2106,10 +2106,10 @@
         "id": "JUNCTION-545",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.4619537521550061,
+          "x": 1.5500253576374545,
           "y": -15.973123666528766
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2130,10 +2130,10 @@
         "id": "JUNCTION-546",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.4619537521550061,
+          "x": 1.5500253576374545,
           "y": -15.843683236278627
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2154,10 +2154,10 @@
         "id": "TOGGLE_SWITCH-547",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.252946142007418,
+          "x": 7.174166796926621,
           "y": -4.53299764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -2200,10 +2200,10 @@
         "id": "SOURCE-548",
         "name": "SOURCE",
         "pos": {
-          "x": 9.491208084455241,
+          "x": 9.412428739374445,
           "y": -3.4039265429485814
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2232,10 +2232,10 @@
         "id": "JUNCTION-549",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.380841280184828,
+          "x": 8.302061935104032,
           "y": -4.53299764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2256,10 +2256,10 @@
         "id": "TOGGLE_SWITCH-551",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.252946142007418,
+          "x": 7.174166796926621,
           "y": -5.112997646487622
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -2302,10 +2302,10 @@
         "id": "JUNCTION-554",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.380841280184828,
+          "x": 8.302061935104032,
           "y": -5.11299764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2326,10 +2326,10 @@
         "id": "ANALOG_SPDT_SWITCH-555",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 8.951532130165857,
+          "x": 8.87275278508506,
           "y": -4.63799764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2369,10 +2369,10 @@
         "id": "JUNCTION-556",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.230667495263889,
+          "x": 8.151888150183092,
           "y": -5.112997646487622
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2393,10 +2393,10 @@
         "id": "JUNCTION-557",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.230667495263889,
+          "x": 8.151888150183092,
           "y": -5.24243807673776
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2417,10 +2417,10 @@
         "id": "JUNCTION-558",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.951532130165857,
+          "x": 8.87275278508506,
           "y": -5.112997646487622
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2441,10 +2441,10 @@
         "id": "GROUND-559",
         "name": "GROUND",
         "pos": {
-          "x": 8.531015065105768,
+          "x": 8.452235720024971,
           "y": -6.242068750026658
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2473,10 +2473,10 @@
         "id": "ANALOG_SPDT_SWITCH-561",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 9.862258148107731,
+          "x": 9.783478803026934,
           "y": -4.63799764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2516,10 +2516,10 @@
         "id": "JUNCTION-562",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.862258148107731,
+          "x": 9.783478803026934,
           "y": -5.24243807673776
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2540,10 +2540,10 @@
         "id": "LED-563",
         "name": "LED",
         "pos": {
-          "x": 11.133097297652197,
+          "x": 11.0543179525714,
           "y": -4.822997646487621
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "NAND",
@@ -2579,10 +2579,10 @@
         "id": "JUNCTION-566",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.491208084455241,
+          "x": 9.412428739374445,
           "y": -4.53299764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2603,10 +2603,10 @@
         "id": "JUNCTION-569",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.531015065105768,
+          "x": 8.452235720024971,
           "y": -4.742997646487619
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2627,10 +2627,10 @@
         "id": "JUNCTION-574",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.531015065105768,
+          "x": 8.452235720024971,
           "y": -4.53299764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2651,10 +2651,10 @@
         "id": "JUNCTION-575",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.531015065105768,
+          "x": 8.452235720024971,
           "y": -4.279258470599594
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2675,10 +2675,10 @@
         "id": "JUNCTION-576",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.491208084455241,
+          "x": 9.412428739374445,
           "y": -4.279258470599594
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2699,10 +2699,10 @@
         "id": "TOGGLE_SWITCH-577",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.252946142007418,
+          "x": 7.174166796926621,
           "y": -9.812997245029656
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -2745,10 +2745,10 @@
         "id": "SOURCE-578",
         "name": "SOURCE",
         "pos": {
-          "x": 8.415762710376717,
+          "x": 8.33698336529592,
           "y": -8.683926141490623
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2777,10 +2777,10 @@
         "id": "JUNCTION-579",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.221491545359996,
+          "x": 8.142712200279199,
           "y": -9.812997245029656
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2801,10 +2801,10 @@
         "id": "TOGGLE_SWITCH-581",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.252946142007418,
+          "x": 7.174166796926621,
           "y": -10.392997245029658
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -2847,10 +2847,10 @@
         "id": "JUNCTION-582",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.415762710376717,
+          "x": 8.33698336529592,
           "y": -11.172068348568697
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2871,10 +2871,10 @@
         "id": "JUNCTION-584",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.221491545359996,
+          "x": 8.142712200279199,
           "y": -10.36424042860533
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2895,10 +2895,10 @@
         "id": "ANALOG_SPDT_SWITCH-585",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 8.948017298246443,
+          "x": 8.869237953165646,
           "y": -9.917997245029657
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2938,10 +2938,10 @@
         "id": "JUNCTION-586",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.156585996124049,
+          "x": 8.077806651043252,
           "y": -10.392997245029658
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2962,10 +2962,10 @@
         "id": "JUNCTION-587",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.156585996124049,
+          "x": 8.077806651043252,
           "y": -10.609581439466515
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2986,10 +2986,10 @@
         "id": "JUNCTION-588",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.948017298246443,
+          "x": 8.869237953165646,
           "y": -10.36424042860533
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3010,10 +3010,10 @@
         "id": "GROUND-589",
         "name": "GROUND",
         "pos": {
-          "x": 8.415762710376717,
+          "x": 8.33698336529592,
           "y": -11.522068348568697
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3042,10 +3042,10 @@
         "id": "ANALOG_SPDT_SWITCH-591",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 9.858743316188315,
+          "x": 9.779963971107518,
           "y": -9.917997245029657
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3085,10 +3085,10 @@
         "id": "JUNCTION-592",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.858743316188315,
+          "x": 9.779963971107518,
           "y": -10.609581439466515
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3109,10 +3109,10 @@
         "id": "LED-593",
         "name": "LED",
         "pos": {
-          "x": 11.133097297652197,
+          "x": 11.0543179525714,
           "y": -10.102997245029657
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "NOR",
@@ -3148,10 +3148,10 @@
         "id": "SOURCE-599",
         "name": "SOURCE",
         "pos": {
-          "x": 8.517841486919085,
+          "x": 8.439062141838289,
           "y": -14.133130881033514
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3180,10 +3180,10 @@
         "id": "JUNCTION-601",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.367667701998146,
+          "x": 8.288888356917349,
           "y": -15.265164487984702
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3204,10 +3204,10 @@
         "id": "ANALOG_SPDT_SWITCH-602",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 8.938358551979174,
+          "x": 8.859579206898378,
           "y": -15.370164487984699
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3247,10 +3247,10 @@
         "id": "TOGGLE_SWITCH-603",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.252946142007418,
+          "x": 7.174166796926621,
           "y": -15.265164487984702
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -3293,10 +3293,10 @@
         "id": "TOGGLE_SWITCH-605",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 7.252946142007418,
+          "x": 7.174166796926621,
           "y": -15.8451644879847
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -3339,10 +3339,10 @@
         "id": "JUNCTION-606",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.47803450626856,
+          "x": 9.399255161187764,
           "y": -15.475164487984703
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3363,10 +3363,10 @@
         "id": "JUNCTION-607",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.367667701998146,
+          "x": 8.288888356917349,
           "y": -15.8451644879847
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3387,10 +3387,10 @@
         "id": "JUNCTION-608",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.217493917077206,
+          "x": 8.13871457199641,
           "y": -15.8451644879847
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3411,10 +3411,10 @@
         "id": "JUNCTION-610",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.938358551979174,
+          "x": 8.859579206898378,
           "y": -15.8451644879847
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3435,10 +3435,10 @@
         "id": "JUNCTION-612",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.288358551979174,
+          "x": 9.209579206898377,
           "y": -15.8451644879847
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3459,10 +3459,10 @@
         "id": "JUNCTION-613",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.217493917077206,
+          "x": 8.13871457199641,
           "y": -15.974604918234842
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3483,10 +3483,10 @@
         "id": "JUNCTION-614",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.849084569921047,
+          "x": 9.77030522484025,
           "y": -15.974604918234842
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3507,10 +3507,10 @@
         "id": "LED-615",
         "name": "LED",
         "pos": {
-          "x": 11.133097297652197,
+          "x": 11.0543179525714,
           "y": -15.555164487984701
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "attachedLabel": {
             "text": "XNOR",
@@ -3546,10 +3546,10 @@
         "id": "GROUND-616",
         "name": "GROUND",
         "pos": {
-          "x": 8.517841486919087,
+          "x": 8.43906214183829,
           "y": -16.974235591523737
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3578,10 +3578,10 @@
         "id": "JUNCTION-634",
         "name": "JUNCTION",
         "pos": {
-          "x": 10.324084569921046,
+          "x": 10.24530522484025,
           "y": -15.555164487984701
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3602,10 +3602,10 @@
         "id": "JUNCTION-635",
         "name": "JUNCTION",
         "pos": {
-          "x": 10.324084569921046,
+          "x": 10.24530522484025,
           "y": -15.370164487984699
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3626,10 +3626,10 @@
         "id": "JUNCTION-640",
         "name": "JUNCTION",
         "pos": {
-          "x": 3.5685444049988475,
+          "x": 3.6566160104812955,
           "y": -15.553683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3650,10 +3650,10 @@
         "id": "JUNCTION-641",
         "name": "JUNCTION",
         "pos": {
-          "x": 3.5685444049988475,
+          "x": 3.6566160104812955,
           "y": -15.368683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3674,10 +3674,10 @@
         "id": "JUNCTION-646",
         "name": "JUNCTION",
         "pos": {
-          "x": 10.333743316188315,
+          "x": 10.254963971107518,
           "y": -10.102997245029657
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3698,10 +3698,10 @@
         "id": "JUNCTION-647",
         "name": "JUNCTION",
         "pos": {
-          "x": 10.333743316188315,
+          "x": 10.254963971107518,
           "y": -9.917997245029657
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3722,10 +3722,10 @@
         "id": "JUNCTION-648",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.487693252535827,
+          "x": 9.40891390745503,
           "y": -10.022997245029659
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3746,10 +3746,10 @@
         "id": "JUNCTION-649",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.487693252535827,
+          "x": 9.40891390745503,
           "y": -10.499056394892177
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3770,10 +3770,10 @@
         "id": "JUNCTION-650",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.415762710376717,
+          "x": 8.33698336529592,
           "y": -10.499056394892177
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3794,10 +3794,10 @@
         "id": "JUNCTION-651",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.415762710376717,
+          "x": 8.33698336529592,
           "y": -10.022997245029657
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3818,10 +3818,10 @@
         "id": "JUNCTION-656",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.9697044235417263,
+          "x": 3.0577760290241747,
           "y": -10.102997245029657
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3842,10 +3842,10 @@
         "id": "JUNCTION-657",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.9697044235417263,
+          "x": 3.0577760290241747,
           "y": -9.917997245029657
         },
-        "groupName": "group_1796148640983",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3866,10 +3866,10 @@
         "id": "JUNCTION-661",
         "name": "JUNCTION",
         "pos": {
-          "x": 10.33725814810773,
+          "x": 10.258478803026934,
           "y": -4.822997646487621
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3890,10 +3890,10 @@
         "id": "JUNCTION-662",
         "name": "JUNCTION",
         "pos": {
-          "x": 10.33725814810773,
+          "x": 10.258478803026934,
           "y": -4.63799764648762
         },
-        "groupName": "group_1796148635871",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3914,10 +3914,10 @@
         "id": "JUNCTION-663",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.517841486919085,
+          "x": 8.439062141838289,
           "y": -15.4751644879847
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3938,10 +3938,10 @@
         "id": "JUNCTION-664",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.517841486919087,
+          "x": 8.43906214183829,
           "y": -15.265164487984702
         },
-        "groupName": "group_1796148651814",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3962,10 +3962,10 @@
         "id": "JUNCTION-665",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.7623013219968855,
+          "x": 1.850372927479334,
           "y": -15.473683236278626
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3986,10 +3986,10 @@
         "id": "JUNCTION-668",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.7623013219968855,
+          "x": 1.850372927479334,
           "y": -15.0220551690587
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -4010,10 +4010,10 @@
         "id": "JUNCTION-669",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.7623013219968855,
+          "x": 1.850372927479334,
           "y": -15.0220551690587
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -4034,10 +4034,10 @@
         "id": "JUNCTION-670",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.7623013219968855,
+          "x": 1.850372927479334,
           "y": -15.263683236278625
         },
-        "groupName": "group_1796148655808",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -4058,10 +4058,10 @@
         "id": "JUNCTION-671",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.415762710376717,
+          "x": 8.33698336529592,
           "y": -9.812997245029656
         },
-        "groupName": "group_1796148646672",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -4082,10 +4082,10 @@
         "id": "JUNCTION-680",
         "name": "JUNCTION",
         "pos": {
-          "x": 3.106976501480368,
+          "x": 3.1950481069628163,
           "y": -4.822997646487621
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -4106,10 +4106,10 @@
         "id": "JUNCTION-681",
         "name": "JUNCTION",
         "pos": {
-          "x": 3.106976501480368,
+          "x": 3.1950481069628163,
           "y": -4.63799764648762
         },
-        "groupName": "group_1796148630301",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -4130,7 +4130,7 @@
         "id": "TEXT-688",
         "name": "TEXT",
         "pos": {
-          "x": 2.4256657438226092,
+          "x": 2.5137373493050577,
           "y": 2.6300564023394926
         },
         "groupName": null,
@@ -4159,7 +4159,7 @@
         "id": "TEXT-689",
         "name": "TEXT",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": 2.630056402339492
         },
         "groupName": null,
@@ -4188,7 +4188,7 @@
         "id": "TEXT-690",
         "name": "TEXT",
         "pos": {
-          "x": 2.4256657438226097,
+          "x": 2.513737349305058,
           "y": -2.5469937912468135
         },
         "groupName": null,
@@ -4217,7 +4217,7 @@
         "id": "TEXT-691",
         "name": "TEXT",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": -2.5469937912468135
         },
         "groupName": null,
@@ -4246,7 +4246,7 @@
         "id": "TEXT-694",
         "name": "TEXT",
         "pos": {
-          "x": 2.4256657438226097,
+          "x": 2.513737349305058,
           "y": -7.826993389788859
         },
         "groupName": null,
@@ -4275,7 +4275,7 @@
         "id": "TEXT-695",
         "name": "TEXT",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": -7.826993389788859
         },
         "groupName": null,
@@ -4304,7 +4304,7 @@
         "id": "TEXT-696",
         "name": "TEXT",
         "pos": {
-          "x": 9.193021719829808,
+          "x": 9.114242374749011,
           "y": -13.27767938103782
         },
         "groupName": null,
@@ -4333,7 +4333,7 @@
         "id": "TEXT-697",
         "name": "TEXT",
         "pos": {
-          "x": 2.425665743822611,
+          "x": 2.5137373493050594,
           "y": -13.27767938103782
         },
         "groupName": null,
@@ -5408,20 +5408,34 @@
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-470-input-a"
       }
     ],
-    "nextComponentId": 699,
+    "nextComponentId": 700,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
-      "lockedGroups": [],
+      "lockedGroups": [
+        {
+          "id": 30,
+          "componentIds": [
+            "RECTANGLE-682",
+            "RECTANGLE-685",
+            "RECTANGLE-660",
+            "RECTANGLE-679",
+            "RECTANGLE-645",
+            "RECTANGLE-655",
+            "RECTANGLE-637",
+            "RECTANGLE-626"
+          ]
+        }
+      ],
       "nextHiddenGroupId": 2,
-      "nextLockedGroupId": 30
+      "nextLockedGroupId": 31
     }
   },
   "workspace": {
     "center": {
-      "x": 5.363792301496851,
-      "y": -4.460984079464074
+      "x": 5.734792846309641,
+      "y": -3.035961689883326
     },
-    "zoom": 0.5142255224044772
+    "zoom": 0.8064661528769885
   }
 }
