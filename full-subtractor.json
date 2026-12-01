@@ -2,7 +2,7 @@
   "format": "digital-logic-simulator-project",
   "version": 5,
   "meta": {
-    "id": "full-subtractor-using-logic-gates",
+    "id": "full-subtractor",
     "title": "Full Subtractor Using Logic Gates",
     "description": "Subtract B and Borrow In (Bin) from one-bit input A using XOR, NOT, AND, and OR gates. Toggle A, B, and Bin; the Difference and Borrow Out LEDs show the result.",
     "category": "Arithmetic",
