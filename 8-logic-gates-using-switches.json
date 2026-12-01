@@ -23,7 +23,7 @@
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-12-01T18:27:47.575Z",
+    "updatedAt": "2026-12-01T18:48:42.556Z",
     "fileName": "8-logic-gates-using-switches",
     "autoFileName": true
   },
@@ -349,7 +349,7 @@
         "name": "TEXT",
         "pos": {
           "x": 5.811666796926621,
-          "y": 4.899701520861795
+          "y": 4.682835815366591
         },
         "groupName": "group_1796148556235",
         "geometry": {
@@ -378,7 +378,7 @@
         "name": "TEXT",
         "pos": {
           "x": 5.811666796926621,
-          "y": 4.3713877602309585
+          "y": 4.154522054735755
         },
         "groupName": "group_1796148556235",
         "geometry": {
@@ -407,9 +407,9 @@
         "name": "TEXT",
         "pos": {
           "x": 5.811666796926621,
-          "y": -17.71213128016178
+          "y": -18.89831161361151
         },
-        "groupName": "group_1796149581957",
+        "groupName": "group_1796150819826",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -436,9 +436,9 @@
         "name": "TEXT",
         "pos": {
           "x": 5.811666796926621,
-          "y": -18.04213128016178
+          "y": -19.22831161361151
         },
-        "groupName": "group_1796149581957",
+        "groupName": "group_1796150819826",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -452,7 +452,7 @@
             "bottom": false
           },
           "state": {
-            "text": "NOT = ¬A   •   AND = A ∧ B   •   OR = A ∨ B",
+            "text": "BUFFER = A  •  NOT = ¬A   •   AND = A ∧ B   •   OR = A ∨ B",
             "fontSize": 0.2,
             "color": "#bdae98",
             "bold": false,
@@ -465,9 +465,9 @@
         "name": "TEXT",
         "pos": {
           "x": 5.811666796926621,
-          "y": -18.372131280161778
+          "y": -19.558311613611508
         },
-        "groupName": "group_1796149581957",
+        "groupName": "group_1796150819826",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -494,9 +494,9 @@
         "name": "TEXT",
         "pos": {
           "x": 5.811666796926621,
-          "y": -18.726530537549422
+          "y": -19.912710870999152
         },
-        "groupName": "group_1796149581957",
+        "groupName": "group_1796150819826",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -5419,9 +5419,9 @@
   },
   "workspace": {
     "center": {
-      "x": 6.377604181703746,
-      "y": -6.845610611773222
+      "x": 5.363792301496851,
+      "y": -4.460984079464074
     },
-    "zoom": 0.5142255224044784
+    "zoom": 0.5142255224044772
   }
 }
