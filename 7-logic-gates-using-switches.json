@@ -2,9 +2,9 @@
   "format": "digital-logic-simulator-project",
   "version": 5,
   "meta": {
-    "id": "7-logic-gates-using-switches",
-    "title": "7 Logic Gates Using Switches",
-    "description": "Build all seven basic logic gates—NOT, AND, OR, NAND, NOR, XOR, and XNOR—using only Analog SPDT switches. Toggle the inputs and explore how switching circuits implement Boolean logic without built-in logic gates.",
+    "id": "8-logic-gates-using-switches",
+    "title": "8 Logic Gates Using Switches",
+    "description": "Build all seven basic logic gates—BUF, NOT, AND, OR, NAND, NOR, XOR, and XNOR—using only Analog SPDT switches. Toggle the inputs and explore how switching circuits implement Boolean logic without built-in logic gates.",
     "category": "Logic Gates",
     "difficulty": "beginner",
     "tags": [
@@ -23,20 +23,20 @@
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-12-01T12:22:53.606Z",
-    "fileName": "7-logic-gates-using-switches",
+    "updatedAt": "2026-12-01T18:27:47.575Z",
+    "fileName": "8-logic-gates-using-switches",
     "autoFileName": true
   },
   "circuit": {
     "components": [
       {
-        "id": "TEXT-332",
-        "name": "TEXT",
+        "id": "RECTANGLE-685",
+        "name": "RECTANGLE",
         "pos": {
-          "x": -9.199034195385945,
-          "y": 0.5979582144725281
+          "x": 9.193021719829808,
+          "y": 0.35405254709868395
         },
-        "groupName": null,
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -50,7 +50,322 @@
             "bottom": false
           },
           "state": {
-            "text": "7 Logic Gates Using Switches",
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "RECTANGLE-682",
+        "name": "RECTANGLE",
+        "pos": {
+          "x": 2.42566574382261,
+          "y": 0.35405254709868506
+        },
+        "groupName": "group_1796148625785",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "RECTANGLE-679",
+        "name": "RECTANGLE",
+        "pos": {
+          "x": 2.42566574382261,
+          "y": -4.822997646487621
+        },
+        "groupName": "group_1796148630301",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "RECTANGLE-660",
+        "name": "RECTANGLE",
+        "pos": {
+          "x": 9.193021719829808,
+          "y": -4.822997646487621
+        },
+        "groupName": "group_1796148635871",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "RECTANGLE-655",
+        "name": "RECTANGLE",
+        "pos": {
+          "x": 2.4256657438226106,
+          "y": -10.102997245029657
+        },
+        "groupName": "group_1796148640983",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "RECTANGLE-645",
+        "name": "RECTANGLE",
+        "pos": {
+          "x": 9.193021719829808,
+          "y": -10.102997245029657
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "RECTANGLE-637",
+        "name": "RECTANGLE",
+        "pos": {
+          "x": 2.42566574382261,
+          "y": -15.553683236278626
+        },
+        "groupName": "group_1796148655808",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "RECTANGLE-626",
+        "name": "RECTANGLE",
+        "pos": {
+          "x": 9.193021719829808,
+          "y": -15.555164487984701
+        },
+        "groupName": "group_1796148651814",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "width": 2.472534952146699,
+            "height": 1.4305260035800007,
+            "color": "#808080",
+            "strokeWidth": 1,
+            "strokeOpacity": 1,
+            "directionAngle": 0,
+            "borderRadius": 0.2,
+            "fillColor": "#ffffff",
+            "fillEnabled": true,
+            "fillOpacity": 0.1
+          }
+        }
+      },
+      {
+        "id": "ANALOG_SPDT_SWITCH-609",
+        "name": "ANALOG_SPDT_SWITCH",
+        "pos": {
+          "x": 9.849084569921047,
+          "y": -15.370164487984699
+        },
+        "groupName": "group_1796148651814",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "flipX": true,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-a": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": true
+            },
+            "output-b": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": true
+            },
+            "output-c": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": true
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": true,
+            "flipX": true,
+            "flipY": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-332",
+        "name": "TEXT",
+        "pos": {
+          "x": 5.811666796926621,
+          "y": 4.899701520861795
+        },
+        "groupName": "group_1796148556235",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "8 Logic Gates Using Switches",
             "fontSize": 0.5,
             "color": "#e9e9e9",
             "bold": true,
@@ -62,10 +377,10 @@
         "id": "TEXT-333",
         "name": "TEXT",
         "pos": {
-          "x": -9.199034195385945,
-          "y": 0.06795821447252803
+          "x": 5.811666796926621,
+          "y": 4.3713877602309585
         },
-        "groupName": null,
+        "groupName": "group_1796148556235",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -91,10 +406,10 @@
         "id": "TEXT-334",
         "name": "TEXT",
         "pos": {
-          "x": -9.199034195385945,
-          "y": -12.712041785527468
+          "x": 5.811666796926621,
+          "y": -17.71213128016178
         },
-        "groupName": null,
+        "groupName": "group_1796149581957",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -120,10 +435,10 @@
         "id": "TEXT-335",
         "name": "TEXT",
         "pos": {
-          "x": -9.199034195385945,
-          "y": -13.052041785527468
+          "x": 5.811666796926621,
+          "y": -18.04213128016178
         },
-        "groupName": null,
+        "groupName": "group_1796149581957",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -149,10 +464,10 @@
         "id": "TEXT-336",
         "name": "TEXT",
         "pos": {
-          "x": -9.199034195385945,
-          "y": -13.392041785527468
+          "x": 5.811666796926621,
+          "y": -18.372131280161778
         },
-        "groupName": null,
+        "groupName": "group_1796149581957",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -178,10 +493,10 @@
         "id": "TEXT-337",
         "name": "TEXT",
         "pos": {
-          "x": -9.199034195385945,
-          "y": -13.732041785527468
+          "x": 5.811666796926621,
+          "y": -18.726530537549422
         },
-        "groupName": null,
+        "groupName": "group_1796149581957",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -207,10 +522,10 @@
         "id": "PUSH_BUTTON-338",
         "name": "PUSH_BUTTON",
         "pos": {
-          "x": 6.812726001916885,
-          "y": 0.48588084923775055
+          "x": 7.252946142007418,
+          "y": 0.33373780263826824
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -253,10 +568,10 @@
         "id": "SOURCE-339",
         "name": "SOURCE",
         "pos": {
-          "x": 8.565996131470897,
-          "y": 1.5858808492377507
+          "x": 9.00621627156143,
+          "y": 1.7731236506377241
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -285,10 +600,10 @@
         "id": "GROUND-340",
         "name": "GROUND",
         "pos": {
-          "x": 8.565996131470897,
-          "y": -0.9291690992340996
+          "x": 9.00621627156143,
+          "y": -1.065018556440355
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -317,10 +632,10 @@
         "id": "ANALOG_SPDT_SWITCH-343",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 8.992877157561665,
-          "y": 0.48588084923775055
+          "x": 9.433097297652198,
+          "y": 0.35405254709868395
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -360,10 +675,10 @@
         "id": "LED-351",
         "name": "LED",
         "pos": {
-          "x": 10.692877157561666,
-          "y": 0.48588084923775055
+          "x": 11.1330972976522,
+          "y": 0.35405254709868395
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "attachedLabel": {
             "text": "NOT",
@@ -399,10 +714,10 @@
         "id": "JUNCTION-417",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.565996131470897,
-          "y": 0.38088084923775056
+          "x": 9.00621627156143,
+          "y": 0.24905254709868396
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -423,10 +738,10 @@
         "id": "JUNCTION-423",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.992877157561665,
-          "y": 0.010880849237750456
+          "x": 9.433097297652198,
+          "y": -0.12094745290131625
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -447,10 +762,10 @@
         "id": "JUNCTION-424",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.22943664451628,
-          "y": 0.010880849237750456
+          "x": 8.669656784606813,
+          "y": -0.12094745290131625
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -471,10 +786,10 @@
         "id": "JUNCTION-425",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.22943664451628,
-          "y": 0.48588084923775055
+          "x": 8.669656784606813,
+          "y": 0.33373780263826824
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -495,10 +810,10 @@
         "id": "JUNCTION-445",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.565996131470897,
-          "y": 0.5908808492377505
+          "x": 9.00621627156143,
+          "y": 0.4590525470986839
         },
-        "groupName": "group_1796127609346",
+        "groupName": "group_1796148619213",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -519,10 +834,10 @@
         "id": "PUSH_BUTTON-448",
         "name": "PUSH_BUTTON",
         "pos": {
-          "x": 0.7352407177844125,
-          "y": 0.46556610477733495
+          "x": 0.49023629620104714,
+          "y": 0.3540525470986853
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -565,14 +880,15 @@
         "id": "SOURCE-449",
         "name": "SOURCE",
         "pos": {
-          "x": 2.4792185869367707,
-          "y": -0.908854354773684
+          "x": 2.2199302388818953,
+          "y": 1.7731236506377237
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 2,
+          "flipY": true,
           "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
@@ -597,10 +913,10 @@
         "id": "JUNCTION-450",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.142659099982154,
-          "y": 0.46556610477733495
+          "x": 1.8976546783987889,
+          "y": 0.3540525470986853
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -621,10 +937,10 @@
         "id": "JUNCTION-451",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.4792185869367707,
-          "y": 0.5705661047773349
+          "x": 2.082989549551709,
+          "y": 0.45905254709868526
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -645,10 +961,10 @@
         "id": "JUNCTION-453",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.142659099982154,
-          "y": -0.009433895222665134
+          "x": 1.8976546783987889,
+          "y": -0.12094745290131481
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -669,10 +985,10 @@
         "id": "JUNCTION-454",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.4792185869367707,
-          "y": 0.360566104777335
+          "x": 2.2199302388818953,
+          "y": 0.2490525470986853
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -693,10 +1009,10 @@
         "id": "ANALOG_SPDT_SWITCH-455",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.906099613027539,
-          "y": 0.46556610477733495
+          "x": 2.661095191444174,
+          "y": 0.3540525470986853
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -736,10 +1052,10 @@
         "id": "JUNCTION-456",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.906099613027539,
-          "y": -0.009433895222665134
+          "x": 2.661095191444174,
+          "y": -0.12094745290131481
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -760,14 +1076,15 @@
         "id": "GROUND-458",
         "name": "GROUND",
         "pos": {
-          "x": 2.4792185869367707,
-          "y": 1.565566104777335
+          "x": 2.082989549551709,
+          "y": -1.0650185564403538
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 2,
+          "flipY": true,
           "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
@@ -792,10 +1109,10 @@
         "id": "LED-459",
         "name": "LED",
         "pos": {
-          "x": 4.6060996130275385,
-          "y": 0.46556610477733495
+          "x": 4.361095191444173,
+          "y": 0.3540525470986853
         },
-        "groupName": "group_1796127606035",
+        "groupName": "group_1796148625785",
         "geometry": {
           "attachedLabel": {
             "text": "BUF",
@@ -831,14 +1148,15 @@
         "id": "GROUND-467",
         "name": "GROUND",
         "pos": {
-          "x": 2.4500998969729655,
-          "y": -2.847784070764369
+          "x": 2.2050954753895993,
+          "y": -6.242068750026659
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 2,
+          "flipY": true,
           "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
@@ -863,10 +1181,10 @@
         "id": "JUNCTION-468",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.4500998969729655,
-          "y": -3.842784070764369
+          "x": 2.2050954753895993,
+          "y": -4.532997646487622
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -887,10 +1205,10 @@
         "id": "ANALOG_SPDT_SWITCH-470",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.876980923063734,
-          "y": -3.9477840707643685
+          "x": 2.6319765014803678,
+          "y": -4.63799764648762
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -930,10 +1248,10 @@
         "id": "JUNCTION-472",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.876980923063734,
-          "y": -4.422784070764369
+          "x": 2.6319765014803678,
+          "y": -5.112997646487621
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -954,10 +1272,10 @@
         "id": "LED-473",
         "name": "LED",
         "pos": {
-          "x": 4.6060996130275385,
-          "y": -3.9477840707643685
+          "x": 4.361095191444172,
+          "y": -4.822997646487621
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "attachedLabel": {
             "text": "AND",
@@ -993,10 +1311,10 @@
         "id": "TOGGLE_SWITCH-474",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.7352407177844125,
-          "y": -4.422784070764369
+          "x": 0.49023629620104625,
+          "y": -5.112997646487621
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -1039,10 +1357,10 @@
         "id": "TOGGLE_SWITCH-476",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.7352407177844125,
-          "y": -3.842784070764369
+          "x": 0.49023629620104625,
+          "y": -4.532997646487622
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -1085,10 +1403,10 @@
         "id": "JUNCTION-492",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.1755557410956814,
-          "y": -3.842784070764369
+          "x": 1.9305513195123152,
+          "y": -4.532997646487622
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1109,10 +1427,10 @@
         "id": "JUNCTION-493",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.1755557410956814,
-          "y": -4.052784070764368
+          "x": 1.9305513195123152,
+          "y": -4.74299764648762
         },
-        "groupName": "group_1796127638903",
+        "groupName": "group_1796148630301",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1133,10 +1451,10 @@
         "id": "TOGGLE_SWITCH-494",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.7352407177844125,
-          "y": -7.360837191681929
+          "x": 0.49023629620104714,
+          "y": -9.812997245029656
         },
-        "groupName": "group_1796127635054",
+        "groupName": "group_1796148640983",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -1179,10 +1497,10 @@
         "id": "JUNCTION-497",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.312827819034323,
-          "y": -7.570837191681928
+          "x": 2.0678233974509577,
+          "y": -10.022997245029655
         },
-        "groupName": "group_1796127635054",
+        "groupName": "group_1796148640983",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1203,10 +1521,10 @@
         "id": "ANALOG_SPDT_SWITCH-499",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.7397088451250915,
-          "y": -7.4658371916819295
+          "x": 2.494704423541726,
+          "y": -9.917997245029657
         },
-        "groupName": "group_1796127635054",
+        "groupName": "group_1796148640983",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1246,10 +1564,10 @@
         "id": "TOGGLE_SWITCH-500",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.7352407177844125,
-          "y": -7.940837191681929
+          "x": 0.49023629620104714,
+          "y": -10.392997245029656
         },
-        "groupName": "group_1796127635054",
+        "groupName": "group_1796148640983",
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -1292,10 +1610,10 @@
         "id": "JUNCTION-501",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.7397088451250915,
-          "y": -7.940837191681929
+          "x": 2.494704423541726,
+          "y": -10.392997245029656
         },
-        "groupName": "group_1796127635054",
+        "groupName": "group_1796148640983",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1316,10 +1634,10 @@
         "id": "LED-502",
         "name": "LED",
         "pos": {
-          "x": 4.6060996130275385,
-          "y": -7.4658371916819295
+          "x": 4.361095191444172,
+          "y": -10.102997245029657
         },
-        "groupName": "group_1796127635054",
+        "groupName": "group_1796148640983",
         "geometry": {
           "attachedLabel": {
             "text": "OR",
@@ -1355,10 +1673,10 @@
         "id": "SOURCE-503",
         "name": "SOURCE",
         "pos": {
-          "x": 2.312827819034323,
-          "y": -6.365837191681928
+          "x": 2.0678233974509577,
+          "y": -8.683926141490621
         },
-        "groupName": "group_1796127635054",
+        "groupName": "group_1796148640983",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1387,10 +1705,10 @@
         "id": "TOGGLE_SWITCH-520",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.7352407177844125,
-          "y": -10.623939157326962
+          "x": 0.49023629620104714,
+          "y": -15.263683236278625
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -1433,10 +1751,10 @@
         "id": "ANALOG_SPDT_SWITCH-522",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 2.4278228086403404,
-          "y": -10.728939157326963
+          "x": 2.182818387056975,
+          "y": -15.368683236278626
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1476,10 +1794,10 @@
         "id": "TOGGLE_SWITCH-523",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 0.7352407177844125,
-          "y": -11.203939157326964
+          "x": 0.49023629620104714,
+          "y": -15.843683236278627
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -1522,10 +1840,10 @@
         "id": "LED-525",
         "name": "LED",
         "pos": {
-          "x": 4.606099613027538,
-          "y": -10.728939157326963
+          "x": 4.361095191444172,
+          "y": -15.553683236278626
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "attachedLabel": {
             "text": "XOR",
@@ -1561,10 +1879,10 @@
         "id": "ANALOG_SPDT_SWITCH-527",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 3.3385488265822127,
-          "y": -10.728939157326963
+          "x": 3.0935444049988474,
+          "y": -15.368683236278626
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1604,10 +1922,10 @@
         "id": "JUNCTION-529",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.4278228086403404,
-          "y": -11.203939157326964
+          "x": 2.182818387056975,
+          "y": -15.843683236278627
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1628,10 +1946,10 @@
         "id": "JUNCTION-530",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.857131958659311,
-          "y": -11.203939157326962
+          "x": 1.6121275370759456,
+          "y": -15.843683236278626
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1652,34 +1970,10 @@
         "id": "JUNCTION-531",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.857131958659311,
-          "y": -10.623939157326962
+          "x": 1.6121275370759456,
+          "y": -15.263683236278625
         },
-        "groupName": "group_1796127631595",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-533",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 2.007305743580251,
-          "y": -10.833939157326963
-        },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1700,10 +1994,10 @@
         "id": "GROUND-536",
         "name": "GROUND",
         "pos": {
-          "x": 2.007305743580251,
-          "y": -12.225916171311258
+          "x": 1.7623013219968855,
+          "y": -16.972754339817666
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1732,34 +2026,10 @@
         "id": "JUNCTION-537",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.6778228086403404,
-          "y": -11.203939157326964
+          "x": 2.432818387056975,
+          "y": -15.843683236278627
         },
-        "groupName": "group_1796127631595",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-538",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 2.007305743580251,
-          "y": -10.623939157326962
-        },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1780,10 +2050,10 @@
         "id": "SOURCE-541",
         "name": "SOURCE",
         "pos": {
-          "x": 2.007305743580251,
-          "y": -9.628939157326961
+          "x": 1.7623013219968855,
+          "y": -14.134612132739587
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1812,10 +2082,10 @@
         "id": "JUNCTION-542",
         "name": "JUNCTION",
         "pos": {
-          "x": 3.3385488265822127,
-          "y": -11.333379587577102
+          "x": 3.0935444049988474,
+          "y": -15.973123666528766
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1836,10 +2106,10 @@
         "id": "JUNCTION-545",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.7069581737383714,
-          "y": -11.333379587577102
+          "x": 1.4619537521550061,
+          "y": -15.973123666528766
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1860,10 +2130,10 @@
         "id": "JUNCTION-546",
         "name": "JUNCTION",
         "pos": {
-          "x": 1.7069581737383714,
-          "y": -11.203939157326964
+          "x": 1.4619537521550061,
+          "y": -15.843683236278627
         },
-        "groupName": "group_1796127631595",
+        "groupName": "group_1796148655808",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1884,10 +2154,10 @@
         "id": "TOGGLE_SWITCH-547",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 6.812726001916885,
-          "y": -3.9760629397354164
+          "x": 7.252946142007418,
+          "y": -4.53299764648762
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -1930,10 +2200,10 @@
         "id": "SOURCE-548",
         "name": "SOURCE",
         "pos": {
-          "x": 9.050987944364708,
-          "y": -2.7145052017933198
+          "x": 9.491208084455241,
+          "y": -3.4039265429485814
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1962,10 +2232,10 @@
         "id": "JUNCTION-549",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.940621140094295,
-          "y": -3.9760629397354164
+          "x": 8.380841280184828,
+          "y": -4.53299764648762
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1986,10 +2256,10 @@
         "id": "TOGGLE_SWITCH-551",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 6.812726001916885,
-          "y": -4.556062939735418
+          "x": 7.252946142007418,
+          "y": -5.112997646487622
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -2032,10 +2302,10 @@
         "id": "JUNCTION-554",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.940621140094295,
-          "y": -4.556062939735416
+          "x": 8.380841280184828,
+          "y": -5.11299764648762
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2056,10 +2326,10 @@
         "id": "ANALOG_SPDT_SWITCH-555",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 8.511311990075324,
-          "y": -4.081062939735417
+          "x": 8.951532130165857,
+          "y": -4.63799764648762
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2099,10 +2369,10 @@
         "id": "JUNCTION-556",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.790447355173356,
-          "y": -4.556062939735418
+          "x": 8.230667495263889,
+          "y": -5.112997646487622
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2123,10 +2393,10 @@
         "id": "JUNCTION-557",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.790447355173356,
-          "y": -4.685503369985557
+          "x": 8.230667495263889,
+          "y": -5.24243807673776
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2147,10 +2417,10 @@
         "id": "JUNCTION-558",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.511311990075324,
-          "y": -4.556062939735418
+          "x": 8.951532130165857,
+          "y": -5.112997646487622
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2171,15 +2441,14 @@
         "id": "GROUND-559",
         "name": "GROUND",
         "pos": {
-          "x": 8.006329991352871,
-          "y": -2.7145052017933198
+          "x": 8.531015065105768,
+          "y": -6.242068750026658
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
           "rotation": 0,
-          "flipY": true,
           "size": 1,
           "terminalsInverted": false,
           "terminalSidesInverted": {
@@ -2204,10 +2473,10 @@
         "id": "ANALOG_SPDT_SWITCH-561",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 9.422038008017198,
-          "y": -4.081062939735417
+          "x": 9.862258148107731,
+          "y": -4.63799764648762
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2247,10 +2516,10 @@
         "id": "JUNCTION-562",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.422038008017198,
-          "y": -4.685503369985557
+          "x": 9.862258148107731,
+          "y": -5.24243807673776
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2271,10 +2540,10 @@
         "id": "LED-563",
         "name": "LED",
         "pos": {
-          "x": 10.692877157561664,
-          "y": -4.081062939735417
+          "x": 11.133097297652197,
+          "y": -4.822997646487621
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "attachedLabel": {
             "text": "NAND",
@@ -2310,10 +2579,10 @@
         "id": "JUNCTION-566",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.050987944364708,
-          "y": -3.976062939735417
+          "x": 9.491208084455241,
+          "y": -4.53299764648762
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2334,10 +2603,10 @@
         "id": "JUNCTION-569",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.006329991352871,
-          "y": -4.186062939735416
+          "x": 8.531015065105768,
+          "y": -4.742997646487619
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2358,10 +2627,10 @@
         "id": "JUNCTION-574",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.090794925015235,
-          "y": -3.976062939735417
+          "x": 8.531015065105768,
+          "y": -4.53299764648762
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2382,10 +2651,10 @@
         "id": "JUNCTION-575",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.090794925015235,
-          "y": -3.607041785527473
+          "x": 8.531015065105768,
+          "y": -4.279258470599594
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2406,10 +2675,10 @@
         "id": "JUNCTION-576",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.050987944364708,
-          "y": -3.607041785527473
+          "x": 9.491208084455241,
+          "y": -4.279258470599594
         },
-        "groupName": "group_1796127612940",
+        "groupName": "group_1796148635871",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2430,10 +2699,10 @@
         "id": "TOGGLE_SWITCH-577",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 6.812726001916885,
-          "y": -6.788791740000306
+          "x": 7.252946142007418,
+          "y": -9.812997245029656
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -2476,10 +2745,10 @@
         "id": "SOURCE-578",
         "name": "SOURCE",
         "pos": {
-          "x": 8.08728009309582,
-          "y": -5.793791740000307
+          "x": 8.415762710376717,
+          "y": -8.683926141490623
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2508,34 +2777,10 @@
         "id": "JUNCTION-579",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.937106308174881,
-          "y": -6.788791740000306
+          "x": 8.221491545359996,
+          "y": -9.812997245029656
         },
-        "groupName": "group_1796127622534",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-580",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.08728009309582,
-          "y": -6.788791740000306
-        },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2556,10 +2801,10 @@
         "id": "TOGGLE_SWITCH-581",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 6.812726001916885,
-          "y": -7.368791740000308
+          "x": 7.252946142007418,
+          "y": -10.392997245029658
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -2602,10 +2847,10 @@
         "id": "JUNCTION-582",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.08728009309582,
-          "y": -6.998791740000307
+          "x": 8.415762710376717,
+          "y": -11.172068348568697
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2626,10 +2871,10 @@
         "id": "JUNCTION-584",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.937106308174881,
-          "y": -7.368791740000308
+          "x": 8.221491545359996,
+          "y": -10.36424042860533
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2650,10 +2895,10 @@
         "id": "ANALOG_SPDT_SWITCH-585",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 8.50779715815591,
-          "y": -6.893791740000307
+          "x": 8.948017298246443,
+          "y": -9.917997245029657
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2693,10 +2938,10 @@
         "id": "JUNCTION-586",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.786932523253942,
-          "y": -7.368791740000308
+          "x": 8.156585996124049,
+          "y": -10.392997245029658
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2717,10 +2962,10 @@
         "id": "JUNCTION-587",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.786932523253942,
-          "y": -7.585375934437164
+          "x": 8.156585996124049,
+          "y": -10.609581439466515
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2741,10 +2986,10 @@
         "id": "JUNCTION-588",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.50779715815591,
-          "y": -7.368791740000308
+          "x": 8.948017298246443,
+          "y": -10.36424042860533
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2765,10 +3010,10 @@
         "id": "GROUND-589",
         "name": "GROUND",
         "pos": {
-          "x": 8.08728009309582,
-          "y": -8.51288264336355
+          "x": 8.415762710376717,
+          "y": -11.522068348568697
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2797,10 +3042,10 @@
         "id": "ANALOG_SPDT_SWITCH-591",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 9.418523176097782,
-          "y": -6.893791740000307
+          "x": 9.858743316188315,
+          "y": -9.917997245029657
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2840,10 +3085,10 @@
         "id": "JUNCTION-592",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.418523176097782,
-          "y": -7.585375934437164
+          "x": 9.858743316188315,
+          "y": -10.609581439466515
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -2864,10 +3109,10 @@
         "id": "LED-593",
         "name": "LED",
         "pos": {
-          "x": 10.692877157561664,
-          "y": -6.893791740000307
+          "x": 11.133097297652197,
+          "y": -10.102997245029657
         },
-        "groupName": "group_1796127622534",
+        "groupName": "group_1796148646672",
         "geometry": {
           "attachedLabel": {
             "text": "NOR",
@@ -2900,85 +3145,13 @@
         }
       },
       {
-        "id": "JUNCTION-596",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 9.047473112445294,
-          "y": -6.998791740000307
-        },
-        "groupName": "group_1796127622534",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-597",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 9.047473112445294,
-          "y": -7.468258576739452
-        },
-        "groupName": "group_1796127622534",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-598",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.08728009309582,
-          "y": -7.468258576739452
-        },
-        "groupName": "group_1796127622534",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
         "id": "SOURCE-599",
         "name": "SOURCE",
         "pos": {
-          "x": 8.077621346828552,
-          "y": -9.631901660739107
+          "x": 8.517841486919085,
+          "y": -14.133130881033514
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3004,37 +3177,13 @@
         }
       },
       {
-        "id": "JUNCTION-600",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.077621346828552,
-          "y": -10.626901660739112
-        },
-        "groupName": "group_1796127627592",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
         "id": "JUNCTION-601",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.927447561907613,
-          "y": -10.626901660739112
+          "x": 8.367667701998146,
+          "y": -15.265164487984702
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3055,10 +3204,10 @@
         "id": "ANALOG_SPDT_SWITCH-602",
         "name": "ANALOG_SPDT_SWITCH",
         "pos": {
-          "x": 8.498138411888641,
-          "y": -10.731901660739108
+          "x": 8.938358551979174,
+          "y": -15.370164487984699
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3098,10 +3247,10 @@
         "id": "TOGGLE_SWITCH-603",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 6.812726001916885,
-          "y": -10.626901660739112
+          "x": 7.252946142007418,
+          "y": -15.265164487984702
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "attachedLabel": {
             "text": "A",
@@ -3141,37 +3290,13 @@
         }
       },
       {
-        "id": "JUNCTION-604",
-        "name": "JUNCTION",
-        "pos": {
-          "x": 8.077621346828552,
-          "y": -10.836901660739112
-        },
-        "groupName": "group_1796127627592",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
         "id": "TOGGLE_SWITCH-605",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": 6.812726001916885,
-          "y": -11.20690166073911
+          "x": 7.252946142007418,
+          "y": -15.8451644879847
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "attachedLabel": {
             "text": "B",
@@ -3214,10 +3339,10 @@
         "id": "JUNCTION-606",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.037814366178027,
-          "y": -10.836901660739112
+          "x": 9.47803450626856,
+          "y": -15.475164487984703
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3238,10 +3363,10 @@
         "id": "JUNCTION-607",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.927447561907613,
-          "y": -11.20690166073911
+          "x": 8.367667701998146,
+          "y": -15.8451644879847
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3262,10 +3387,10 @@
         "id": "JUNCTION-608",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.777273776986673,
-          "y": -11.20690166073911
+          "x": 8.217493917077206,
+          "y": -15.8451644879847
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3283,56 +3408,13 @@
         }
       },
       {
-        "id": "ANALOG_SPDT_SWITCH-609",
-        "name": "ANALOG_SPDT_SWITCH",
-        "pos": {
-          "x": 9.408864429830514,
-          "y": -10.731901660739108
-        },
-        "groupName": "group_1796127627592",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "flipX": true,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "input-a": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": true
-            },
-            "output-b": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": true
-            },
-            "output-c": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": true
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": true,
-            "flipX": true,
-            "flipY": false
-          }
-        }
-      },
-      {
         "id": "JUNCTION-610",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.498138411888641,
-          "y": -11.20690166073911
+          "x": 8.938358551979174,
+          "y": -15.8451644879847
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3353,10 +3435,10 @@
         "id": "JUNCTION-612",
         "name": "JUNCTION",
         "pos": {
-          "x": 8.848138411888641,
-          "y": -11.20690166073911
+          "x": 9.288358551979174,
+          "y": -15.8451644879847
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3377,10 +3459,10 @@
         "id": "JUNCTION-613",
         "name": "JUNCTION",
         "pos": {
-          "x": 7.777273776986673,
-          "y": -11.336342090989252
+          "x": 8.217493917077206,
+          "y": -15.974604918234842
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3401,10 +3483,10 @@
         "id": "JUNCTION-614",
         "name": "JUNCTION",
         "pos": {
-          "x": 9.408864429830514,
-          "y": -11.336342090989252
+          "x": 9.849084569921047,
+          "y": -15.974604918234842
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3425,10 +3507,10 @@
         "id": "LED-615",
         "name": "LED",
         "pos": {
-          "x": 10.692877157561664,
-          "y": -10.731901660739108
+          "x": 11.133097297652197,
+          "y": -15.555164487984701
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "attachedLabel": {
             "text": "XNOR",
@@ -3464,10 +3546,10 @@
         "id": "GROUND-616",
         "name": "GROUND",
         "pos": {
-          "x": 8.077621346828552,
-          "y": -12.222953667899112
+          "x": 8.517841486919087,
+          "y": -16.974235591523737
         },
-        "groupName": "group_1796127627592",
+        "groupName": "group_1796148651814",
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -3491,6 +3573,790 @@
             "useBusMode": false
           }
         }
+      },
+      {
+        "id": "JUNCTION-634",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 10.324084569921046,
+          "y": -15.555164487984701
+        },
+        "groupName": "group_1796148651814",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-635",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 10.324084569921046,
+          "y": -15.370164487984699
+        },
+        "groupName": "group_1796148651814",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-640",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 3.5685444049988475,
+          "y": -15.553683236278626
+        },
+        "groupName": "group_1796148655808",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-641",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 3.5685444049988475,
+          "y": -15.368683236278626
+        },
+        "groupName": "group_1796148655808",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-646",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 10.333743316188315,
+          "y": -10.102997245029657
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-647",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 10.333743316188315,
+          "y": -9.917997245029657
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-648",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 9.487693252535827,
+          "y": -10.022997245029659
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-649",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 9.487693252535827,
+          "y": -10.499056394892177
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-650",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 8.415762710376717,
+          "y": -10.499056394892177
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-651",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 8.415762710376717,
+          "y": -10.022997245029657
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-656",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 2.9697044235417263,
+          "y": -10.102997245029657
+        },
+        "groupName": "group_1796148640983",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-657",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 2.9697044235417263,
+          "y": -9.917997245029657
+        },
+        "groupName": "group_1796148640983",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-661",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 10.33725814810773,
+          "y": -4.822997646487621
+        },
+        "groupName": "group_1796148635871",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-662",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 10.33725814810773,
+          "y": -4.63799764648762
+        },
+        "groupName": "group_1796148635871",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-663",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 8.517841486919085,
+          "y": -15.4751644879847
+        },
+        "groupName": "group_1796148651814",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-664",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 8.517841486919087,
+          "y": -15.265164487984702
+        },
+        "groupName": "group_1796148651814",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-665",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 1.7623013219968855,
+          "y": -15.473683236278626
+        },
+        "groupName": "group_1796148655808",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-668",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 1.7623013219968855,
+          "y": -15.0220551690587
+        },
+        "groupName": "group_1796148655808",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-669",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 1.7623013219968855,
+          "y": -15.0220551690587
+        },
+        "groupName": "group_1796148655808",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-670",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 1.7623013219968855,
+          "y": -15.263683236278625
+        },
+        "groupName": "group_1796148655808",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-671",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 8.415762710376717,
+          "y": -9.812997245029656
+        },
+        "groupName": "group_1796148646672",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-680",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 3.106976501480368,
+          "y": -4.822997646487621
+        },
+        "groupName": "group_1796148630301",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-681",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 3.106976501480368,
+          "y": -4.63799764648762
+        },
+        "groupName": "group_1796148630301",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "TEXT-688",
+        "name": "TEXT",
+        "pos": {
+          "x": 2.4256657438226092,
+          "y": 2.6300564023394926
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "BUFFER Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-689",
+        "name": "TEXT",
+        "pos": {
+          "x": 9.193021719829808,
+          "y": 2.630056402339492
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "NOT Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-690",
+        "name": "TEXT",
+        "pos": {
+          "x": 2.4256657438226097,
+          "y": -2.5469937912468135
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "AND Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-691",
+        "name": "TEXT",
+        "pos": {
+          "x": 9.193021719829808,
+          "y": -2.5469937912468135
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "NAND Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-694",
+        "name": "TEXT",
+        "pos": {
+          "x": 2.4256657438226097,
+          "y": -7.826993389788859
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "OR Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-695",
+        "name": "TEXT",
+        "pos": {
+          "x": 9.193021719829808,
+          "y": -7.826993389788859
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "NOR Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-696",
+        "name": "TEXT",
+        "pos": {
+          "x": 9.193021719829808,
+          "y": -13.27767938103782
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "XNOR Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
+      },
+      {
+        "id": "TEXT-697",
+        "name": "TEXT",
+        "pos": {
+          "x": 2.425665743822611,
+          "y": -13.27767938103782
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "XOR Gate",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false
+          }
+        }
       }
     ],
     "simulationSemantics": "strict",
@@ -3499,772 +4365,637 @@
     "wires": [
       {
         "id": "wire323",
-        "startComponentIndex": 9,
+        "startComponentIndex": 18,
         "startTerminalIndex": 2,
-        "endComponentIndex": 11,
+        "endComponentIndex": 20,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-343-output-c",
         "endTerminalId": "JUNCTION-417"
       },
       {
         "id": "wire331",
-        "startComponentIndex": 10,
+        "startComponentIndex": 19,
         "startTerminalIndex": 0,
-        "endComponentIndex": 9,
+        "endComponentIndex": 18,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_LED-351-input-1-1",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-343-input-a"
       },
       {
         "id": "wire332",
-        "startComponentIndex": 9,
+        "startComponentIndex": 18,
         "startTerminalIndex": 3,
-        "endComponentIndex": 12,
+        "endComponentIndex": 21,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-343-input-select",
         "endTerminalId": "JUNCTION-423"
       },
       {
         "id": "wire333",
-        "startComponentIndex": 12,
+        "startComponentIndex": 21,
         "startTerminalIndex": 0,
-        "endComponentIndex": 13,
+        "endComponentIndex": 22,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-423",
         "endTerminalId": "JUNCTION-424"
       },
       {
         "id": "wire334",
-        "startComponentIndex": 13,
+        "startComponentIndex": 22,
         "startTerminalIndex": 0,
-        "endComponentIndex": 14,
+        "endComponentIndex": 23,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-424",
         "endTerminalId": "JUNCTION-425"
       },
       {
         "id": "wire335",
-        "startComponentIndex": 14,
+        "startComponentIndex": 23,
         "startTerminalIndex": 0,
-        "endComponentIndex": 6,
+        "endComponentIndex": 15,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-425",
         "endTerminalId": "Terminal_PUSH_BUTTON-338-output-1-1"
       },
       {
         "id": "wire352",
-        "startComponentIndex": 9,
+        "startComponentIndex": 18,
         "startTerminalIndex": 1,
-        "endComponentIndex": 15,
+        "endComponentIndex": 24,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-343-output-b",
         "endTerminalId": "JUNCTION-445"
       },
       {
         "id": "wire357",
-        "startComponentIndex": 22,
+        "startComponentIndex": 31,
         "startTerminalIndex": 2,
-        "endComponentIndex": 21,
+        "endComponentIndex": 30,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-455-output-c",
         "endTerminalId": "JUNCTION-454"
       },
       {
         "id": "wire358",
-        "startComponentIndex": 25,
+        "startComponentIndex": 34,
         "startTerminalIndex": 0,
-        "endComponentIndex": 22,
+        "endComponentIndex": 31,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_LED-459-input-1-1",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-455-input-a"
       },
       {
         "id": "wire359",
-        "startComponentIndex": 22,
+        "startComponentIndex": 31,
         "startTerminalIndex": 3,
-        "endComponentIndex": 23,
+        "endComponentIndex": 32,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-455-input-select",
         "endTerminalId": "JUNCTION-456"
       },
       {
         "id": "wire360",
-        "startComponentIndex": 23,
+        "startComponentIndex": 32,
         "startTerminalIndex": 0,
-        "endComponentIndex": 20,
+        "endComponentIndex": 29,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-456",
         "endTerminalId": "JUNCTION-453"
       },
       {
         "id": "wire361",
-        "startComponentIndex": 20,
+        "startComponentIndex": 29,
         "startTerminalIndex": 0,
-        "endComponentIndex": 18,
+        "endComponentIndex": 27,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-453",
         "endTerminalId": "JUNCTION-450"
       },
       {
         "id": "wire362",
-        "startComponentIndex": 18,
+        "startComponentIndex": 27,
         "startTerminalIndex": 0,
-        "endComponentIndex": 16,
+        "endComponentIndex": 25,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-450",
         "endTerminalId": "Terminal_PUSH_BUTTON-448-output-1-1"
       },
       {
         "id": "wire364",
-        "startComponentIndex": 22,
+        "startComponentIndex": 31,
         "startTerminalIndex": 1,
-        "endComponentIndex": 19,
+        "endComponentIndex": 28,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-455-output-b",
         "endTerminalId": "JUNCTION-451"
       },
       {
         "id": "wire368",
-        "startComponentIndex": 21,
+        "startComponentIndex": 30,
         "startTerminalIndex": 0,
-        "endComponentIndex": 17,
+        "endComponentIndex": 26,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-454",
         "endTerminalId": "Terminal_SOURCE-449-output"
       },
       {
         "id": "wire369",
-        "startComponentIndex": 19,
+        "startComponentIndex": 28,
         "startTerminalIndex": 0,
-        "endComponentIndex": 24,
+        "endComponentIndex": 33,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-451",
         "endTerminalId": "Terminal_GROUND-458-output"
       },
       {
         "id": "wire372",
-        "startComponentIndex": 11,
+        "startComponentIndex": 20,
         "startTerminalIndex": 0,
-        "endComponentIndex": 8,
+        "endComponentIndex": 17,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-417",
         "endTerminalId": "Terminal_GROUND-340-output"
       },
       {
         "id": "wire373",
-        "startComponentIndex": 15,
+        "startComponentIndex": 24,
         "startTerminalIndex": 0,
-        "endComponentIndex": 7,
+        "endComponentIndex": 16,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-445",
         "endTerminalId": "Terminal_SOURCE-339-output"
       },
       {
-        "id": "wire375",
-        "startComponentIndex": 30,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 28,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_LED-473-input-1-1",
-        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-470-input-a"
-      },
-      {
         "id": "wire376",
-        "startComponentIndex": 28,
+        "startComponentIndex": 37,
         "startTerminalIndex": 3,
-        "endComponentIndex": 29,
+        "endComponentIndex": 38,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-470-input-select",
         "endTerminalId": "JUNCTION-472"
       },
       {
         "id": "wire380",
-        "startComponentIndex": 28,
+        "startComponentIndex": 37,
         "startTerminalIndex": 1,
-        "endComponentIndex": 27,
+        "endComponentIndex": 36,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-470-output-b",
         "endTerminalId": "JUNCTION-468"
       },
       {
         "id": "wire382",
-        "startComponentIndex": 27,
+        "startComponentIndex": 36,
         "startTerminalIndex": 0,
-        "endComponentIndex": 26,
+        "endComponentIndex": 35,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-468",
         "endTerminalId": "Terminal_GROUND-467-output"
       },
       {
         "id": "wire384",
-        "startComponentIndex": 29,
+        "startComponentIndex": 38,
         "startTerminalIndex": 0,
-        "endComponentIndex": 31,
+        "endComponentIndex": 40,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-472",
         "endTerminalId": "Terminal_TOGGLE_SWITCH-474-output-1-1"
       },
       {
         "id": "wire391",
-        "startComponentIndex": 32,
+        "startComponentIndex": 41,
         "startTerminalIndex": 0,
-        "endComponentIndex": 33,
+        "endComponentIndex": 42,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-476-output-1-1",
         "endTerminalId": "JUNCTION-492"
       },
       {
         "id": "wire392",
-        "startComponentIndex": 33,
+        "startComponentIndex": 42,
         "startTerminalIndex": 0,
-        "endComponentIndex": 34,
+        "endComponentIndex": 43,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-492",
         "endTerminalId": "JUNCTION-493"
       },
       {
         "id": "wire393",
-        "startComponentIndex": 34,
+        "startComponentIndex": 43,
         "startTerminalIndex": 0,
-        "endComponentIndex": 28,
+        "endComponentIndex": 37,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-493",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-470-output-c"
       },
       {
-        "id": "wire394",
-        "startComponentIndex": 40,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 37,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_LED-502-input-1-1",
-        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-499-input-a"
-      },
-      {
         "id": "wire395",
-        "startComponentIndex": 37,
+        "startComponentIndex": 46,
         "startTerminalIndex": 3,
-        "endComponentIndex": 39,
+        "endComponentIndex": 48,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-499-input-select",
         "endTerminalId": "JUNCTION-501"
       },
       {
         "id": "wire396",
-        "startComponentIndex": 37,
+        "startComponentIndex": 46,
         "startTerminalIndex": 2,
-        "endComponentIndex": 36,
+        "endComponentIndex": 45,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-499-output-c",
         "endTerminalId": "JUNCTION-497"
       },
       {
         "id": "wire397",
-        "startComponentIndex": 36,
+        "startComponentIndex": 45,
         "startTerminalIndex": 0,
-        "endComponentIndex": 41,
+        "endComponentIndex": 50,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-497",
         "endTerminalId": "Terminal_SOURCE-503-output"
       },
       {
         "id": "wire398",
-        "startComponentIndex": 39,
+        "startComponentIndex": 48,
         "startTerminalIndex": 0,
-        "endComponentIndex": 38,
+        "endComponentIndex": 47,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-501",
         "endTerminalId": "Terminal_TOGGLE_SWITCH-500-output-1-1"
       },
       {
         "id": "wire402",
-        "startComponentIndex": 35,
+        "startComponentIndex": 44,
         "startTerminalIndex": 0,
-        "endComponentIndex": 37,
+        "endComponentIndex": 46,
         "endTerminalIndex": 1,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-494-output-1-1",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-499-output-b"
       },
       {
-        "id": "wire416",
-        "startComponentIndex": 45,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 46,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_LED-525-input-1-1",
-        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-527-input-a"
-      },
-      {
         "id": "wire422",
-        "startComponentIndex": 46,
+        "startComponentIndex": 55,
         "startTerminalIndex": 2,
-        "endComponentIndex": 43,
+        "endComponentIndex": 52,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-527-output-c",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-522-input-a"
       },
       {
         "id": "wire423",
-        "startComponentIndex": 43,
+        "startComponentIndex": 52,
         "startTerminalIndex": 3,
-        "endComponentIndex": 47,
+        "endComponentIndex": 56,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-522-input-select",
         "endTerminalId": "JUNCTION-529"
       },
       {
         "id": "wire424",
-        "startComponentIndex": 47,
+        "startComponentIndex": 56,
         "startTerminalIndex": 0,
-        "endComponentIndex": 48,
+        "endComponentIndex": 57,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-529",
         "endTerminalId": "JUNCTION-530"
       },
       {
         "id": "wire425",
-        "startComponentIndex": 42,
+        "startComponentIndex": 51,
         "startTerminalIndex": 0,
-        "endComponentIndex": 49,
+        "endComponentIndex": 58,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-520-output-1-1",
         "endTerminalId": "JUNCTION-531"
       },
       {
         "id": "wire427",
-        "startComponentIndex": 48,
+        "startComponentIndex": 57,
         "startTerminalIndex": 0,
-        "endComponentIndex": 49,
+        "endComponentIndex": 58,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-530",
         "endTerminalId": "JUNCTION-531"
       },
       {
-        "id": "wire428",
-        "startComponentIndex": 43,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 50,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-522-output-c",
-        "endTerminalId": "JUNCTION-533"
-      },
-      {
-        "id": "wire432",
-        "startComponentIndex": 50,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 51,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-533",
-        "endTerminalId": "Terminal_GROUND-536-output"
-      },
-      {
         "id": "wire433",
-        "startComponentIndex": 46,
+        "startComponentIndex": 55,
         "startTerminalIndex": 1,
-        "endComponentIndex": 52,
+        "endComponentIndex": 60,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-527-output-b",
         "endTerminalId": "JUNCTION-537"
       },
       {
         "id": "wire434",
-        "startComponentIndex": 52,
+        "startComponentIndex": 60,
         "startTerminalIndex": 0,
-        "endComponentIndex": 47,
+        "endComponentIndex": 56,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-537",
         "endTerminalId": "JUNCTION-529"
       },
       {
-        "id": "wire435",
-        "startComponentIndex": 43,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 53,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-522-output-b",
-        "endTerminalId": "JUNCTION-538"
-      },
-      {
         "id": "wire439",
-        "startComponentIndex": 46,
+        "startComponentIndex": 55,
         "startTerminalIndex": 3,
-        "endComponentIndex": 55,
+        "endComponentIndex": 62,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-527-input-select",
         "endTerminalId": "JUNCTION-542"
       },
       {
         "id": "wire440",
-        "startComponentIndex": 55,
+        "startComponentIndex": 62,
         "startTerminalIndex": 0,
-        "endComponentIndex": 56,
+        "endComponentIndex": 63,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-542",
         "endTerminalId": "JUNCTION-545"
       },
       {
         "id": "wire442",
-        "startComponentIndex": 56,
+        "startComponentIndex": 63,
         "startTerminalIndex": 0,
-        "endComponentIndex": 57,
+        "endComponentIndex": 64,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-545",
         "endTerminalId": "JUNCTION-546"
       },
       {
         "id": "wire443",
-        "startComponentIndex": 57,
+        "startComponentIndex": 64,
         "startTerminalIndex": 0,
-        "endComponentIndex": 44,
+        "endComponentIndex": 53,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-546",
         "endTerminalId": "Terminal_TOGGLE_SWITCH-523-output-1-1"
       },
       {
-        "id": "wire444",
-        "startComponentIndex": 70,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 68,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_LED-563-input-1-1",
-        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-561-input-a"
-      },
-      {
         "id": "wire445",
-        "startComponentIndex": 68,
+        "startComponentIndex": 75,
         "startTerminalIndex": 2,
-        "endComponentIndex": 63,
+        "endComponentIndex": 70,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-561-output-c",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-555-input-a"
       },
       {
         "id": "wire446",
-        "startComponentIndex": 63,
+        "startComponentIndex": 70,
         "startTerminalIndex": 3,
-        "endComponentIndex": 66,
+        "endComponentIndex": 73,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-555-input-select",
         "endTerminalId": "JUNCTION-558"
       },
       {
         "id": "wire447",
-        "startComponentIndex": 66,
+        "startComponentIndex": 73,
         "startTerminalIndex": 0,
-        "endComponentIndex": 62,
+        "endComponentIndex": 69,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-558",
         "endTerminalId": "JUNCTION-554"
       },
       {
         "id": "wire448",
-        "startComponentIndex": 58,
+        "startComponentIndex": 65,
         "startTerminalIndex": 0,
-        "endComponentIndex": 60,
+        "endComponentIndex": 67,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-547-output-1-1",
         "endTerminalId": "JUNCTION-549"
       },
       {
         "id": "wire449",
-        "startComponentIndex": 62,
+        "startComponentIndex": 69,
         "startTerminalIndex": 0,
-        "endComponentIndex": 60,
+        "endComponentIndex": 67,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-554",
         "endTerminalId": "JUNCTION-549"
       },
       {
         "id": "wire457",
-        "startComponentIndex": 68,
+        "startComponentIndex": 75,
         "startTerminalIndex": 3,
-        "endComponentIndex": 69,
+        "endComponentIndex": 76,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-561-input-select",
         "endTerminalId": "JUNCTION-562"
       },
       {
         "id": "wire458",
-        "startComponentIndex": 69,
+        "startComponentIndex": 76,
         "startTerminalIndex": 0,
-        "endComponentIndex": 65,
+        "endComponentIndex": 72,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-562",
         "endTerminalId": "JUNCTION-557"
       },
       {
         "id": "wire459",
-        "startComponentIndex": 65,
+        "startComponentIndex": 72,
         "startTerminalIndex": 0,
-        "endComponentIndex": 64,
+        "endComponentIndex": 71,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-557",
         "endTerminalId": "JUNCTION-556"
       },
       {
         "id": "wire460",
-        "startComponentIndex": 64,
+        "startComponentIndex": 71,
         "startTerminalIndex": 0,
-        "endComponentIndex": 61,
+        "endComponentIndex": 68,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-556",
         "endTerminalId": "Terminal_TOGGLE_SWITCH-551-output-1-1"
       },
       {
         "id": "wire462",
-        "startComponentIndex": 68,
+        "startComponentIndex": 75,
         "startTerminalIndex": 1,
-        "endComponentIndex": 71,
+        "endComponentIndex": 78,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-561-output-b",
         "endTerminalId": "JUNCTION-566"
       },
       {
         "id": "wire467",
-        "startComponentIndex": 63,
+        "startComponentIndex": 70,
         "startTerminalIndex": 2,
-        "endComponentIndex": 72,
+        "endComponentIndex": 79,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-555-output-c",
         "endTerminalId": "JUNCTION-569"
       },
       {
         "id": "wire470",
-        "startComponentIndex": 72,
+        "startComponentIndex": 79,
         "startTerminalIndex": 0,
-        "endComponentIndex": 67,
+        "endComponentIndex": 74,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-569",
         "endTerminalId": "Terminal_GROUND-559-output"
       },
       {
         "id": "wire471",
-        "startComponentIndex": 63,
+        "startComponentIndex": 70,
         "startTerminalIndex": 1,
-        "endComponentIndex": 73,
+        "endComponentIndex": 80,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-555-output-b",
         "endTerminalId": "JUNCTION-574"
       },
       {
         "id": "wire472",
-        "startComponentIndex": 73,
+        "startComponentIndex": 80,
         "startTerminalIndex": 0,
-        "endComponentIndex": 74,
+        "endComponentIndex": 81,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-574",
         "endTerminalId": "JUNCTION-575"
       },
       {
         "id": "wire473",
-        "startComponentIndex": 74,
+        "startComponentIndex": 81,
         "startTerminalIndex": 0,
-        "endComponentIndex": 75,
+        "endComponentIndex": 82,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-575",
         "endTerminalId": "JUNCTION-576"
       },
       {
         "id": "wire474",
-        "startComponentIndex": 75,
+        "startComponentIndex": 82,
         "startTerminalIndex": 0,
-        "endComponentIndex": 71,
+        "endComponentIndex": 78,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-576",
         "endTerminalId": "JUNCTION-566"
       },
       {
         "id": "wire475",
-        "startComponentIndex": 75,
+        "startComponentIndex": 82,
         "startTerminalIndex": 0,
-        "endComponentIndex": 59,
+        "endComponentIndex": 66,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-576",
         "endTerminalId": "Terminal_SOURCE-548-output"
       },
       {
-        "id": "wire476",
-        "startComponentIndex": 90,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 88,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_LED-593-input-1-1",
-        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-591-input-a"
-      },
-      {
         "id": "wire477",
-        "startComponentIndex": 88,
+        "startComponentIndex": 94,
         "startTerminalIndex": 1,
-        "endComponentIndex": 83,
+        "endComponentIndex": 89,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-591-output-b",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-585-input-a"
       },
       {
         "id": "wire478",
-        "startComponentIndex": 83,
+        "startComponentIndex": 89,
         "startTerminalIndex": 3,
-        "endComponentIndex": 86,
+        "endComponentIndex": 92,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-585-input-select",
         "endTerminalId": "JUNCTION-588"
       },
       {
         "id": "wire479",
-        "startComponentIndex": 86,
+        "startComponentIndex": 92,
         "startTerminalIndex": 0,
-        "endComponentIndex": 82,
+        "endComponentIndex": 88,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-588",
         "endTerminalId": "JUNCTION-584"
       },
       {
         "id": "wire480",
-        "startComponentIndex": 76,
+        "startComponentIndex": 83,
         "startTerminalIndex": 0,
-        "endComponentIndex": 78,
+        "endComponentIndex": 85,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-577-output-1-1",
         "endTerminalId": "JUNCTION-579"
       },
       {
         "id": "wire481",
-        "startComponentIndex": 82,
+        "startComponentIndex": 88,
         "startTerminalIndex": 0,
-        "endComponentIndex": 78,
+        "endComponentIndex": 85,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-584",
         "endTerminalId": "JUNCTION-579"
       },
       {
-        "id": "wire482",
-        "startComponentIndex": 83,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 81,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-585-output-c",
-        "endTerminalId": "JUNCTION-582"
-      },
-      {
-        "id": "wire486",
-        "startComponentIndex": 83,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 79,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-585-output-b",
-        "endTerminalId": "JUNCTION-580"
-      },
-      {
         "id": "wire489",
-        "startComponentIndex": 88,
+        "startComponentIndex": 94,
         "startTerminalIndex": 3,
-        "endComponentIndex": 89,
+        "endComponentIndex": 95,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-591-input-select",
         "endTerminalId": "JUNCTION-592"
       },
       {
         "id": "wire490",
-        "startComponentIndex": 89,
+        "startComponentIndex": 95,
         "startTerminalIndex": 0,
-        "endComponentIndex": 85,
+        "endComponentIndex": 91,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-592",
         "endTerminalId": "JUNCTION-587"
       },
       {
         "id": "wire491",
-        "startComponentIndex": 85,
+        "startComponentIndex": 91,
         "startTerminalIndex": 0,
-        "endComponentIndex": 84,
+        "endComponentIndex": 90,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-587",
         "endTerminalId": "JUNCTION-586"
       },
       {
         "id": "wire492",
-        "startComponentIndex": 84,
+        "startComponentIndex": 90,
         "startTerminalIndex": 0,
-        "endComponentIndex": 80,
+        "endComponentIndex": 86,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-586",
         "endTerminalId": "Terminal_TOGGLE_SWITCH-581-output-1-1"
       },
       {
         "id": "wire493",
-        "startComponentIndex": 79,
+        "startComponentIndex": 131,
         "startTerminalIndex": 0,
-        "endComponentIndex": 77,
+        "endComponentIndex": 84,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-580",
+        "startTerminalId": "JUNCTION-671",
         "endTerminalId": "Terminal_SOURCE-578-output"
       },
       {
-        "id": "wire494",
-        "startComponentIndex": 88,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 91,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-591-output-c",
-        "endTerminalId": "JUNCTION-596"
-      },
-      {
-        "id": "wire495",
-        "startComponentIndex": 91,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 92,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-596",
-        "endTerminalId": "JUNCTION-597"
-      },
-      {
-        "id": "wire496",
-        "startComponentIndex": 81,
+        "id": "wire497",
+        "startComponentIndex": 87,
         "startTerminalIndex": 0,
         "endComponentIndex": 93,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-582",
-        "endTerminalId": "JUNCTION-598"
-      },
-      {
-        "id": "wire497",
-        "startComponentIndex": 93,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 87,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-598",
         "endTerminalId": "Terminal_GROUND-589-output"
       },
       {
-        "id": "wire498",
-        "startComponentIndex": 92,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 93,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-597",
-        "endTerminalId": "JUNCTION-598"
-      },
-      {
-        "id": "wire499",
-        "startComponentIndex": 109,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 104,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_LED-615-input-1-1",
-        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-609-input-a"
-      },
-      {
         "id": "wire500",
-        "startComponentIndex": 104,
+        "startComponentIndex": 8,
         "startTerminalIndex": 1,
-        "endComponentIndex": 97,
+        "endComponentIndex": 99,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-609-output-b",
         "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-602-input-a"
       },
       {
         "id": "wire501",
-        "startComponentIndex": 97,
+        "startComponentIndex": 99,
         "startTerminalIndex": 3,
         "endComponentIndex": 105,
         "endTerminalIndex": 0,
@@ -4275,50 +5006,32 @@
         "id": "wire502",
         "startComponentIndex": 105,
         "startTerminalIndex": 0,
-        "endComponentIndex": 102,
+        "endComponentIndex": 103,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-610",
         "endTerminalId": "JUNCTION-607"
       },
       {
         "id": "wire503",
-        "startComponentIndex": 98,
+        "startComponentIndex": 100,
         "startTerminalIndex": 0,
-        "endComponentIndex": 96,
+        "endComponentIndex": 98,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-603-output-1-1",
         "endTerminalId": "JUNCTION-601"
       },
       {
         "id": "wire504",
-        "startComponentIndex": 102,
+        "startComponentIndex": 103,
         "startTerminalIndex": 0,
-        "endComponentIndex": 96,
+        "endComponentIndex": 98,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-607",
         "endTerminalId": "JUNCTION-601"
       },
       {
-        "id": "wire505",
-        "startComponentIndex": 97,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 99,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-602-output-c",
-        "endTerminalId": "JUNCTION-604"
-      },
-      {
-        "id": "wire506",
-        "startComponentIndex": 97,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 95,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-602-output-b",
-        "endTerminalId": "JUNCTION-600"
-      },
-      {
         "id": "wire507",
-        "startComponentIndex": 104,
+        "startComponentIndex": 8,
         "startTerminalIndex": 3,
         "endComponentIndex": 108,
         "endTerminalIndex": 0,
@@ -4338,41 +5051,41 @@
         "id": "wire509",
         "startComponentIndex": 107,
         "startTerminalIndex": 0,
-        "endComponentIndex": 103,
+        "endComponentIndex": 104,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-613",
         "endTerminalId": "JUNCTION-608"
       },
       {
         "id": "wire510",
-        "startComponentIndex": 103,
+        "startComponentIndex": 104,
         "startTerminalIndex": 0,
-        "endComponentIndex": 100,
+        "endComponentIndex": 101,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-608",
         "endTerminalId": "Terminal_TOGGLE_SWITCH-605-output-1-1"
       },
       {
         "id": "wire511",
-        "startComponentIndex": 95,
+        "startComponentIndex": 126,
         "startTerminalIndex": 0,
-        "endComponentIndex": 94,
+        "endComponentIndex": 97,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-600",
+        "startTerminalId": "JUNCTION-664",
         "endTerminalId": "Terminal_SOURCE-599-output"
       },
       {
         "id": "wire512",
-        "startComponentIndex": 104,
+        "startComponentIndex": 8,
         "startTerminalIndex": 2,
-        "endComponentIndex": 101,
+        "endComponentIndex": 102,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-609-output-c",
         "endTerminalId": "JUNCTION-606"
       },
       {
         "id": "wire513",
-        "startComponentIndex": 101,
+        "startComponentIndex": 102,
         "startTerminalIndex": 0,
         "endComponentIndex": 106,
         "endTerminalIndex": 0,
@@ -4390,37 +5103,325 @@
       },
       {
         "id": "wire518",
-        "startComponentIndex": 99,
+        "startComponentIndex": 125,
         "startTerminalIndex": 0,
         "endComponentIndex": 110,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-604",
+        "startTerminalId": "JUNCTION-663",
         "endTerminalId": "Terminal_GROUND-616-output"
       },
       {
-        "id": "wire519",
-        "startComponentIndex": 53,
+        "id": "wire520",
+        "startComponentIndex": 109,
         "startTerminalIndex": 0,
-        "endComponentIndex": 54,
+        "endComponentIndex": 111,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-538",
-        "endTerminalId": "Terminal_SOURCE-541-output"
+        "startTerminalId": "Terminal_LED-615-input-1-1",
+        "endTerminalId": "JUNCTION-634"
+      },
+      {
+        "id": "wire521",
+        "startComponentIndex": 111,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 112,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-634",
+        "endTerminalId": "JUNCTION-635"
+      },
+      {
+        "id": "wire522",
+        "startComponentIndex": 112,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 8,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-635",
+        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-609-input-a"
+      },
+      {
+        "id": "wire523",
+        "startComponentIndex": 54,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 113,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_LED-525-input-1-1",
+        "endTerminalId": "JUNCTION-640"
+      },
+      {
+        "id": "wire524",
+        "startComponentIndex": 113,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 114,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-640",
+        "endTerminalId": "JUNCTION-641"
+      },
+      {
+        "id": "wire525",
+        "startComponentIndex": 114,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 55,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-641",
+        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-527-input-a"
+      },
+      {
+        "id": "wire526",
+        "startComponentIndex": 127,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 59,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-665",
+        "endTerminalId": "Terminal_GROUND-536-output"
+      },
+      {
+        "id": "wire528",
+        "startComponentIndex": 96,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 115,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_LED-593-input-1-1",
+        "endTerminalId": "JUNCTION-646"
+      },
+      {
+        "id": "wire529",
+        "startComponentIndex": 115,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 116,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-646",
+        "endTerminalId": "JUNCTION-647"
+      },
+      {
+        "id": "wire530",
+        "startComponentIndex": 116,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 94,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-647",
+        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-591-input-a"
+      },
+      {
+        "id": "wire531",
+        "startComponentIndex": 94,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 117,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-591-output-c",
+        "endTerminalId": "JUNCTION-648"
+      },
+      {
+        "id": "wire532",
+        "startComponentIndex": 117,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 118,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-648",
+        "endTerminalId": "JUNCTION-649"
+      },
+      {
+        "id": "wire533",
+        "startComponentIndex": 118,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 119,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-649",
+        "endTerminalId": "JUNCTION-650"
+      },
+      {
+        "id": "wire534",
+        "startComponentIndex": 89,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 120,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-585-output-c",
+        "endTerminalId": "JUNCTION-651"
+      },
+      {
+        "id": "wire537",
+        "startComponentIndex": 49,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 121,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_LED-502-input-1-1",
+        "endTerminalId": "JUNCTION-656"
+      },
+      {
+        "id": "wire538",
+        "startComponentIndex": 121,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 122,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-656",
+        "endTerminalId": "JUNCTION-657"
+      },
+      {
+        "id": "wire539",
+        "startComponentIndex": 122,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 46,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-657",
+        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-499-input-a"
+      },
+      {
+        "id": "wire540",
+        "startComponentIndex": 77,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 123,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_LED-563-input-1-1",
+        "endTerminalId": "JUNCTION-661"
+      },
+      {
+        "id": "wire541",
+        "startComponentIndex": 123,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 124,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-661",
+        "endTerminalId": "JUNCTION-662"
+      },
+      {
+        "id": "wire542",
+        "startComponentIndex": 124,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 75,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-662",
+        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-561-input-a"
+      },
+      {
+        "id": "wire543",
+        "startComponentIndex": 99,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 125,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-602-output-c",
+        "endTerminalId": "JUNCTION-663"
+      },
+      {
+        "id": "wire544",
+        "startComponentIndex": 99,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 126,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-602-output-b",
+        "endTerminalId": "JUNCTION-664"
+      },
+      {
+        "id": "wire545",
+        "startComponentIndex": 52,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 127,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-522-output-c",
+        "endTerminalId": "JUNCTION-665"
+      },
+      {
+        "id": "wire546",
+        "startComponentIndex": 61,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 128,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_SOURCE-541-output",
+        "endTerminalId": "JUNCTION-668"
+      },
+      {
+        "id": "wire547",
+        "startComponentIndex": 128,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 129,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-668",
+        "endTerminalId": "JUNCTION-669"
+      },
+      {
+        "id": "wire548",
+        "startComponentIndex": 129,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 130,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-669",
+        "endTerminalId": "JUNCTION-670"
+      },
+      {
+        "id": "wire549",
+        "startComponentIndex": 130,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 52,
+        "endTerminalIndex": 1,
+        "startTerminalId": "JUNCTION-670",
+        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-522-output-b"
+      },
+      {
+        "id": "wire550",
+        "startComponentIndex": 120,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 119,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-651",
+        "endTerminalId": "JUNCTION-650"
+      },
+      {
+        "id": "wire551",
+        "startComponentIndex": 119,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 87,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-650",
+        "endTerminalId": "JUNCTION-582"
+      },
+      {
+        "id": "wire552",
+        "startComponentIndex": 89,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 131,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_ANALOG_SPDT_SWITCH-585-output-b",
+        "endTerminalId": "JUNCTION-671"
+      },
+      {
+        "id": "wire555",
+        "startComponentIndex": 39,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 132,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_LED-473-input-1-1",
+        "endTerminalId": "JUNCTION-680"
+      },
+      {
+        "id": "wire556",
+        "startComponentIndex": 132,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 133,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-680",
+        "endTerminalId": "JUNCTION-681"
+      },
+      {
+        "id": "wire557",
+        "startComponentIndex": 133,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 37,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-681",
+        "endTerminalId": "Terminal_ANALOG_SPDT_SWITCH-470-input-a"
       }
     ],
-    "nextComponentId": 626,
+    "nextComponentId": 699,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
       "lockedGroups": [],
       "nextHiddenGroupId": 2,
-      "nextLockedGroupId": 14
+      "nextLockedGroupId": 30
     }
   },
   "workspace": {
     "center": {
-      "x": -4.019236550079336,
-      "y": -4.980604402058434
+      "x": 6.377604181703746,
+      "y": -6.845610611773222
     },
-    "zoom": 0.5974448204143636
+    "zoom": 0.5142255224044784
   }
 }
