@@ -1,6 +1,30 @@
 {
   "format": "digital-logic-simulator-project",
   "version": 5,
+  "meta": {
+    "id": "half-subtractor",
+    "title": "Half Subtractor Using Logic Gates",
+    "description": "Subtract two 1-bit inputs A and B using XOR, NOT, and AND gates. Toggle the switches to see Difference (A XOR B) and Borrow Out (NOT A AND B) on separate LEDs.",
+    "category": "Arithmetic",
+    "difficulty": "beginner",
+    "tags": [
+      "subtraction",
+      "binary",
+      "logic-gates",
+      "borrow",
+      "xor",
+      "and",
+      "not",
+      "half-subtractor",
+      "1-bit"
+    ],
+    "published": true,
+    "author": "",
+    "createdAt": null,
+    "updatedAt": "2026-12-01T09:24:15.293Z",
+    "fileName": "half-subtractor",
+    "autoFileName": false
+  },
   "circuit": {
     "components": [
       {
@@ -12,28 +36,6 @@
         },
         "groupName": "group_1795205490266",
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": false,
-            "isOn": false
-          },
           "attachedLabel": {
             "text": "A",
             "prefixNumber": null,
@@ -46,18 +48,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "TOGGLE_SWITCH-2",
-        "name": "TOGGLE_SWITCH",
-        "pos": {
-          "x": -2.242528097298572,
-          "y": -1.8450000000000015
-        },
-        "groupName": "group_1795205492858",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -79,7 +70,18 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
+          }
+        }
+      },
+      {
+        "id": "TOGGLE_SWITCH-2",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -2.242528097298572,
+          "y": -1.8450000000000015
+        },
+        "groupName": "group_1795205492858",
+        "geometry": {
           "attachedLabel": {
             "text": "B",
             "prefixNumber": null,
@@ -92,6 +94,28 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": false
           }
         }
       },
@@ -223,21 +247,6 @@
         },
         "groupName": "group_1795205477970",
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "color": "#edc500",
-            "glowEnabled": true
-          },
           "attachedLabel": {
             "text": "Difference",
             "prefixNumber": null,
@@ -250,18 +259,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "LED-7",
-        "name": "LED",
-        "pos": {
-          "x": 1.836012961460828,
-          "y": -1.5700000000000005
-        },
-        "groupName": "group_1795205481201",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -276,7 +274,18 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
+          }
+        }
+      },
+      {
+        "id": "LED-7",
+        "name": "LED",
+        "pos": {
+          "x": 1.836012961460828,
+          "y": -1.5700000000000005
+        },
+        "groupName": "group_1795205481201",
+        "geometry": {
           "attachedLabel": {
             "text": "Borrow Out",
             "prefixNumber": null,
@@ -289,6 +298,21 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
           }
         }
       },
@@ -609,7 +633,6 @@
         "endTerminalId": "Terminal_TOGGLE_SWITCH-1-output-1-1"
       }
     ],
-    "guides": [],
     "nextComponentId": 24,
     "selectedComponentIds": [],
     "componentState": {
@@ -621,31 +644,9 @@
   },
   "workspace": {
     "center": {
-      "x": -0.1745178519121417,
-      "y": -0.43625000000000147
+      "x": 0.5927498797658309,
+      "y": -2.3140366284964218
     },
-    "zoom": 1.8764302059496563
-  },
-  "meta": {
-    "id": "half-subtractor-using-logic-gates",
-    "title": "Half Subtractor Using Logic Gates",
-    "description": "Subtract two 1-bit inputs A and B using XOR, NOT, and AND gates. Toggle the switches to see Difference (A XOR B) and Borrow Out (NOT A AND B) on separate LEDs.",
-    "category": "Arithmetic",
-    "difficulty": "beginner",
-    "tags": [
-      "subtraction",
-      "binary",
-      "logic-gates",
-      "borrow",
-      "xor",
-      "and",
-      "not",
-      "half-subtractor",
-      "1-bit"
-    ],
-    "published": true,
-    "author": "",
-    "createdAt": null,
-    "updatedAt": "2026-11-20T20:23:07.105Z"
+    "zoom": 1.1964647238669426
   }
 }
