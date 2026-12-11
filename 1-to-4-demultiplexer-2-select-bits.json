@@ -8,7 +8,7 @@
     "category": "Data Routing",
     "difficulty": "beginner", 
     "tags": [ 
-      "demultiplexer",
+      "demultiplexer", 
       "demux",
       "1-to-4",  
       "select-bits",
