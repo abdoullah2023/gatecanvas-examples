@@ -10,10 +10,10 @@
     "tags": [ 
       "demultiplexer",
       "demux",
-      "1-to-4", 
+      "1-to-4",  
       "select-bits",
       "data-routing",
-      "and",
+      "and", 
       "not",
       "one-bit"
     ],
