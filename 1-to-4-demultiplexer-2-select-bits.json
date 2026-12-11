@@ -7,10 +7,10 @@
     "description": "Use S1 and S0 to route data input D to one of four active-high outputs.",
     "category": "Data Routing",
     "difficulty": "beginner", 
-    "tags": [
+    "tags": [ 
       "demultiplexer",
       "demux",
-      "1-to-4",
+      "1-to-4", 
       "select-bits",
       "data-routing",
       "and",
