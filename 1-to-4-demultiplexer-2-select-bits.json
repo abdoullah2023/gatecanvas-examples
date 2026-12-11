@@ -6,7 +6,7 @@
     "title": "1-to-4 Demultiplexer (2 Select Bits)",
     "description": "Use S1 and S0 to route data input D to one of four active-high outputs.",
     "category": "Data Routing",
-    "difficulty": "beginner",
+    "difficulty": "beginner", 
     "tags": [
       "demultiplexer",
       "demux",
