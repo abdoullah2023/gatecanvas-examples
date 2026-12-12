@@ -12,7 +12,7 @@
     "difficulty": null,
     "tags": [],
     "createdAt": null,
-    "updatedAt": "2026-12-10T14:47:26.515Z"
+    "updatedAt": "2026-12-12T12:32:05.238Z"
   },
   "circuit": {
     "components": [
@@ -47,7 +47,7 @@
             "useBusMode": false,
             "showTerminalCount": true,
             "storedValues": [
-              1,
+              0,
               1
             ],
             "previousClockValue": 0
@@ -137,7 +137,7 @@
                 "configuration": 888860212,
                 "state": {
                   "valueBits": [
-                    true,
+                    false,
                     true
                   ]
                 },
@@ -219,7 +219,7 @@
           "state": {
             "initialState": 0,
             "clockEdge": "rising",
-            "storedValue": 0,
+            "storedValue": 1,
             "previousClockValue": 0
           }
         }
@@ -1300,6 +1300,287 @@
           },
           "state": {
             "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "AND_GATE-1416",
+        "name": "AND_GATE",
+        "pos": {
+          "x": -10.348618491958185,
+          "y": -4.463827422438236
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "AND_GATE-1417",
+        "name": "AND_GATE",
+        "pos": {
+          "x": -10.807435299998705,
+          "y": -2.6187969325335443
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "AND_GATE-1418",
+        "name": "AND_GATE",
+        "pos": {
+          "x": -8.233118164969635,
+          "y": -1.6425909199475934
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "INPUT-1419",
+        "name": "INPUT",
+        "pos": {
+          "x": -13.608674062971392,
+          "y": -2.6187969325335443
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 64,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 8,
+            "useBusMode": true,
+            "valueBits": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "bitsPerRow": 4
+          }
+        }
+      },
+      {
+        "id": "OUTPUT-1420",
+        "name": "OUTPUT",
+        "pos": {
+          "x": -5.870888973937158,
+          "y": -4.873834644844532
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-value": {
+              "maxExpandedTerminals": 64,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 8,
+            "useBusMode": true,
+            "bitsPerRow": 4
+          }
+        }
+      },
+      {
+        "id": "AND_GATE-1421",
+        "name": "AND_GATE",
+        "pos": {
+          "x": -8.40264336201497,
+          "y": -3.607439685960081
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "AND_GATE-1422",
+        "name": "AND_GATE",
+        "pos": {
+          "x": -11.980172692343519,
+          "y": -6.0975388851727885
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-1": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-2": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-1": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "inputCount": 2,
+            "bitWidth": 1,
+            "useBusMode": false
           }
         }
       }
@@ -8438,7 +8719,7 @@
         "endTerminalId": "Terminal_T_FLIP_FLOP-1363-output-q"
       }
     ],
-    "nextComponentId": 1416,
+    "nextComponentId": 1423,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
@@ -8449,9 +8730,9 @@
   },
   "workspace": {
     "center": {
-      "x": -2.4545738479928096,
-      "y": 2.1602491500550696
+      "x": -9.29314238879054,
+      "y": -6.8079360322005815
     },
-    "zoom": 1.2910619646375807
+    "zoom": 1.1112273310225715
   }
 }
