@@ -12,167 +12,15 @@
     "difficulty": null,
     "tags": [],
     "createdAt": null,
-    "updatedAt": "2026-12-12T20:46:48.718Z"
+    "updatedAt": "2026-12-13T14:38:32.200Z"
   },
   "circuit": {
     "components": [
       {
-        "id": "INPUT-1423",
-        "name": "INPUT",
-        "pos": {
-          "x": -12.562403896913674,
-          "y": -11.009567146027988
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 64,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 8,
-            "useBusMode": true,
-            "valueBits": [
-              false,
-              false,
-              false,
-              false,
-              false,
-              false,
-              false,
-              false
-            ],
-            "bitsPerRow": 2
-          }
-        }
-      },
-      {
-        "id": "OUTPUT-1424",
-        "name": "OUTPUT",
-        "pos": {
-          "x": -10.137403896913673,
-          "y": -11.009567146027987
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "input-value": {
-              "maxExpandedTerminals": 64,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 8,
-            "useBusMode": true,
-            "bitsPerRow": 4
-          }
-        }
-      },
-      {
-        "id": "OUTPUT-1441",
-        "name": "OUTPUT",
-        "pos": {
-          "x": -16.61352002054061,
-          "y": -11.009567146027988
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "input-value": {
-              "maxExpandedTerminals": 64,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 8,
-            "useBusMode": true,
-            "bitsPerRow": 4
-          }
-        }
-      },
-      {
-        "id": "INPUT-1442",
-        "name": "INPUT",
-        "pos": {
-          "x": -19.03852002054061,
-          "y": -11.009567146027988
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 64,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 8,
-            "useBusMode": true,
-            "valueBits": [
-              false,
-              false,
-              false,
-              false,
-              false,
-              false,
-              false,
-              false
-            ],
-            "bitsPerRow": 2
-          }
-        }
-      },
-      {
         "id": "INPUT-1451",
         "name": "INPUT",
         "pos": {
-          "x": -11.716654953770535,
+          "x": -12.562403896913674,
           "y": -13.556922959018186
         },
         "groupName": null,
@@ -215,7 +63,7 @@
         "id": "OUTPUT-1452",
         "name": "OUTPUT",
         "pos": {
-          "x": -10.337630105889627,
+          "x": -9.180756034942542,
           "y": -14.982184756261654
         },
         "groupName": null,
@@ -241,1042 +89,6 @@
             "bitWidth": 8,
             "useBusMode": true,
             "bitsPerRow": 4
-          }
-        }
-      },
-      {
-        "id": "OUTPUT-1455",
-        "name": "OUTPUT",
-        "pos": {
-          "x": -17.265903584821167,
-          "y": -15.109815654883384
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "input-value": {
-              "maxExpandedTerminals": 64,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 8,
-            "useBusMode": true,
-            "bitsPerRow": 4
-          }
-        }
-      },
-      {
-        "id": "INPUT-1456",
-        "name": "INPUT",
-        "pos": {
-          "x": -18.644928432702073,
-          "y": -13.68455385763992
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 64,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 8,
-            "useBusMode": true,
-            "valueBits": [
-              false,
-              false,
-              false,
-              false,
-              false,
-              false,
-              false,
-              false
-            ],
-            "bitsPerRow": 4
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1521",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -11.480058949306677
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1522",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -11.34563271979848
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1523",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -11.211206490290284
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1524",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -11.076780260782087
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1525",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -10.94235403127389
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1526",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -10.807927801765693
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1527",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -10.673501572257496
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1528",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.50102002054061,
-          "y": -10.5390753427493
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1529",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.22537121043894
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1530",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.22537121043894
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1531",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.280926765994495
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1532",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.280926765994495
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1533",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.33648232155005
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1534",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.33648232155005
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1535",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.392037877105606
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1536",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.392037877105606
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1537",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.447593432661163
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1538",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.447593432661163
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1539",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.503148988216719
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1540",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.503148988216719
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1541",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.558704543772274
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1542",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.558704543772274
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1543",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -17.75742843270207,
-          "y": -14.61426009932783
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1544",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -18.15340358482117,
-          "y": -14.61426009932783
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1545",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.136244619321031,
-          "y": -11.480058949306677
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1546",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.136244619321031,
-          "y": -11.26202616242143
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1547",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.175663384396929,
-          "y": -11.34563271979848
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1548",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.175663384396929,
-          "y": -11.189895014880445
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1549",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.215082149472828,
-          "y": -11.211206490290284
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1550",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.215082149472828,
-          "y": -11.117763867339463
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1551",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.254500914548725,
-          "y": -11.076780260782087
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1552",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.254500914548725,
-          "y": -11.045632719798478
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1553",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.254500914548725,
-          "y": -10.94235403127389
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1554",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.254500914548725,
-          "y": -10.973501572257495
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1555",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.215082149472828,
-          "y": -10.807927801765693
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1556",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.215082149472828,
-          "y": -10.90137042471651
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1557",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.17566338439693,
-          "y": -10.673501572257496
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1558",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.17566338439693,
-          "y": -10.829239277175528
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1559",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.136244619321031,
-          "y": -10.5390753427493
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-1560",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -11.136244619321031,
-          "y": -10.757108129634544
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
           }
         }
       },
@@ -2030,6 +842,756 @@
         "pos": {
           "x": -11.336470828296985,
           "y": -14.729725739868211
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "INPUT-1995",
+        "name": "INPUT",
+        "pos": {
+          "x": -12.835797959327348,
+          "y": -11.237211662911536
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 64,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 8,
+            "useBusMode": true,
+            "valueBits": [
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false,
+              false
+            ],
+            "bitsPerRow": 4
+          }
+        }
+      },
+      {
+        "id": "OUTPUT-1999",
+        "name": "OUTPUT",
+        "pos": {
+          "x": -7.6607979593273505,
+          "y": -11.387121237242978
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-value": {
+              "maxExpandedTerminals": 64,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 4,
+            "useBusMode": true
+          }
+        }
+      },
+      {
+        "id": "ADDER-2001",
+        "name": "ADDER",
+        "pos": {
+          "x": -10.248297959327349,
+          "y": -11.679018891827196
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-a": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-b": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-sum": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 4,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "LED-2021",
+        "name": "LED",
+        "pos": {
+          "x": -7.660797959327347,
+          "y": -11.987121237242976
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "TOGGLE_SWITCH-2022",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -12.835797959327348,
+          "y": -12.027211662911535
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": false
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2024",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.285508631635764,
+          "y": -11.489670679304979
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2025",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.285508631635764,
+          "y": -11.841669494236834
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2026",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.256093963088514,
+          "y": -11.417539531763994
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2027",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.256093963088514,
+          "y": -11.787452626766955
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2028",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.226679294541265,
+          "y": -11.345408384223012
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2029",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.226679294541265,
+          "y": -11.733235759297076
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2030",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.197264625994015,
+          "y": -11.273277236682027
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2031",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.197264625994015,
+          "y": -11.679018891827196
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2032",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.14647529830243,
+          "y": -11.201146089141044
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2033",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.14647529830243,
+          "y": -11.493476723152497
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2034",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.117060629755182,
+          "y": -11.12901494160006
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2035",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.117060629755182,
+          "y": -11.439259855682618
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2036",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.087645961207931,
+          "y": -11.056883794059077
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2037",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.087645961207931,
+          "y": -11.385042988212739
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2038",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.058231292660682,
+          "y": -10.984752646518093
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2039",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -11.058231292660682,
+          "y": -11.33082612074286
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2040",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.261163268653268,
+          "y": -11.500757600879341
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2041",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.261163268653268,
+          "y": -11.658763028287751
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2042",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.317205133453221,
+          "y": -11.425000025121765
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2043",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.317205133453221,
+          "y": -11.56281420099564
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2044",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.373246998253176,
+          "y": -11.34924244936419
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2045",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.373246998253176,
+          "y": -11.466865373703529
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2046",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.429288863053129,
+          "y": -11.273484873606614
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-2047",
+        "name": "JUNCTION",
+        "pos": {
+          "x": -9.429288863053129,
+          "y": -11.370916546411419
         },
         "groupName": null,
         "geometry": {
@@ -8616,943 +8178,709 @@
     ],
     "wires": [
       {
-        "id": "wire1",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 7,
-        "endComponentIndex": 8,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output-bit-7",
-        "endTerminalId": "JUNCTION-1521"
-      },
-      {
-        "id": "wire2",
-        "startComponentIndex": 8,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 7,
-        "startTerminalId": "JUNCTION-1521",
-        "endTerminalId": "Terminal_OUTPUT-1441-input-bit-7"
-      },
-      {
-        "id": "wire3",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 6,
-        "endComponentIndex": 9,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output-bit-6",
-        "endTerminalId": "JUNCTION-1522"
-      },
-      {
-        "id": "wire4",
-        "startComponentIndex": 9,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 6,
-        "startTerminalId": "JUNCTION-1522",
-        "endTerminalId": "Terminal_OUTPUT-1441-input-bit-6"
-      },
-      {
-        "id": "wire5",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 5,
-        "endComponentIndex": 10,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output-bit-5",
-        "endTerminalId": "JUNCTION-1523"
-      },
-      {
-        "id": "wire6",
-        "startComponentIndex": 10,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 5,
-        "startTerminalId": "JUNCTION-1523",
-        "endTerminalId": "Terminal_OUTPUT-1441-input-bit-5"
-      },
-      {
-        "id": "wire7",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 4,
-        "endComponentIndex": 11,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output-bit-4",
-        "endTerminalId": "JUNCTION-1524"
-      },
-      {
-        "id": "wire8",
-        "startComponentIndex": 11,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 4,
-        "startTerminalId": "JUNCTION-1524",
-        "endTerminalId": "Terminal_OUTPUT-1441-input-bit-4"
-      },
-      {
-        "id": "wire9",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 3,
-        "endComponentIndex": 12,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output-bit-3",
-        "endTerminalId": "JUNCTION-1525"
-      },
-      {
-        "id": "wire10",
-        "startComponentIndex": 12,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-1525",
-        "endTerminalId": "Terminal_OUTPUT-1441-input-bit-3"
-      },
-      {
-        "id": "wire11",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 13,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output-bit-2",
-        "endTerminalId": "JUNCTION-1526"
-      },
-      {
-        "id": "wire12",
-        "startComponentIndex": 13,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-1526",
-        "endTerminalId": "Terminal_OUTPUT-1441-input-bit-2"
-      },
-      {
-        "id": "wire13",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 14,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output-bit-1",
-        "endTerminalId": "JUNCTION-1527"
-      },
-      {
-        "id": "wire14",
-        "startComponentIndex": 14,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-1527",
-        "endTerminalId": "Terminal_OUTPUT-1441-input-bit-1"
-      },
-      {
-        "id": "wire15",
-        "startComponentIndex": 3,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 15,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1442-output",
-        "endTerminalId": "JUNCTION-1528"
-      },
-      {
-        "id": "wire16",
-        "startComponentIndex": 15,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 2,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1528",
-        "endTerminalId": "Terminal_OUTPUT-1441-input"
-      },
-      {
-        "id": "wire17",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 7,
-        "endComponentIndex": 16,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output-bit-7",
-        "endTerminalId": "JUNCTION-1529"
-      },
-      {
-        "id": "wire18",
-        "startComponentIndex": 16,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 17,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1529",
-        "endTerminalId": "JUNCTION-1530"
-      },
-      {
-        "id": "wire19",
-        "startComponentIndex": 17,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 7,
-        "startTerminalId": "JUNCTION-1530",
-        "endTerminalId": "Terminal_OUTPUT-1455-input-bit-7"
-      },
-      {
-        "id": "wire20",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 6,
-        "endComponentIndex": 18,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output-bit-6",
-        "endTerminalId": "JUNCTION-1531"
-      },
-      {
-        "id": "wire21",
-        "startComponentIndex": 18,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 19,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1531",
-        "endTerminalId": "JUNCTION-1532"
-      },
-      {
-        "id": "wire22",
-        "startComponentIndex": 19,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 6,
-        "startTerminalId": "JUNCTION-1532",
-        "endTerminalId": "Terminal_OUTPUT-1455-input-bit-6"
-      },
-      {
-        "id": "wire23",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 5,
-        "endComponentIndex": 20,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output-bit-5",
-        "endTerminalId": "JUNCTION-1533"
-      },
-      {
-        "id": "wire24",
-        "startComponentIndex": 20,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 21,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1533",
-        "endTerminalId": "JUNCTION-1534"
-      },
-      {
-        "id": "wire25",
-        "startComponentIndex": 21,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 5,
-        "startTerminalId": "JUNCTION-1534",
-        "endTerminalId": "Terminal_OUTPUT-1455-input-bit-5"
-      },
-      {
-        "id": "wire26",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 4,
-        "endComponentIndex": 22,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output-bit-4",
-        "endTerminalId": "JUNCTION-1535"
-      },
-      {
-        "id": "wire27",
-        "startComponentIndex": 22,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 23,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1535",
-        "endTerminalId": "JUNCTION-1536"
-      },
-      {
-        "id": "wire28",
-        "startComponentIndex": 23,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 4,
-        "startTerminalId": "JUNCTION-1536",
-        "endTerminalId": "Terminal_OUTPUT-1455-input-bit-4"
-      },
-      {
-        "id": "wire29",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 3,
-        "endComponentIndex": 24,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output-bit-3",
-        "endTerminalId": "JUNCTION-1537"
-      },
-      {
-        "id": "wire30",
-        "startComponentIndex": 24,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 25,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1537",
-        "endTerminalId": "JUNCTION-1538"
-      },
-      {
-        "id": "wire31",
-        "startComponentIndex": 25,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-1538",
-        "endTerminalId": "Terminal_OUTPUT-1455-input-bit-3"
-      },
-      {
-        "id": "wire32",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 26,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output-bit-2",
-        "endTerminalId": "JUNCTION-1539"
-      },
-      {
-        "id": "wire33",
-        "startComponentIndex": 26,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 27,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1539",
-        "endTerminalId": "JUNCTION-1540"
-      },
-      {
-        "id": "wire34",
-        "startComponentIndex": 27,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-1540",
-        "endTerminalId": "Terminal_OUTPUT-1455-input-bit-2"
-      },
-      {
-        "id": "wire35",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 28,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output-bit-1",
-        "endTerminalId": "JUNCTION-1541"
-      },
-      {
-        "id": "wire36",
-        "startComponentIndex": 28,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 29,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1541",
-        "endTerminalId": "JUNCTION-1542"
-      },
-      {
-        "id": "wire37",
-        "startComponentIndex": 29,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-1542",
-        "endTerminalId": "Terminal_OUTPUT-1455-input-bit-1"
-      },
-      {
-        "id": "wire38",
-        "startComponentIndex": 7,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 30,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1456-output",
-        "endTerminalId": "JUNCTION-1543"
-      },
-      {
-        "id": "wire39",
-        "startComponentIndex": 30,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 31,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1543",
-        "endTerminalId": "JUNCTION-1544"
-      },
-      {
-        "id": "wire40",
-        "startComponentIndex": 31,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1544",
-        "endTerminalId": "Terminal_OUTPUT-1455-input"
-      },
-      {
-        "id": "wire41",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 7,
-        "endComponentIndex": 32,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output-bit-7",
-        "endTerminalId": "JUNCTION-1545"
-      },
-      {
-        "id": "wire42",
-        "startComponentIndex": 32,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 33,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1545",
-        "endTerminalId": "JUNCTION-1546"
-      },
-      {
-        "id": "wire43",
-        "startComponentIndex": 33,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 7,
-        "startTerminalId": "JUNCTION-1546",
-        "endTerminalId": "Terminal_OUTPUT-1424-input-bit-7"
-      },
-      {
-        "id": "wire44",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 6,
-        "endComponentIndex": 34,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output-bit-6",
-        "endTerminalId": "JUNCTION-1547"
-      },
-      {
-        "id": "wire45",
-        "startComponentIndex": 34,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 35,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1547",
-        "endTerminalId": "JUNCTION-1548"
-      },
-      {
-        "id": "wire46",
-        "startComponentIndex": 35,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 6,
-        "startTerminalId": "JUNCTION-1548",
-        "endTerminalId": "Terminal_OUTPUT-1424-input-bit-6"
-      },
-      {
-        "id": "wire47",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 5,
-        "endComponentIndex": 36,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output-bit-5",
-        "endTerminalId": "JUNCTION-1549"
-      },
-      {
-        "id": "wire48",
-        "startComponentIndex": 36,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 37,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1549",
-        "endTerminalId": "JUNCTION-1550"
-      },
-      {
-        "id": "wire49",
-        "startComponentIndex": 37,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 5,
-        "startTerminalId": "JUNCTION-1550",
-        "endTerminalId": "Terminal_OUTPUT-1424-input-bit-5"
-      },
-      {
-        "id": "wire50",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 4,
-        "endComponentIndex": 38,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output-bit-4",
-        "endTerminalId": "JUNCTION-1551"
-      },
-      {
-        "id": "wire51",
-        "startComponentIndex": 38,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 39,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1551",
-        "endTerminalId": "JUNCTION-1552"
-      },
-      {
-        "id": "wire52",
-        "startComponentIndex": 39,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 4,
-        "startTerminalId": "JUNCTION-1552",
-        "endTerminalId": "Terminal_OUTPUT-1424-input-bit-4"
-      },
-      {
-        "id": "wire53",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 3,
-        "endComponentIndex": 40,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output-bit-3",
-        "endTerminalId": "JUNCTION-1553"
-      },
-      {
-        "id": "wire54",
-        "startComponentIndex": 40,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 41,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1553",
-        "endTerminalId": "JUNCTION-1554"
-      },
-      {
-        "id": "wire55",
-        "startComponentIndex": 41,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-1554",
-        "endTerminalId": "Terminal_OUTPUT-1424-input-bit-3"
-      },
-      {
-        "id": "wire56",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 2,
-        "endComponentIndex": 42,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output-bit-2",
-        "endTerminalId": "JUNCTION-1555"
-      },
-      {
-        "id": "wire57",
-        "startComponentIndex": 42,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 43,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1555",
-        "endTerminalId": "JUNCTION-1556"
-      },
-      {
-        "id": "wire58",
-        "startComponentIndex": 43,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 2,
-        "startTerminalId": "JUNCTION-1556",
-        "endTerminalId": "Terminal_OUTPUT-1424-input-bit-2"
-      },
-      {
-        "id": "wire59",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 44,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output-bit-1",
-        "endTerminalId": "JUNCTION-1557"
-      },
-      {
-        "id": "wire60",
-        "startComponentIndex": 44,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 45,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1557",
-        "endTerminalId": "JUNCTION-1558"
-      },
-      {
-        "id": "wire61",
-        "startComponentIndex": 45,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-1558",
-        "endTerminalId": "Terminal_OUTPUT-1424-input-bit-1"
-      },
-      {
-        "id": "wire62",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 46,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INPUT-1423-output",
-        "endTerminalId": "JUNCTION-1559"
-      },
-      {
-        "id": "wire63",
-        "startComponentIndex": 46,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 47,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1559",
-        "endTerminalId": "JUNCTION-1560"
-      },
-      {
-        "id": "wire64",
-        "startComponentIndex": 47,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 1,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-1560",
-        "endTerminalId": "Terminal_OUTPUT-1424-input"
-      },
-      {
         "id": "wire65",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 7,
-        "endComponentIndex": 48,
+        "endComponentIndex": 2,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output-bit-7",
         "endTerminalId": "JUNCTION-1561"
       },
       {
         "id": "wire66",
-        "startComponentIndex": 48,
+        "startComponentIndex": 2,
         "startTerminalIndex": 0,
-        "endComponentIndex": 49,
+        "endComponentIndex": 3,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1561",
         "endTerminalId": "JUNCTION-1562"
       },
       {
         "id": "wire67",
-        "startComponentIndex": 49,
+        "startComponentIndex": 3,
         "startTerminalIndex": 0,
-        "endComponentIndex": 50,
+        "endComponentIndex": 4,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1562",
         "endTerminalId": "JUNCTION-1563"
       },
       {
         "id": "wire68",
-        "startComponentIndex": 50,
+        "startComponentIndex": 4,
         "startTerminalIndex": 0,
-        "endComponentIndex": 51,
+        "endComponentIndex": 5,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1563",
         "endTerminalId": "JUNCTION-1564"
       },
       {
         "id": "wire69",
-        "startComponentIndex": 51,
+        "startComponentIndex": 5,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 7,
         "startTerminalId": "JUNCTION-1564",
         "endTerminalId": "Terminal_OUTPUT-1452-input-bit-7"
       },
       {
         "id": "wire70",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 6,
-        "endComponentIndex": 52,
+        "endComponentIndex": 6,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output-bit-6",
         "endTerminalId": "JUNCTION-1565"
       },
       {
         "id": "wire71",
-        "startComponentIndex": 52,
+        "startComponentIndex": 6,
         "startTerminalIndex": 0,
-        "endComponentIndex": 53,
+        "endComponentIndex": 7,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1565",
         "endTerminalId": "JUNCTION-1566"
       },
       {
         "id": "wire72",
-        "startComponentIndex": 53,
+        "startComponentIndex": 7,
         "startTerminalIndex": 0,
-        "endComponentIndex": 54,
+        "endComponentIndex": 8,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1566",
         "endTerminalId": "JUNCTION-1567"
       },
       {
         "id": "wire73",
-        "startComponentIndex": 54,
+        "startComponentIndex": 8,
         "startTerminalIndex": 0,
-        "endComponentIndex": 55,
+        "endComponentIndex": 9,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1567",
         "endTerminalId": "JUNCTION-1568"
       },
       {
         "id": "wire74",
-        "startComponentIndex": 55,
+        "startComponentIndex": 9,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 6,
         "startTerminalId": "JUNCTION-1568",
         "endTerminalId": "Terminal_OUTPUT-1452-input-bit-6"
       },
       {
         "id": "wire75",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 5,
-        "endComponentIndex": 56,
+        "endComponentIndex": 10,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output-bit-5",
         "endTerminalId": "JUNCTION-1569"
       },
       {
         "id": "wire76",
-        "startComponentIndex": 56,
+        "startComponentIndex": 10,
         "startTerminalIndex": 0,
-        "endComponentIndex": 57,
+        "endComponentIndex": 11,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1569",
         "endTerminalId": "JUNCTION-1570"
       },
       {
         "id": "wire77",
-        "startComponentIndex": 57,
+        "startComponentIndex": 11,
         "startTerminalIndex": 0,
-        "endComponentIndex": 58,
+        "endComponentIndex": 12,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1570",
         "endTerminalId": "JUNCTION-1571"
       },
       {
         "id": "wire78",
-        "startComponentIndex": 58,
+        "startComponentIndex": 12,
         "startTerminalIndex": 0,
-        "endComponentIndex": 59,
+        "endComponentIndex": 13,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1571",
         "endTerminalId": "JUNCTION-1572"
       },
       {
         "id": "wire79",
-        "startComponentIndex": 59,
+        "startComponentIndex": 13,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 5,
         "startTerminalId": "JUNCTION-1572",
         "endTerminalId": "Terminal_OUTPUT-1452-input-bit-5"
       },
       {
         "id": "wire80",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 4,
-        "endComponentIndex": 60,
+        "endComponentIndex": 14,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output-bit-4",
         "endTerminalId": "JUNCTION-1573"
       },
       {
         "id": "wire81",
-        "startComponentIndex": 60,
+        "startComponentIndex": 14,
         "startTerminalIndex": 0,
-        "endComponentIndex": 61,
+        "endComponentIndex": 15,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1573",
         "endTerminalId": "JUNCTION-1574"
       },
       {
         "id": "wire82",
-        "startComponentIndex": 61,
+        "startComponentIndex": 15,
         "startTerminalIndex": 0,
-        "endComponentIndex": 62,
+        "endComponentIndex": 16,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1574",
         "endTerminalId": "JUNCTION-1575"
       },
       {
         "id": "wire83",
-        "startComponentIndex": 62,
+        "startComponentIndex": 16,
         "startTerminalIndex": 0,
-        "endComponentIndex": 63,
+        "endComponentIndex": 17,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1575",
         "endTerminalId": "JUNCTION-1576"
       },
       {
         "id": "wire84",
-        "startComponentIndex": 63,
+        "startComponentIndex": 17,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 4,
         "startTerminalId": "JUNCTION-1576",
         "endTerminalId": "Terminal_OUTPUT-1452-input-bit-4"
       },
       {
         "id": "wire85",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 3,
-        "endComponentIndex": 64,
+        "endComponentIndex": 18,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output-bit-3",
         "endTerminalId": "JUNCTION-1577"
       },
       {
         "id": "wire86",
-        "startComponentIndex": 64,
+        "startComponentIndex": 18,
         "startTerminalIndex": 0,
-        "endComponentIndex": 65,
+        "endComponentIndex": 19,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1577",
         "endTerminalId": "JUNCTION-1578"
       },
       {
         "id": "wire87",
-        "startComponentIndex": 65,
+        "startComponentIndex": 19,
         "startTerminalIndex": 0,
-        "endComponentIndex": 66,
+        "endComponentIndex": 20,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1578",
         "endTerminalId": "JUNCTION-1579"
       },
       {
         "id": "wire88",
-        "startComponentIndex": 66,
+        "startComponentIndex": 20,
         "startTerminalIndex": 0,
-        "endComponentIndex": 67,
+        "endComponentIndex": 21,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1579",
         "endTerminalId": "JUNCTION-1580"
       },
       {
         "id": "wire89",
-        "startComponentIndex": 67,
+        "startComponentIndex": 21,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-1580",
         "endTerminalId": "Terminal_OUTPUT-1452-input-bit-3"
       },
       {
         "id": "wire90",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 2,
-        "endComponentIndex": 68,
+        "endComponentIndex": 22,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output-bit-2",
         "endTerminalId": "JUNCTION-1581"
       },
       {
         "id": "wire91",
-        "startComponentIndex": 68,
+        "startComponentIndex": 22,
         "startTerminalIndex": 0,
-        "endComponentIndex": 69,
+        "endComponentIndex": 23,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1581",
         "endTerminalId": "JUNCTION-1582"
       },
       {
         "id": "wire92",
-        "startComponentIndex": 69,
+        "startComponentIndex": 23,
         "startTerminalIndex": 0,
-        "endComponentIndex": 70,
+        "endComponentIndex": 24,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1582",
         "endTerminalId": "JUNCTION-1583"
       },
       {
         "id": "wire93",
-        "startComponentIndex": 70,
+        "startComponentIndex": 24,
         "startTerminalIndex": 0,
-        "endComponentIndex": 71,
+        "endComponentIndex": 25,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1583",
         "endTerminalId": "JUNCTION-1584"
       },
       {
         "id": "wire94",
-        "startComponentIndex": 71,
+        "startComponentIndex": 25,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-1584",
         "endTerminalId": "Terminal_OUTPUT-1452-input-bit-2"
       },
       {
         "id": "wire95",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 1,
-        "endComponentIndex": 72,
+        "endComponentIndex": 26,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output-bit-1",
         "endTerminalId": "JUNCTION-1585"
       },
       {
         "id": "wire96",
-        "startComponentIndex": 72,
+        "startComponentIndex": 26,
         "startTerminalIndex": 0,
-        "endComponentIndex": 73,
+        "endComponentIndex": 27,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1585",
         "endTerminalId": "JUNCTION-1586"
       },
       {
         "id": "wire97",
-        "startComponentIndex": 73,
+        "startComponentIndex": 27,
         "startTerminalIndex": 0,
-        "endComponentIndex": 74,
+        "endComponentIndex": 28,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1586",
         "endTerminalId": "JUNCTION-1587"
       },
       {
         "id": "wire98",
-        "startComponentIndex": 74,
+        "startComponentIndex": 28,
         "startTerminalIndex": 0,
-        "endComponentIndex": 75,
+        "endComponentIndex": 29,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1587",
         "endTerminalId": "JUNCTION-1588"
       },
       {
         "id": "wire99",
-        "startComponentIndex": 75,
+        "startComponentIndex": 29,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-1588",
         "endTerminalId": "Terminal_OUTPUT-1452-input-bit-1"
       },
       {
         "id": "wire100",
-        "startComponentIndex": 4,
+        "startComponentIndex": 0,
         "startTerminalIndex": 0,
-        "endComponentIndex": 76,
+        "endComponentIndex": 30,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INPUT-1451-output",
         "endTerminalId": "JUNCTION-1589"
       },
       {
         "id": "wire101",
-        "startComponentIndex": 76,
+        "startComponentIndex": 30,
         "startTerminalIndex": 0,
-        "endComponentIndex": 77,
+        "endComponentIndex": 31,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1589",
         "endTerminalId": "JUNCTION-1590"
       },
       {
         "id": "wire102",
-        "startComponentIndex": 77,
+        "startComponentIndex": 31,
         "startTerminalIndex": 0,
-        "endComponentIndex": 78,
+        "endComponentIndex": 32,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1590",
         "endTerminalId": "JUNCTION-1591"
       },
       {
         "id": "wire103",
-        "startComponentIndex": 78,
+        "startComponentIndex": 32,
         "startTerminalIndex": 0,
-        "endComponentIndex": 79,
+        "endComponentIndex": 33,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1591",
         "endTerminalId": "JUNCTION-1592"
       },
       {
         "id": "wire104",
-        "startComponentIndex": 79,
+        "startComponentIndex": 33,
         "startTerminalIndex": 0,
-        "endComponentIndex": 5,
+        "endComponentIndex": 1,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-1592",
         "endTerminalId": "Terminal_OUTPUT-1452-input"
+      },
+      {
+        "id": "wire511",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 7,
+        "endComponentIndex": 39,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output-bit-7",
+        "endTerminalId": "JUNCTION-2024"
+      },
+      {
+        "id": "wire512",
+        "startComponentIndex": 39,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 40,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2024",
+        "endTerminalId": "JUNCTION-2025"
+      },
+      {
+        "id": "wire513",
+        "startComponentIndex": 40,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 7,
+        "startTerminalId": "JUNCTION-2025",
+        "endTerminalId": "Terminal_ADDER-2001-input-b-3"
+      },
+      {
+        "id": "wire514",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 6,
+        "endComponentIndex": 41,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output-bit-6",
+        "endTerminalId": "JUNCTION-2026"
+      },
+      {
+        "id": "wire515",
+        "startComponentIndex": 41,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 42,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2026",
+        "endTerminalId": "JUNCTION-2027"
+      },
+      {
+        "id": "wire516",
+        "startComponentIndex": 42,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 6,
+        "startTerminalId": "JUNCTION-2027",
+        "endTerminalId": "Terminal_ADDER-2001-input-b-2"
+      },
+      {
+        "id": "wire517",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 5,
+        "endComponentIndex": 43,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output-bit-5",
+        "endTerminalId": "JUNCTION-2028"
+      },
+      {
+        "id": "wire518",
+        "startComponentIndex": 43,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 44,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2028",
+        "endTerminalId": "JUNCTION-2029"
+      },
+      {
+        "id": "wire519",
+        "startComponentIndex": 44,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 5,
+        "startTerminalId": "JUNCTION-2029",
+        "endTerminalId": "Terminal_ADDER-2001-input-b-1"
+      },
+      {
+        "id": "wire520",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 4,
+        "endComponentIndex": 45,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output-bit-4",
+        "endTerminalId": "JUNCTION-2030"
+      },
+      {
+        "id": "wire521",
+        "startComponentIndex": 45,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 46,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2030",
+        "endTerminalId": "JUNCTION-2031"
+      },
+      {
+        "id": "wire522",
+        "startComponentIndex": 46,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 4,
+        "startTerminalId": "JUNCTION-2031",
+        "endTerminalId": "Terminal_ADDER-2001-input-b-0"
+      },
+      {
+        "id": "wire523",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 3,
+        "endComponentIndex": 47,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output-bit-3",
+        "endTerminalId": "JUNCTION-2032"
+      },
+      {
+        "id": "wire524",
+        "startComponentIndex": 47,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 48,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2032",
+        "endTerminalId": "JUNCTION-2033"
+      },
+      {
+        "id": "wire525",
+        "startComponentIndex": 48,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 3,
+        "startTerminalId": "JUNCTION-2033",
+        "endTerminalId": "Terminal_ADDER-2001-input-a-3"
+      },
+      {
+        "id": "wire526",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 49,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output-bit-2",
+        "endTerminalId": "JUNCTION-2034"
+      },
+      {
+        "id": "wire527",
+        "startComponentIndex": 49,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 50,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2034",
+        "endTerminalId": "JUNCTION-2035"
+      },
+      {
+        "id": "wire528",
+        "startComponentIndex": 50,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 2,
+        "startTerminalId": "JUNCTION-2035",
+        "endTerminalId": "Terminal_ADDER-2001-input-a-2"
+      },
+      {
+        "id": "wire529",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 51,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output-bit-1",
+        "endTerminalId": "JUNCTION-2036"
+      },
+      {
+        "id": "wire530",
+        "startComponentIndex": 51,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 52,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2036",
+        "endTerminalId": "JUNCTION-2037"
+      },
+      {
+        "id": "wire531",
+        "startComponentIndex": 52,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 1,
+        "startTerminalId": "JUNCTION-2037",
+        "endTerminalId": "Terminal_ADDER-2001-input-a-1"
+      },
+      {
+        "id": "wire532",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 53,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INPUT-1995-output",
+        "endTerminalId": "JUNCTION-2038"
+      },
+      {
+        "id": "wire533",
+        "startComponentIndex": 53,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 54,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2038",
+        "endTerminalId": "JUNCTION-2039"
+      },
+      {
+        "id": "wire534",
+        "startComponentIndex": 54,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2039",
+        "endTerminalId": "Terminal_ADDER-2001-input-a-0"
+      },
+      {
+        "id": "wire535",
+        "startComponentIndex": 36,
+        "startTerminalIndex": 8,
+        "endComponentIndex": 38,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_ADDER-2001-input-carry-ADDER-2001",
+        "endTerminalId": "Terminal_TOGGLE_SWITCH-2022-output-1-1"
+      },
+      {
+        "id": "wire536",
+        "startComponentIndex": 35,
+        "startTerminalIndex": 3,
+        "endComponentIndex": 55,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_OUTPUT-1999-input-bit-3",
+        "endTerminalId": "JUNCTION-2040"
+      },
+      {
+        "id": "wire537",
+        "startComponentIndex": 55,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 56,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2040",
+        "endTerminalId": "JUNCTION-2041"
+      },
+      {
+        "id": "wire538",
+        "startComponentIndex": 56,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 12,
+        "startTerminalId": "JUNCTION-2041",
+        "endTerminalId": "Terminal_ADDER-2001-output-sum-3"
+      },
+      {
+        "id": "wire539",
+        "startComponentIndex": 35,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 57,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_OUTPUT-1999-input-bit-2",
+        "endTerminalId": "JUNCTION-2042"
+      },
+      {
+        "id": "wire540",
+        "startComponentIndex": 57,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 58,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2042",
+        "endTerminalId": "JUNCTION-2043"
+      },
+      {
+        "id": "wire541",
+        "startComponentIndex": 58,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 11,
+        "startTerminalId": "JUNCTION-2043",
+        "endTerminalId": "Terminal_ADDER-2001-output-sum-2"
+      },
+      {
+        "id": "wire542",
+        "startComponentIndex": 35,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 59,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_OUTPUT-1999-input-bit-1",
+        "endTerminalId": "JUNCTION-2044"
+      },
+      {
+        "id": "wire543",
+        "startComponentIndex": 59,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 60,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2044",
+        "endTerminalId": "JUNCTION-2045"
+      },
+      {
+        "id": "wire544",
+        "startComponentIndex": 60,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 10,
+        "startTerminalId": "JUNCTION-2045",
+        "endTerminalId": "Terminal_ADDER-2001-output-sum-1"
+      },
+      {
+        "id": "wire545",
+        "startComponentIndex": 35,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 61,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_OUTPUT-1999-input",
+        "endTerminalId": "JUNCTION-2046"
+      },
+      {
+        "id": "wire546",
+        "startComponentIndex": 61,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 62,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-2046",
+        "endTerminalId": "JUNCTION-2047"
+      },
+      {
+        "id": "wire547",
+        "startComponentIndex": 62,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 9,
+        "startTerminalId": "JUNCTION-2047",
+        "endTerminalId": "Terminal_ADDER-2001-output-sum-0"
+      },
+      {
+        "id": "wire548",
+        "startComponentIndex": 37,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 36,
+        "endTerminalIndex": 13,
+        "startTerminalId": "Terminal_LED-2021-input-1-1",
+        "endTerminalId": "Terminal_ADDER-2001-output-carry-ADDER-2001"
       }
     ],
-    "nextComponentId": 1593,
+    "nextComponentId": 2048,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
@@ -9563,9 +8891,9 @@
   },
   "workspace": {
     "center": {
-      "x": -13.716094243116851,
-      "y": -12.623968532352892
+      "x": -10.307853643554228,
+      "y": -13.45167970793847
     },
-    "zoom": 1.4694771390357828
+    "zoom": 1.469477139035782
   }
 }
