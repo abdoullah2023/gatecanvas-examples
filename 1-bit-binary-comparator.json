@@ -20,12 +20,14 @@
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-11-30T20:09:15.409Z"
+    "updatedAt": "2026-12-27T21:08:15.525Z",
+    "fileName": "1-bit-binary-comparator",
+    "autoFileName": true
   },
   "circuit": {
     "components": [
       {
-        "id": "TOGGLE_SWITCH-23",
+        "id": "TOGGLE_SWITCH-1",
         "name": "TOGGLE_SWITCH",
         "pos": {
           "x": -16.17273646438739,
@@ -38,6 +40,7 @@
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
+            "visible": true,
             "side": "left",
             "gap": 0.15,
             "size": 0.2,
@@ -71,7 +74,7 @@
         }
       },
       {
-        "id": "JUNCTION-25",
+        "id": "JUNCTION-2",
         "name": "JUNCTION",
         "pos": {
           "x": -13.446896872497577,
@@ -95,7 +98,7 @@
         }
       },
       {
-        "id": "AND_GATE-26",
+        "id": "AND_GATE-3",
         "name": "AND_GATE",
         "pos": {
           "x": -12.50636509438281,
@@ -136,7 +139,7 @@
         }
       },
       {
-        "id": "INVERTER_GATE-28",
+        "id": "INVERTER_GATE-4",
         "name": "INVERTER_GATE",
         "pos": {
           "x": -14.572316668442486,
@@ -173,7 +176,7 @@
         }
       },
       {
-        "id": "LED-29",
+        "id": "LED-5",
         "name": "LED",
         "pos": {
           "x": -10.95636509438281,
@@ -186,6 +189,7 @@
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
+            "visible": true,
             "side": "right",
             "gap": 0.15,
             "size": 0.2,
@@ -212,7 +216,7 @@
         }
       },
       {
-        "id": "JUNCTION-31",
+        "id": "JUNCTION-6",
         "name": "JUNCTION",
         "pos": {
           "x": -13.446896872497577,
@@ -236,7 +240,7 @@
         }
       },
       {
-        "id": "XNOR_GATE-32",
+        "id": "XNOR_GATE-7",
         "name": "XNOR_GATE",
         "pos": {
           "x": -12.50636509438281,
@@ -277,7 +281,7 @@
         }
       },
       {
-        "id": "LED-34",
+        "id": "LED-8",
         "name": "LED",
         "pos": {
           "x": -10.95636509438281,
@@ -290,6 +294,7 @@
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
+            "visible": true,
             "side": "right",
             "gap": 0.15,
             "size": 0.2,
@@ -316,7 +321,7 @@
         }
       },
       {
-        "id": "JUNCTION-35",
+        "id": "JUNCTION-9",
         "name": "JUNCTION",
         "pos": {
           "x": -13.446896872497577,
@@ -340,7 +345,7 @@
         }
       },
       {
-        "id": "INVERTER_GATE-36",
+        "id": "INVERTER_GATE-10",
         "name": "INVERTER_GATE",
         "pos": {
           "x": -14.572316668442486,
@@ -377,7 +382,7 @@
         }
       },
       {
-        "id": "AND_GATE-37",
+        "id": "AND_GATE-11",
         "name": "AND_GATE",
         "pos": {
           "x": -12.50636509438281,
@@ -418,7 +423,7 @@
         }
       },
       {
-        "id": "LED-38",
+        "id": "LED-12",
         "name": "LED",
         "pos": {
           "x": -10.95636509438281,
@@ -431,6 +436,7 @@
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
+            "visible": true,
             "side": "right",
             "gap": 0.15,
             "size": 0.2,
@@ -457,7 +463,7 @@
         }
       },
       {
-        "id": "TOGGLE_SWITCH-40",
+        "id": "TOGGLE_SWITCH-13",
         "name": "TOGGLE_SWITCH",
         "pos": {
           "x": -16.17273646438739,
@@ -470,6 +476,7 @@
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
+            "visible": true,
             "side": "left",
             "gap": 0.15,
             "size": 0.2,
@@ -503,7 +510,7 @@
         }
       },
       {
-        "id": "JUNCTION-43",
+        "id": "JUNCTION-14",
         "name": "JUNCTION",
         "pos": {
           "x": -13.446896872497577,
@@ -527,7 +534,7 @@
         }
       },
       {
-        "id": "TEXT-44",
+        "id": "TEXT-15",
         "name": "TEXT",
         "pos": {
           "x": -13.564550779385101,
@@ -556,7 +563,7 @@
         }
       },
       {
-        "id": "TEXT-45",
+        "id": "TEXT-16",
         "name": "TEXT",
         "pos": {
           "x": -13.564550779385101,
@@ -585,7 +592,7 @@
         }
       },
       {
-        "id": "TEXT-46",
+        "id": "TEXT-17",
         "name": "TEXT",
         "pos": {
           "x": -13.564550779385101,
@@ -614,7 +621,7 @@
         }
       },
       {
-        "id": "TEXT-47",
+        "id": "TEXT-18",
         "name": "TEXT",
         "pos": {
           "x": -13.564550779385101,
@@ -643,7 +650,7 @@
         }
       },
       {
-        "id": "JUNCTION-54",
+        "id": "JUNCTION-19",
         "name": "JUNCTION",
         "pos": {
           "x": -15.697736464387392,
@@ -667,7 +674,7 @@
         }
       },
       {
-        "id": "JUNCTION-57",
+        "id": "JUNCTION-20",
         "name": "JUNCTION",
         "pos": {
           "x": -15.697736464387392,
@@ -696,160 +703,160 @@
     "subcircuitDefinitions": [],
     "wires": [
       {
-        "id": "wire12",
+        "id": "wire1",
         "startComponentIndex": 3,
         "startTerminalIndex": 1,
         "endComponentIndex": 2,
         "endTerminalIndex": 1,
-        "startTerminalId": "Terminal_INVERTER_GATE-28-output-1-1",
-        "endTerminalId": "Terminal_AND_GATE-26-input-2-1"
+        "startTerminalId": "Terminal_INVERTER_GATE-4-output-1-1",
+        "endTerminalId": "Terminal_AND_GATE-3-input-2-1"
       },
       {
-        "id": "wire13",
+        "id": "wire2",
         "startComponentIndex": 9,
         "startTerminalIndex": 1,
         "endComponentIndex": 10,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INVERTER_GATE-36-output-1-1",
-        "endTerminalId": "Terminal_AND_GATE-37-input-1-1"
+        "startTerminalId": "Terminal_INVERTER_GATE-10-output-1-1",
+        "endTerminalId": "Terminal_AND_GATE-11-input-1-1"
       },
       {
-        "id": "wire14",
+        "id": "wire3",
         "startComponentIndex": 2,
         "startTerminalIndex": 2,
         "endComponentIndex": 4,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_AND_GATE-26-output-1-1",
-        "endTerminalId": "Terminal_LED-29-input-1-1"
+        "startTerminalId": "Terminal_AND_GATE-3-output-1-1",
+        "endTerminalId": "Terminal_LED-5-input-1-1"
       },
       {
-        "id": "wire15",
+        "id": "wire4",
         "startComponentIndex": 6,
         "startTerminalIndex": 2,
         "endComponentIndex": 7,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_XNOR_GATE-32-output-1-1",
-        "endTerminalId": "Terminal_LED-34-input-1-1"
+        "startTerminalId": "Terminal_XNOR_GATE-7-output-1-1",
+        "endTerminalId": "Terminal_LED-8-input-1-1"
       },
       {
-        "id": "wire16",
+        "id": "wire5",
         "startComponentIndex": 10,
         "startTerminalIndex": 2,
         "endComponentIndex": 11,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_AND_GATE-37-output-1-1",
-        "endTerminalId": "Terminal_LED-38-input-1-1"
+        "startTerminalId": "Terminal_AND_GATE-11-output-1-1",
+        "endTerminalId": "Terminal_LED-12-input-1-1"
       },
       {
-        "id": "wire17",
+        "id": "wire6",
         "startComponentIndex": 6,
         "startTerminalIndex": 1,
         "endComponentIndex": 8,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_XNOR_GATE-32-input-2-1",
-        "endTerminalId": "JUNCTION-35"
+        "startTerminalId": "Terminal_XNOR_GATE-7-input-2-1",
+        "endTerminalId": "JUNCTION-9"
       },
       {
-        "id": "wire19",
+        "id": "wire7",
         "startComponentIndex": 13,
         "startTerminalIndex": 0,
         "endComponentIndex": 10,
         "endTerminalIndex": 1,
-        "startTerminalId": "JUNCTION-43",
-        "endTerminalId": "Terminal_AND_GATE-37-input-2-1"
+        "startTerminalId": "JUNCTION-14",
+        "endTerminalId": "Terminal_AND_GATE-11-input-2-1"
       },
       {
-        "id": "wire20",
+        "id": "wire8",
         "startComponentIndex": 8,
         "startTerminalIndex": 0,
         "endComponentIndex": 13,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-35",
-        "endTerminalId": "JUNCTION-43"
+        "startTerminalId": "JUNCTION-9",
+        "endTerminalId": "JUNCTION-14"
       },
       {
-        "id": "wire21",
+        "id": "wire9",
         "startComponentIndex": 6,
         "startTerminalIndex": 0,
         "endComponentIndex": 5,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_XNOR_GATE-32-input-1-1",
-        "endTerminalId": "JUNCTION-31"
+        "startTerminalId": "Terminal_XNOR_GATE-7-input-1-1",
+        "endTerminalId": "JUNCTION-6"
       },
       {
-        "id": "wire23",
+        "id": "wire10",
         "startComponentIndex": 1,
         "startTerminalIndex": 0,
         "endComponentIndex": 2,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-25",
-        "endTerminalId": "Terminal_AND_GATE-26-input-1-1"
+        "startTerminalId": "JUNCTION-2",
+        "endTerminalId": "Terminal_AND_GATE-3-input-1-1"
       },
       {
-        "id": "wire24",
+        "id": "wire11",
         "startComponentIndex": 5,
         "startTerminalIndex": 0,
         "endComponentIndex": 1,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-31",
-        "endTerminalId": "JUNCTION-25"
+        "startTerminalId": "JUNCTION-6",
+        "endTerminalId": "JUNCTION-2"
       },
       {
-        "id": "wire34",
+        "id": "wire12",
         "startComponentIndex": 0,
         "startTerminalIndex": 0,
         "endComponentIndex": 18,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_TOGGLE_SWITCH-23-output-1-1",
-        "endTerminalId": "JUNCTION-54"
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-1-output-1-1",
+        "endTerminalId": "JUNCTION-19"
       },
       {
-        "id": "wire35",
+        "id": "wire13",
         "startComponentIndex": 18,
         "startTerminalIndex": 0,
         "endComponentIndex": 1,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-54",
-        "endTerminalId": "JUNCTION-25"
+        "startTerminalId": "JUNCTION-19",
+        "endTerminalId": "JUNCTION-2"
       },
       {
-        "id": "wire36",
+        "id": "wire14",
         "startComponentIndex": 9,
         "startTerminalIndex": 0,
         "endComponentIndex": 18,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INVERTER_GATE-36-input-1-1",
-        "endTerminalId": "JUNCTION-54"
+        "startTerminalId": "Terminal_INVERTER_GATE-10-input-1-1",
+        "endTerminalId": "JUNCTION-19"
       },
       {
-        "id": "wire39",
+        "id": "wire15",
         "startComponentIndex": 13,
         "startTerminalIndex": 0,
         "endComponentIndex": 19,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-43",
-        "endTerminalId": "JUNCTION-57"
+        "startTerminalId": "JUNCTION-14",
+        "endTerminalId": "JUNCTION-20"
       },
       {
-        "id": "wire40",
+        "id": "wire16",
         "startComponentIndex": 19,
         "startTerminalIndex": 0,
         "endComponentIndex": 12,
         "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-57",
-        "endTerminalId": "Terminal_TOGGLE_SWITCH-40-output-1-1"
+        "startTerminalId": "JUNCTION-20",
+        "endTerminalId": "Terminal_TOGGLE_SWITCH-13-output-1-1"
       },
       {
-        "id": "wire41",
+        "id": "wire17",
         "startComponentIndex": 3,
         "startTerminalIndex": 0,
         "endComponentIndex": 19,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INVERTER_GATE-28-input-1-1",
-        "endTerminalId": "JUNCTION-57"
+        "startTerminalId": "Terminal_INVERTER_GATE-4-input-1-1",
+        "endTerminalId": "JUNCTION-20"
       }
     ],
-    "nextComponentId": 59,
+    "nextComponentId": 21,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
@@ -860,9 +867,9 @@
   },
   "workspace": {
     "center": {
-      "x": -13.362760137118897,
-      "y": 0.4513492247826081
+      "x": -13.391310843695312,
+      "y": 0.22862973142508752
     },
-    "zoom": 1.4984724854958504
+    "zoom": 1.261785047385422
   }
 }
