@@ -18,7 +18,7 @@
     "category": null,
     "difficulty": null,
     "tags": [],
-    "updatedAt": "2026-12-27T22:06:32.086Z"
+    "updatedAt": "2026-12-27T22:08:11.490Z"
   },
   "circuit": {
     "components": [
@@ -45,8 +45,8 @@
           "state": {
             "initialState": 0,
             "clockEdge": "rising",
-            "storedValue": 1,
-            "previousClockValue": 0
+            "storedValue": 0,
+            "previousClockValue": 1
           }
         }
       },
@@ -108,7 +108,7 @@
             "initialState": 0,
             "clockEdge": "rising",
             "storedValue": 0,
-            "previousClockValue": 0
+            "previousClockValue": 1
           }
         }
       },
@@ -916,9 +916,9 @@
   },
   "workspace": {
     "center": {
-      "x": -4.379995847032199,
-      "y": -19.58075119072592
+      "x": -4.379995847032201,
+      "y": -19.58079582624805
     },
-    "zoom": 2.3386578656146493
+    "zoom": 2.1633810414142696
   }
 }
