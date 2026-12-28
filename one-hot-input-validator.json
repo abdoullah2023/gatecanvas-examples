@@ -13,12 +13,22 @@
     "id": "one-hot-input-validator",
     "fileName": "one-hot-input-validator",
     "autoFileName": true,
-    "description": "",
+    "description": "One-hot means exactly one switch is on. Turn on D₀ and the Valid light comes on. Leave D₀ on and turn on D₁ too. The light goes out because two switches are on. XOR (⊕) detects one or three 1s, and NAND rules out three. The dot (·) means AND, and the bar means NOT.",
     "author": "",
-    "category": null,
-    "difficulty": null,
-    "tags": [],
-    "updatedAt": "2026-12-28T21:56:37.593Z"
+    "category": "Encoding",
+    "difficulty": "beginner",
+    "tags": [
+      "one-hot",
+      "input-validation",
+      "exactly-one",
+      "3-bit",
+      "encoding",
+      "xor-gate",
+      "nand-gate",
+      "and-gate"
+    ],
+    "updatedAt": "2026-12-28T22:00:02.819Z",
+    "published": true
   },
   "circuit": {
     "components": [
@@ -176,6 +186,20 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
+          },
+          "attachedLabel": {
+            "text": "Valid",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
           }
         }
       },
@@ -209,6 +233,20 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
+          },
+          "attachedLabel": {
+            "text": "D₀",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
           }
         }
       },
@@ -242,6 +280,20 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
+          },
+          "attachedLabel": {
+            "text": "D₂",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
           }
         }
       },
@@ -275,6 +327,20 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
+          },
+          "attachedLabel": {
+            "text": "D₁",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
           }
         }
       },
@@ -541,6 +607,139 @@
             "bitWidth": 1
           }
         }
+      },
+      {
+        "id": "TEXT-19",
+        "name": "TEXT",
+        "pos": {
+          "x": 0.7063565774839824,
+          "y": 0.7343183975444777
+        },
+        "groupName": "group_1798495202819",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "One-Hot Input Validator",
+            "fontFamily": "Default",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
+          }
+        }
+      },
+      {
+        "id": "TEXT-20",
+        "name": "TEXT",
+        "pos": {
+          "x": 0.7063565774839824,
+          "y": 0.2168183975444777
+        },
+        "groupName": "group_1798495202819",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "The light is on when exactly one switch is on.",
+            "fontFamily": "Default",
+            "fontSize": 0.2,
+            "color": "#a9c0d7",
+            "bold": false,
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
+          }
+        }
+      },
+      {
+        "id": "TEXT-21",
+        "name": "TEXT",
+        "pos": {
+          "x": 0.7063565774839824,
+          "y": -4.794597531659062
+        },
+        "groupName": "group_1798495202820",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "Turn on D₀. Now turn on D₁ too. The light goes out.",
+            "fontFamily": "Default",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true,
+            "overline": false,
+            "overlineRanges": []
+          }
+        }
+      },
+      {
+        "id": "TEXT-22",
+        "name": "TEXT",
+        "pos": {
+          "x": 0.7063565774839824,
+          "y": -5.124597531659062
+        },
+        "groupName": "group_1798495202820",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "text": "Valid = (D₂ ⊕ D₁ ⊕ D₀) · D₂ · D₁ · D₀",
+            "fontFamily": "STIX Two Math",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true,
+            "overline": false,
+            "overlineRanges": [
+              {
+                "start": 25,
+                "end": 37
+              }
+            ]
+          }
+        }
       }
     ],
     "simulationSemantics": "strict",
@@ -728,7 +927,7 @@
         "endTerminalId": "JUNCTION-18"
       }
     ],
-    "nextComponentId": 19,
+    "nextComponentId": 23,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
@@ -739,9 +938,9 @@
   },
   "workspace": {
     "center": {
-      "x": 0.7063565774839825,
-      "y": -2.288889567057292
+      "x": 0.7063565774839824,
+      "y": -2.1013895670572924
     },
-    "zoom": 2.4736006075985837
+    "zoom": 1.5
   }
 }
