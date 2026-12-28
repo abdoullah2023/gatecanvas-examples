@@ -10,7 +10,7 @@
   "meta": {
     "id": "majority-voting-system",
     "title": "Majority Voting System",
-    "description": "Each switch represents one vote. Set it to 1 for yes or 0 for no. The three AND gates check the pairs A and B, A and C, and B and C. The OR gate lights the majority LED (Y) when any pair votes yes. A and B start at 1, so the top AND gate is active. Turn A off, then turn C on. Now B and C form the majority, and the bottom AND gate is active.",
+    "description": "Each switch casts one vote. Set it to 1 for yes or 0 for no. The three AND gates check the pairs A and B, A and C, and B and C. The OR gate lights the LED when at least one pair votes yes. A and B start at 1. Turn A off to see the LED go dark, then turn C on to give B and C the majority.",
     "category": "Logic Gates",
     "difficulty": "beginner",
     "tags": [
@@ -24,7 +24,7 @@
     "published": true,
     "author": "",
     "createdAt": "2026-12-28T01:24:16.371Z",
-    "updatedAt": "2026-12-28T01:30:53.908Z",
+    "updatedAt": "2026-12-28T17:05:56.653Z",
     "fileName": "majority-voting-system",
     "autoFileName": true
   },
@@ -37,7 +37,7 @@
           "x": 0.04761906034768526,
           "y": 1.55
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -78,7 +78,7 @@
           "x": 0.04761906034768526,
           "y": 0.45
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -119,7 +119,7 @@
           "x": 0.04761906034768526,
           "y": -0.6500000000000001
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -160,7 +160,7 @@
           "x": 2.1555552164713543,
           "y": 0.44999999999999996
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -205,8 +205,22 @@
           "x": 3.705555216471354,
           "y": 0.44999999999999996
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "Majority (Y)",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -221,20 +235,6 @@
           "state": {
             "color": "#edc500",
             "glowEnabled": true
-          },
-          "attachedLabel": {
-            "text": "Majority (Y)",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "visible": true,
-            "side": "right",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -245,30 +245,8 @@
           "x": -1.9331750955295992,
           "y": 1.8250000000000004
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": false,
-            "isOn": true
-          },
           "attachedLabel": {
             "text": "Voter A",
             "prefixNumber": null,
@@ -282,18 +260,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "TOGGLE_SWITCH-7",
-        "name": "TOGGLE_SWITCH",
-        "pos": {
-          "x": -1.9331750955295992,
-          "y": 0.44999999999999996
-        },
-        "groupName": "group_1798421453909",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -315,7 +282,18 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": true
-          },
+          }
+        }
+      },
+      {
+        "id": "TOGGLE_SWITCH-7",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -1.9331750955295992,
+          "y": 0.44999999999999996
+        },
+        "groupName": null,
+        "geometry": {
           "attachedLabel": {
             "text": "Voter B",
             "prefixNumber": null,
@@ -329,6 +307,28 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": true
           }
         }
       },
@@ -339,8 +339,22 @@
           "x": -1.9331750955295992,
           "y": -0.925
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "Voter C",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -362,20 +376,6 @@
             "bitWidth": 1,
             "useBusMode": false,
             "isOn": false
-          },
-          "attachedLabel": {
-            "text": "Voter C",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "visible": true,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -386,7 +386,7 @@
           "x": 1.3038690603476848,
           "y": -0.6500000000000001
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -410,7 +410,7 @@
           "x": 1.3038690603476848,
           "y": 0.10929203539822996
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -434,7 +434,7 @@
           "x": 1.3038690603476848,
           "y": 1.55
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -458,7 +458,7 @@
           "x": 1.3038690603476848,
           "y": 0.7907079646017698
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -482,7 +482,7 @@
           "x": -1.0269250955295988,
           "y": -0.375
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -506,7 +506,7 @@
           "x": -1.0269250955295988,
           "y": 1.2749999999999997
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -530,7 +530,7 @@
           "x": -0.8302894136940246,
           "y": 0.7250000000000001
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -554,7 +554,7 @@
           "x": -0.8302894136940246,
           "y": 1.8250000000000004
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -578,7 +578,7 @@
           "x": -0.8302894136940246,
           "y": 0.175
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -602,7 +602,7 @@
           "x": -0.8302894136940251,
           "y": -0.925
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -626,7 +626,7 @@
           "x": -1.0269250955295988,
           "y": 0.44999999999999996
         },
-        "groupName": "group_1798421453909",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -665,10 +665,13 @@
           },
           "state": {
             "text": "Majority Voting System",
+            "fontFamily": "Default",
             "fontSize": 0.5,
             "color": "#e9e9e9",
             "bold": true,
-            "italic": false
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       },
@@ -693,11 +696,14 @@
             "bottom": false
           },
           "state": {
-            "text": "The LED lights when at least two voters choose 1",
+            "text": "The LED lights when at least two voters say yes",
+            "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
             "bold": false,
-            "italic": false
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       },
@@ -723,10 +729,13 @@
           },
           "state": {
             "text": "Turn A off, then C on. Which pair lights the LED?",
+            "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
             "bold": false,
-            "italic": true
+            "italic": true,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       },
@@ -735,7 +744,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.8861900604708774,
-          "y": -2.6971
+          "y": -2.67
         },
         "groupName": "group_1798421453910",
         "geometry": {
@@ -751,11 +760,14 @@
             "bottom": false
           },
           "state": {
-            "text": "Y = (A ∧ B) ∨ (A ∧ C) ∨ (B ∧ C)",
+            "text": "Y = (A · B) + (A · C) + (B · C)",
+            "fontFamily": "STIX Two Math",
             "fontSize": 0.2,
             "color": "#bdae98",
             "bold": false,
-            "italic": true
+            "italic": true,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       }
@@ -837,7 +849,7 @@
         "endTerminalId": "Terminal_OR_GATE-4-input-1-1"
       },
       {
-        "id": "wire11",
+        "id": "wire9",
         "startComponentIndex": 2,
         "startTerminalIndex": 0,
         "endComponentIndex": 12,
@@ -846,7 +858,7 @@
         "endTerminalId": "JUNCTION-13"
       },
       {
-        "id": "wire13",
+        "id": "wire10",
         "startComponentIndex": 13,
         "startTerminalIndex": 0,
         "endComponentIndex": 0,
@@ -855,7 +867,7 @@
         "endTerminalId": "Terminal_AND_GATE-1-input-2-1"
       },
       {
-        "id": "wire14",
+        "id": "wire11",
         "startComponentIndex": 1,
         "startTerminalIndex": 0,
         "endComponentIndex": 14,
@@ -864,7 +876,7 @@
         "endTerminalId": "JUNCTION-15"
       },
       {
-        "id": "wire15",
+        "id": "wire12",
         "startComponentIndex": 0,
         "startTerminalIndex": 0,
         "endComponentIndex": 15,
@@ -873,7 +885,7 @@
         "endTerminalId": "JUNCTION-16"
       },
       {
-        "id": "wire16",
+        "id": "wire13",
         "startComponentIndex": 15,
         "startTerminalIndex": 0,
         "endComponentIndex": 5,
@@ -882,7 +894,7 @@
         "endTerminalId": "Terminal_TOGGLE_SWITCH-6-output-1-1"
       },
       {
-        "id": "wire17",
+        "id": "wire14",
         "startComponentIndex": 14,
         "startTerminalIndex": 0,
         "endComponentIndex": 15,
@@ -891,7 +903,7 @@
         "endTerminalId": "JUNCTION-16"
       },
       {
-        "id": "wire18",
+        "id": "wire15",
         "startComponentIndex": 1,
         "startTerminalIndex": 1,
         "endComponentIndex": 16,
@@ -900,7 +912,7 @@
         "endTerminalId": "JUNCTION-17"
       },
       {
-        "id": "wire19",
+        "id": "wire16",
         "startComponentIndex": 7,
         "startTerminalIndex": 0,
         "endComponentIndex": 17,
@@ -909,7 +921,7 @@
         "endTerminalId": "JUNCTION-18"
       },
       {
-        "id": "wire20",
+        "id": "wire17",
         "startComponentIndex": 17,
         "startTerminalIndex": 0,
         "endComponentIndex": 2,
@@ -918,7 +930,7 @@
         "endTerminalId": "Terminal_AND_GATE-3-input-2-1"
       },
       {
-        "id": "wire21",
+        "id": "wire18",
         "startComponentIndex": 16,
         "startTerminalIndex": 0,
         "endComponentIndex": 17,
@@ -927,7 +939,7 @@
         "endTerminalId": "JUNCTION-18"
       },
       {
-        "id": "wire22",
+        "id": "wire19",
         "startComponentIndex": 12,
         "startTerminalIndex": 0,
         "endComponentIndex": 18,
@@ -936,7 +948,7 @@
         "endTerminalId": "JUNCTION-19"
       },
       {
-        "id": "wire23",
+        "id": "wire20",
         "startComponentIndex": 18,
         "startTerminalIndex": 0,
         "endComponentIndex": 13,
@@ -945,7 +957,7 @@
         "endTerminalId": "JUNCTION-14"
       },
       {
-        "id": "wire24",
+        "id": "wire21",
         "startComponentIndex": 6,
         "startTerminalIndex": 0,
         "endComponentIndex": 18,
@@ -965,9 +977,9 @@
   },
   "workspace": {
     "center": {
-      "x": 1.0961900604708774,
-      "y": 0.6239500000000002
+      "x": 1.0569240557451647,
+      "y": 0.6374999999999997
     },
-    "zoom": 1.8
+    "zoom": 1.4171604421022614
   }
 }

@@ -10,7 +10,7 @@
   "meta": {
     "id": "traffic-light-controller",
     "title": "Traffic Light Controller",
-    "description": "Two D flip-flops store the current state of the traffic light. The circuit starts on red. One second later, the first rising edge of the 0.5 Hz clock switches the light to green. From then on, the light changes every two seconds. Trace the green signal back to the D input of the lower flip-flop to see why yellow comes next.",
+    "description": "Two D flip-flops store the current state. The circuit starts on red. The first rising edge of the 0.5 Hz clock turns on green after one second. Yellow follows at three seconds and red returns at five seconds. Each full cycle takes six seconds. Trace the green signal back to the lower flip-flop’s D input to see how the circuit prepares for yellow.",
     "category": "Sequential Logic",
     "difficulty": "intermediate",
     "tags": [
@@ -25,7 +25,7 @@
     "published": true,
     "author": "",
     "createdAt": "2026-12-26T20:37:38.382Z",
-    "updatedAt": "2026-12-27T23:34:06.759Z",
+    "updatedAt": "2026-12-28T17:25:07.666Z",
     "fileName": "traffic-light-controller",
     "autoFileName": true
   },
@@ -38,7 +38,7 @@
           "x": -5.541077047166926,
           "y": -19.311200465152204
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -55,7 +55,7 @@
             "initialState": 0,
             "clockEdge": "rising",
             "storedValue": 0,
-            "previousClockValue": 1
+            "previousClockValue": 0
           }
         }
       },
@@ -66,8 +66,22 @@
           "x": -7.525248166158079,
           "y": -19.586200465152203
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "Clock (CLK)",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -90,20 +104,6 @@
             "frequencyHz": 0.5,
             "dutyCycle": 0.5,
             "running": true
-          },
-          "attachedLabel": {
-            "text": "Clock (CLK)",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "visible": true,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -114,7 +114,7 @@
           "x": -5.541077047166926,
           "y": -20.5305004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -131,7 +131,7 @@
             "initialState": 0,
             "clockEdge": "rising",
             "storedValue": 0,
-            "previousClockValue": 1
+            "previousClockValue": 0
           }
         }
       },
@@ -142,7 +142,7 @@
           "x": -2.9693704910201912,
           "y": -20.5305004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -183,7 +183,7 @@
           "x": -2.9693704910201912,
           "y": -19.311200465152204
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -224,8 +224,22 @@
           "x": -1.2347435279063212,
           "y": -18.092000465152204
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
+          "attachedLabel": {
+            "text": "Red (R)",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "right",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -240,9 +254,20 @@
           "state": {
             "color": "#ff0000",
             "glowEnabled": true
-          },
+          }
+        }
+      },
+      {
+        "id": "LED-7",
+        "name": "LED",
+        "pos": {
+          "x": -1.2347435279063212,
+          "y": -20.5305004651522
+        },
+        "groupName": null,
+        "geometry": {
           "attachedLabel": {
-            "text": "Red (R)",
+            "text": "Green (G)",
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
@@ -254,18 +279,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "LED-7",
-        "name": "LED",
-        "pos": {
-          "x": -1.2347435279063212,
-          "y": -20.5305004651522
-        },
-        "groupName": "group_1798414446760",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -280,9 +294,20 @@
           "state": {
             "color": "#00ff00",
             "glowEnabled": true
-          },
+          }
+        }
+      },
+      {
+        "id": "LED-8",
+        "name": "LED",
+        "pos": {
+          "x": -1.2347435279063212,
+          "y": -19.311200465152204
+        },
+        "groupName": null,
+        "geometry": {
           "attachedLabel": {
-            "text": "Green (G)",
+            "text": "Yellow (Y)",
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
@@ -294,18 +319,7 @@
             "opacity": 1,
             "color": "#b4becd",
             "bold": false
-          }
-        }
-      },
-      {
-        "id": "LED-8",
-        "name": "LED",
-        "pos": {
-          "x": -1.2347435279063212,
-          "y": -19.311200465152204
-        },
-        "groupName": "group_1798414446760",
-        "geometry": {
+          },
           "hidden": false,
           "locked": false,
           "rotation": 0,
@@ -320,20 +334,6 @@
           "state": {
             "color": "#ffff00",
             "glowEnabled": true
-          },
-          "attachedLabel": {
-            "text": "Yellow (Y)",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "visible": true,
-            "side": "right",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
           }
         }
       },
@@ -344,7 +344,7 @@
           "x": -4.663168573125216,
           "y": -20.255500465152203
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -368,7 +368,7 @@
           "x": -4.663168573125216,
           "y": -20.0305004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -392,7 +392,7 @@
           "x": -6.418985521208636,
           "y": -19.811200465152204
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -416,7 +416,7 @@
           "x": -6.418985521208636,
           "y": -19.036200465152206
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -440,7 +440,7 @@
           "x": -4.043914646897476,
           "y": -20.8055004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -464,7 +464,7 @@
           "x": -4.043914646897476,
           "y": -19.036200465152206
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -488,7 +488,7 @@
           "x": -3.8472789650619017,
           "y": -20.8055004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -512,7 +512,7 @@
           "x": -3.8472789650619017,
           "y": -19.586200465152203
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -536,7 +536,7 @@
           "x": -4.663168573125216,
           "y": -18.092000465152204
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -560,7 +560,7 @@
           "x": -4.663168573125216,
           "y": -19.036200465152206
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -584,7 +584,7 @@
           "x": -6.52492450390311,
           "y": -20.255500465152203
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -608,7 +608,7 @@
           "x": -6.52492450390311,
           "y": -21.2805004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -632,7 +632,7 @@
           "x": -2.1443704910201915,
           "y": -21.2805004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -656,7 +656,7 @@
           "x": -2.1443704910201915,
           "y": -20.5305004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -680,7 +680,7 @@
           "x": -6.61562120304421,
           "y": -20.8055004651522
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -704,7 +704,7 @@
           "x": -6.61562120304421,
           "y": -19.586200465152203
         },
-        "groupName": "group_1798414446760",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -743,10 +743,13 @@
           },
           "state": {
             "text": "Traffic Light Controller",
+            "fontFamily": "Default",
             "fontSize": 0.5,
             "color": "#e9e9e9",
             "bold": true,
-            "italic": false
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       },
@@ -772,10 +775,13 @@
           },
           "state": {
             "text": "A finite-state machine built with two D flip-flops",
+            "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
             "bold": false,
-            "italic": false
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       },
@@ -784,7 +790,7 @@
         "name": "TEXT",
         "pos": {
           "x": -4.3799958470322,
-          "y": -22.4923754651522
+          "y": -22.4924004651522
         },
         "groupName": "group_1798414446761",
         "geometry": {
@@ -800,11 +806,14 @@
             "bottom": false
           },
           "state": {
-            "text": "Watch the lights change on each rising clock edge.",
+            "text": "Watch the lights change as CLK goes from 0 to 1.",
+            "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
             "bold": false,
-            "italic": true
+            "italic": true,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       },
@@ -813,7 +822,7 @@
         "name": "TEXT",
         "pos": {
           "x": -4.3799958470322,
-          "y": -22.8494754651522
+          "y": -22.8224004651522
         },
         "groupName": "group_1798414446761",
         "geometry": {
@@ -829,11 +838,14 @@
             "bottom": false
           },
           "state": {
-            "text": "Red → Green → Yellow → Red  •  6 s per cycle",
+            "text": "Red → Green → Yellow → Red   •   3 × 2 s = 6 s",
+            "fontFamily": "STIX Two Math",
             "fontSize": 0.2,
             "color": "#bdae98",
             "bold": false,
-            "italic": true
+            "italic": true,
+            "overline": false,
+            "overlineRanges": []
           }
         }
       }
@@ -1097,9 +1109,9 @@
   },
   "workspace": {
     "center": {
-      "x": -4.3799958470322,
-      "y": -19.4107379651522
+      "x": -4.465655099733141,
+      "y": -19.397200465152203
     },
-    "zoom": 1.8
+    "zoom": 1.3707536903147906
   }
 }
