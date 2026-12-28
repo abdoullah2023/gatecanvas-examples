@@ -10,7 +10,7 @@
   "meta": {
     "id": "home-security-alarm",
     "title": "Home Security Alarm",
-    "description": "Either sensor can trigger the alarm when the system is armed. Turn on System armed (A) and Door sensor (D), and turn off Window sensor (W). The Alarm (Y) light comes on. Turn off D and the light goes out because both sensors are off. Turn on W and the light comes back on. Turn off A to disarm the system, and the light goes out even with W on.",
+    "description": "Either sensor can trigger the alarm when the system is armed. System armed (A) and Door sensor (D) start on. Window sensor (W) is off. Turn off D and the Alarm light goes out because neither sensor is on. In the formula, + means the door or the window can trigger the alarm. The dot means A must also be on.",
     "category": "Logic Gates",
     "difficulty": "beginner",
     "tags": [
@@ -27,7 +27,7 @@
     "published": true,
     "author": "",
     "createdAt": "2026-12-28T01:14:59.436Z",
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:43:51.406Z",
     "fileName": "home-security-alarm",
     "autoFileName": true
   },
@@ -397,7 +397,7 @@
             "bottom": false
           },
           "state": {
-            "text": "When armed, the system responds to either sensor",
+            "text": "When armed, the alarm responds to either sensor.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
@@ -429,7 +429,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Turn D off, then turn W on. Now disarm the system.",
+            "text": "Turn off D. The Alarm light goes out.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
@@ -461,7 +461,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Y = A · (D + W)",
+            "text": "Alarm = A · (D + W)",
             "fontFamily": "STIX Two Math",
             "fontSize": 0.2,
             "color": "#bdae98",

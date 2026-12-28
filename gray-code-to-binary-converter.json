@@ -13,7 +13,7 @@
     "id": "gray-code-to-binary-converter",
     "fileName": "gray-code-to-binary-converter",
     "autoFileName": true,
-    "description": "This circuit turns Gray code back into binary, a way to write numbers using only 0 and 1. Read the G switches and B lights from bottom to top, with on for 1 and off for 0. Turn on only G₂ to enter 0100. The bottom light, B₃, copies G₃ and stays off. Above B₃, each light copies the one below if its switch is off and does the opposite if it’s on. That’s why B₂ turns on and B₁ and B₀ follow, showing 0111, or 7.",
+    "description": "This circuit turns Gray code into binary, a way to write numbers using only 0 and 1. Read both columns from bottom to top, with on for 1 and off for 0. The switches show 0100 and the lights show 0111 (7). Turn on G₁ to make 0110. Only B₂ stays on, showing 0100 (4). At each ⊕, a switch set to 1 flips the value from the light below and a 0 copies it.",
     "author": "",
     "category": "Encoding",
     "difficulty": "beginner",
@@ -29,7 +29,7 @@
       "decoding",
       "code conversion"
     ],
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:43:51.406Z",
     "published": true
   },
   "circuit": {
@@ -766,7 +766,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Gray Code to Binary Converter",
+            "text": "Gray Code to Binary",
             "fontFamily": "Default",
             "fontSize": 0.5,
             "color": "#e9e9e9",
@@ -798,7 +798,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Read both columns from bottom to top, starting at bit 3",
+            "text": "Read from the bottom up. The lights show the number in binary.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
@@ -814,7 +814,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.59575,
-          "y": -3.9665
+          "y": -3.6915
         },
         "groupName": "group_1798482704663",
         "geometry": {
@@ -830,7 +830,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Set the switches to 0100. Can you trace how the LEDs show 0111?",
+            "text": "Turn on G₁. Only B₂ stays on.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
@@ -846,7 +846,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.59575,
-          "y": -4.2965
+          "y": -4.0215
         },
         "groupName": "group_1798482704663",
         "geometry": {

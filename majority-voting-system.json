@@ -10,7 +10,7 @@
   "meta": {
     "id": "majority-voting-system",
     "title": "Majority Voting System",
-    "description": "The Majority (Y) light shows when at least two of three voters say yes. Set each switch to on for yes or off for no. Turn on Voter A and Voter B and turn off Voter C. The light comes on because more than half the votes are yes. Turn off A and the light goes out. Turn on C and it lights up again because B and C now vote yes.",
+    "description": "The Majority light shows when more than half the voters say yes. Each switch is one vote, with on for yes and off for no. Voters A and B start on, so the light is on. Turn off Voter A. The light goes out because only B still votes yes. Each dot pairs two yes votes, and + means any one of the three pairs is enough.",
     "category": "Logic Gates",
     "difficulty": "beginner",
     "tags": [
@@ -27,7 +27,7 @@
     "published": true,
     "author": "",
     "createdAt": "2026-12-28T01:24:16.371Z",
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:43:51.406Z",
     "fileName": "majority-voting-system",
     "autoFileName": true
   },
@@ -667,7 +667,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Majority Voting System",
+            "text": "Majority Vote",
             "fontFamily": "Default",
             "fontSize": 0.5,
             "color": "#e9e9e9",
@@ -699,7 +699,7 @@
             "bottom": false
           },
           "state": {
-            "text": "The LED lights when at least two voters say yes",
+            "text": "Two or three yes votes turn on the Majority light.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
@@ -731,7 +731,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Turn A off, then C on. Which pair lights the LED?",
+            "text": "Turn off Voter A. The Majority light goes out.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
@@ -763,7 +763,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Y = (A · B) + (A · C) + (B · C)",
+            "text": "Majority = (A · B) + (A · C) + (B · C)",
             "fontFamily": "STIX Two Math",
             "fontSize": 0.2,
             "color": "#bdae98",

@@ -13,7 +13,7 @@
     "id": "binary-to-gray-code-converter",
     "fileName": "binary-to-gray-code-converter",
     "autoFileName": true,
-    "description": "In Gray code, counting up by one changes just one digit. Read the B switches and G lights from bottom to top, with on for 1 and off for 0. G₃ copies B₃, and the other lights turn on where neighboring switches differ. Turn on only B₀ and B₁ to enter 0011, the binary number for 3. Only G₁ lights up, showing 0010. With only B₂ on for 0100 (4), the lights show 0110, so only G₂ has changed.",
+    "description": "Gray code changes just one digit when you count up by one. Read both columns from bottom to top, with on for 1 and off for 0. The switches show 0100 (4 in binary) and the lights show 0110. Turn on B₀ to make 0101 (5 in binary). Only G₀ changes, so the lights now show 0111. Each ⊕ checks for a difference, and B₀ now differs from B₁.",
     "author": "",
     "category": "Encoding",
     "difficulty": "beginner",
@@ -29,7 +29,7 @@
       "binary numbers",
       "code conversion"
     ],
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:43:51.406Z",
     "published": true
   },
   "circuit": {
@@ -654,7 +654,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.59575,
-          "y": 3.9021
+          "y": 3.907967356697611
         },
         "groupName": "group_1798482704664",
         "geometry": {
@@ -670,7 +670,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Binary to Gray Code Converter",
+            "text": "Binary to Gray Code",
             "fontFamily": "Default",
             "fontSize": 0.5,
             "color": "#e9e9e9",
@@ -702,7 +702,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Read both columns from bottom to top, starting at bit 3",
+            "text": "In Gray code, adding 1 changes just one digit.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
@@ -718,7 +718,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.59575,
-          "y": -3.9665
+          "y": -3.6915
         },
         "groupName": "group_1798482704665",
         "geometry": {
@@ -734,7 +734,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Change 0011 to 0100. Which Gray bit changes?",
+            "text": "Read from bottom to top. Turn on B₀. Only G₀ changes.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
@@ -750,7 +750,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.59575,
-          "y": -4.2965
+          "y": -4.0215
         },
         "groupName": "group_1798482704665",
         "geometry": {

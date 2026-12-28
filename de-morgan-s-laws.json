@@ -13,7 +13,7 @@
     "id": "de-morgan-s-laws",
     "fileName": "de-morgan-s-laws",
     "autoFileName": true,
-    "description": "De Morgan’s laws show how two different circuits can give the same answer. Each of the four circuits has its own A and B switches. Turn A on and B off in all four. Both Y₁ lights come on because each pair has at least one switch off. Both Y₂ lights stay dark because they need both switches off. Turn off every A switch and all four lights come on.",
+    "description": "Each row shows two ways to get the same answer from A and B. Each Y₁ light comes on when at least one of its switches is off. Each Y₂ light needs both switches off. Turn off both A switches in the bottom row. Both Y₂ lights come on because both B switches are already off. In the formulas, · means AND, + means OR and a bar means NOT.",
     "author": "",
     "category": "Logic Gates",
     "difficulty": "beginner",
@@ -28,7 +28,7 @@
       "matching outputs",
       "logic rules"
     ],
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:43:51.406Z",
     "published": true
   },
   "circuit": {
@@ -1218,7 +1218,7 @@
           "x": -1.1458148200802316,
           "y": 0.2613000000000002
         },
-        "groupName": "group_1798481569216",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1250,7 +1250,7 @@
           "x": -1.4309619266573879,
           "y": 3.3413
         },
-        "groupName": "group_1798481576114",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1279,8 +1279,8 @@
         "id": "TEXT-35",
         "name": "TEXT",
         "pos": {
-          "x": 4.2483,
-          "y": 5.5638
+          "x": 4.274381781695661,
+          "y": 5.3138
         },
         "groupName": "group_1798479170135",
         "geometry": {
@@ -1311,8 +1311,8 @@
         "id": "TEXT-36",
         "name": "TEXT",
         "pos": {
-          "x": 4.2483,
-          "y": 5.0463
+          "x": 4.274381781695661,
+          "y": 4.7963
         },
         "groupName": "group_1798479170135",
         "geometry": {
@@ -1328,7 +1328,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Move NOT from the output to both inputs and swap AND with OR",
+            "text": "In each row, matching switch settings give matching lights.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
@@ -1343,7 +1343,7 @@
         "id": "TEXT-37",
         "name": "TEXT",
         "pos": {
-          "x": 4.2483,
+          "x": 4.274381781695661,
           "y": -2.6937
         },
         "groupName": "group_1798479170136",
@@ -1360,7 +1360,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Try 00, 01, 10 and 11 on both sides of each row. Compare the LEDs.",
+            "text": "Turn off both A switches in the bottom row. Both Y₂ lights turn on.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
@@ -1375,7 +1375,7 @@
         "id": "TEXT-38",
         "name": "TEXT",
         "pos": {
-          "x": 4.2483,
+          "x": 4.274381781695661,
           "y": -3.0237
         },
         "groupName": "group_1798479170136",
@@ -1435,7 +1435,7 @@
           "x": 0.17453807334261212,
           "y": 3.3413
         },
-        "groupName": "group_1798481576114",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1480,7 +1480,7 @@
           "x": 0.888738073342612,
           "y": 3.3413
         },
-        "groupName": "group_1798481576114",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1512,7 +1512,7 @@
           "x": 1.4486873723444122,
           "y": 0.2613000000000002
         },
-        "groupName": "group_1798481569216",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,
@@ -1544,7 +1544,7 @@
           "x": 0.738708042216542,
           "y": 0.2613
         },
-        "groupName": "group_1798481569216",
+        "groupName": null,
         "geometry": {
           "hidden": false,
           "locked": false,

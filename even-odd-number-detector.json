@@ -13,7 +13,7 @@
     "id": "even-odd-number-detector",
     "fileName": "even-odd-number-detector",
     "autoFileName": true,
-    "description": "The last digit of a binary number tells you whether the number is even or odd. Turn on only B₁ and B₂. The display shows 0110 and 6, and the Even light comes on because 0110 ends in 0. Turn on the top switch, B₀. The display changes to 0111 and 7, and the Odd light comes on because the last digit is now 1.",
+    "description": "This circuit tells whether a number is even or odd by checking its last binary digit. The display starts at 0110, or 6. Turn on the top switch, B₀. The display changes to 0111, or 7, and the Odd light comes on because the last digit is 1. The bar over B₀ means the opposite, so Even lights up only when B₀ is 0.",
     "author": "",
     "category": "Arithmetic",
     "difficulty": "beginner",
@@ -29,7 +29,7 @@
       "odd numbers",
       "last digit"
     ],
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:43:51.406Z",
     "published": true
   },
   "circuit": {
@@ -344,7 +344,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.1634,
-          "y": 3.7325
+          "y": 3.8825000000000003
         },
         "groupName": "group_1798484428625",
         "geometry": {
@@ -360,7 +360,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Even/Odd Number Detector",
+            "text": "Even or Odd Number?",
             "fontFamily": "Default",
             "fontSize": 0.5,
             "color": "#e9e9e9",
@@ -376,7 +376,7 @@
         "name": "TEXT",
         "pos": {
           "x": 0.1634,
-          "y": 3.215
+          "y": 3.365
         },
         "groupName": "group_1798484428625",
         "geometry": {
@@ -424,7 +424,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Flip B₀ to get 7, then B₃ to get 15. Which LED stays on?",
+            "text": "Turn on B₀. Watch 6 become 7 and Odd turn on.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",

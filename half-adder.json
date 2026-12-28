@@ -10,7 +10,7 @@
   "meta": {
     "id": "half-adder",
     "title": "Half Adder",
-    "description": "A half adder adds two bits, each a 0 or a 1. Turn on A and turn off B. Only Sum (S) lights up because 1 plus 0 is 1. Now turn on B too. Sum goes dark and Carry (C) lights up because 1 plus 1 is 2. Read Carry first and Sum second to get 10, the binary way to write 2.",
+    "description": "A half adder adds two bits. A bit is a 0 or a 1. The Sum light turns on when the bits differ (⊕). The Carry light turns on when both are 1 (·). Set A and B to 1 and read Carry first, then Sum. You get 10, which means 2 in binary.",
     "category": "Arithmetic",
     "difficulty": "beginner",
     "tags": [
@@ -27,7 +27,7 @@
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:43:51.406Z",
     "fileName": "half-adder",
     "autoFileName": true
   },
@@ -86,7 +86,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Binary addition using XOR and AND gates",
+            "text": "Add two digits. Each can be 0 or 1.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#a9c0d7",
@@ -118,7 +118,7 @@
             "bottom": false
           },
           "state": {
-            "text": "Toggle A and B to add two binary bits.",
+            "text": "Set A and B to 1. Only the Carry light turns on.",
             "fontFamily": "Default",
             "fontSize": 0.2,
             "color": "#bdae98",
@@ -150,7 +150,7 @@
             "bottom": false
           },
           "state": {
-            "text": "S = A ⊕ B  •  C = A · B",
+            "text": "Sum = A ⊕ B   •   Carry = A · B",
             "fontFamily": "STIX Two Math",
             "fontSize": 0.2,
             "color": "#bdae98",
