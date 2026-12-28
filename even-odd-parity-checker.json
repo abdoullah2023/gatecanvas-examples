@@ -13,7 +13,7 @@
     "id": "even-odd-parity-checker",
     "fileName": "even-odd-parity-checker",
     "autoFileName": true,
-    "description": "Parity tells you whether a message has an even or odd number of 1s. Switch P represents an extra bit (a 0 or a 1) sent with the four data bits to help spot errors. Turn on the top three switches and P, leaving the fourth switch off. The Even light comes on because the count includes P, making four 1s. Turn off P and the Odd light comes on because only three 1s remain. If you expected even parity, this warns you that a bit may have changed.",
+    "description": "Set D₃ through D₀ to the received data and P to the received parity bit. Read the LED for the parity rule you chose. With 1110 and P = 1 there are four ones, so Even OK lights up. Flip any one bit and the check fails for even parity. Flip a second bit and the check passes again, even though the message has changed. A parity check can miss any even number of bit flips.",
     "author": "",
     "category": "Encoding",
     "difficulty": "beginner",
@@ -24,12 +24,9 @@
       "error-detection",
       "xor-gate",
       "4-bit",
-      "combinational-logic",
-      "counting ones",
-      "parity bit",
-      "checking data"
+      "combinational-logic"
     ],
-    "updatedAt": "2026-12-28T21:28:43.951Z",
+    "updatedAt": "2026-12-28T21:35:40.262Z",
     "published": true
   },
   "circuit": {
@@ -38,55 +35,8 @@
         "id": "TOGGLE_SWITCH-1",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": -4.85,
-          "y": 1
-        },
-        "groupName": null,
-        "geometry": {
-          "attachedLabel": {
-            "text": "",
-            "prefixNumber": null,
-            "suffixNumber": null,
-            "suffixNumberDisabled": false,
-            "visible": true,
-            "side": "left",
-            "gap": 0.15,
-            "size": 0.2,
-            "rotation": 0,
-            "opacity": 1,
-            "color": "#b4becd",
-            "bold": false
-          },
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "terminalsGroup": {
-            "output-value": {
-              "maxExpandedTerminals": 1,
-              "useBusMode": false
-            }
-          },
-          "state": {
-            "bitWidth": 1,
-            "useBusMode": false,
-            "isOn": true
-          }
-        }
-      },
-      {
-        "id": "TOGGLE_SWITCH-2",
-        "name": "TOGGLE_SWITCH",
-        "pos": {
-          "x": -4.85,
-          "y": 0.44999999999999996
+          "x": -4.452777382779194,
+          "y": 0.825
         },
         "groupName": null,
         "geometry": {
@@ -129,11 +79,58 @@
         }
       },
       {
+        "id": "TOGGLE_SWITCH-2",
+        "name": "TOGGLE_SWITCH",
+        "pos": {
+          "x": -4.452777382779194,
+          "y": 0.275
+        },
+        "groupName": null,
+        "geometry": {
+          "attachedLabel": {
+            "text": "",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "left",
+            "gap": 0.15,
+            "size": 0.2,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#b4becd",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "isOn": true
+          }
+        }
+      },
+      {
         "id": "TOGGLE_SWITCH-3",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": -4.85,
-          "y": -0.44999999999999996
+          "x": -4.452777382779194,
+          "y": -0.275
         },
         "groupName": null,
         "geometry": {
@@ -179,8 +176,8 @@
         "id": "TOGGLE_SWITCH-4",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": -4.85,
-          "y": -1
+          "x": -4.452777382779194,
+          "y": -0.825
         },
         "groupName": null,
         "geometry": {
@@ -226,13 +223,13 @@
         "id": "TOGGLE_SWITCH-5",
         "name": "TOGGLE_SWITCH",
         "pos": {
-          "x": -4.85,
-          "y": -1.65
+          "x": -4.452777382779194,
+          "y": -1.825
         },
         "groupName": null,
         "geometry": {
           "attachedLabel": {
-            "text": "P",
+            "text": "",
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
@@ -273,8 +270,8 @@
         "id": "XOR_GATE-6",
         "name": "XOR_GATE",
         "pos": {
-          "x": -3.2,
-          "y": 0.725
+          "x": -2.902777382779196,
+          "y": 0.55
         },
         "groupName": null,
         "geometry": {
@@ -314,8 +311,8 @@
         "id": "XOR_GATE-7",
         "name": "XOR_GATE",
         "pos": {
-          "x": -3.2,
-          "y": -0.725
+          "x": -2.902777382779196,
+          "y": -0.55
         },
         "groupName": null,
         "geometry": {
@@ -355,7 +352,7 @@
         "id": "XOR_GATE-8",
         "name": "XOR_GATE",
         "pos": {
-          "x": -1,
+          "x": -0.7513886913895975,
           "y": 0
         },
         "groupName": null,
@@ -396,7 +393,7 @@
         "id": "XOR_GATE-9",
         "name": "XOR_GATE",
         "pos": {
-          "x": 1.2,
+          "x": 1.4,
           "y": -0.275
         },
         "groupName": null,
@@ -437,8 +434,8 @@
         "id": "INVERTER_GATE-10",
         "name": "INVERTER_GATE",
         "pos": {
-          "x": 3.4,
-          "y": 0.95
+          "x": 3.4984802173478875,
+          "y": 0.55
         },
         "groupName": null,
         "geometry": {
@@ -474,13 +471,13 @@
         "id": "LED-11",
         "name": "LED",
         "pos": {
-          "x": 5,
-          "y": 0.95
+          "x": 5.048480217347887,
+          "y": 0.55
         },
         "groupName": null,
         "geometry": {
           "attachedLabel": {
-            "text": "Even",
+            "text": "",
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
@@ -514,13 +511,13 @@
         "id": "LED-12",
         "name": "LED",
         "pos": {
-          "x": 5,
+          "x": 5.048480217347887,
           "y": -0.275
         },
         "groupName": null,
         "geometry": {
           "attachedLabel": {
-            "text": "Odd",
+            "text": "",
             "prefixNumber": null,
             "suffixNumber": null,
             "suffixNumberDisabled": false,
@@ -554,8 +551,8 @@
         "id": "JUNCTION-13",
         "name": "JUNCTION",
         "pos": {
-          "x": -2.1,
-          "y": 0.725
+          "x": -1.6292971654313075,
+          "y": -0.55
         },
         "groupName": null,
         "geometry": {
@@ -578,8 +575,8 @@
         "id": "JUNCTION-14",
         "name": "JUNCTION",
         "pos": {
-          "x": -2.1,
-          "y": 0.275
+          "x": -1.6292971654313075,
+          "y": -0.275
         },
         "groupName": null,
         "geometry": {
@@ -602,8 +599,8 @@
         "id": "JUNCTION-15",
         "name": "JUNCTION",
         "pos": {
-          "x": -2.1,
-          "y": -0.725
+          "x": -1.6292971654313075,
+          "y": 0.55
         },
         "groupName": null,
         "geometry": {
@@ -626,8 +623,8 @@
         "id": "JUNCTION-16",
         "name": "JUNCTION",
         "pos": {
-          "x": -2.1,
-          "y": -0.275
+          "x": -1.6292971654313075,
+          "y": 0.275
         },
         "groupName": null,
         "geometry": {
@@ -650,8 +647,8 @@
         "id": "JUNCTION-17",
         "name": "JUNCTION",
         "pos": {
-          "x": 0.1,
-          "y": -1.65
+          "x": 0.5220915259582899,
+          "y": -1.825
         },
         "groupName": null,
         "geometry": {
@@ -674,7 +671,7 @@
         "id": "JUNCTION-18",
         "name": "JUNCTION",
         "pos": {
-          "x": 0.1,
+          "x": 0.5220915259582899,
           "y": -0.55
         },
         "groupName": null,
@@ -698,7 +695,7 @@
         "id": "JUNCTION-19",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.3,
+          "x": 2.6734802173478873,
           "y": -0.275
         },
         "groupName": null,
@@ -722,8 +719,8 @@
         "id": "JUNCTION-20",
         "name": "JUNCTION",
         "pos": {
-          "x": 2.3,
-          "y": 0.95
+          "x": 2.6734802173478873,
+          "y": 0.55
         },
         "groupName": null,
         "geometry": {
@@ -741,139 +738,6 @@
             "bitWidth": 1
           }
         }
-      },
-      {
-        "id": "TEXT-21",
-        "name": "TEXT",
-        "pos": {
-          "x": 0.07500000000000018,
-          "y": 3.1325000000000003
-        },
-        "groupName": "group_1798491474722",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "text": "Even/Odd Parity Checker",
-            "fontFamily": "Default",
-            "fontSize": 0.5,
-            "color": "#e9e9e9",
-            "bold": true,
-            "italic": false,
-            "overline": false,
-            "overlineRanges": []
-          }
-        }
-      },
-      {
-        "id": "TEXT-22",
-        "name": "TEXT",
-        "pos": {
-          "x": 0.07500000000000018,
-          "y": 2.615
-        },
-        "groupName": "group_1798491474722",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "text": "Count the 1s in the four data bits and the received parity bit P.",
-            "fontFamily": "Default",
-            "fontSize": 0.2,
-            "color": "#a9c0d7",
-            "bold": false,
-            "italic": false,
-            "overline": false,
-            "overlineRanges": []
-          }
-        }
-      },
-      {
-        "id": "TEXT-23",
-        "name": "TEXT",
-        "pos": {
-          "x": 0.07500000000000018,
-          "y": -3.065
-        },
-        "groupName": "group_1798491474723",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "text": "Start with 1110 and P = 1. Flip D₀, then flip P. When does Even OK light up?",
-            "fontFamily": "Default",
-            "fontSize": 0.2,
-            "color": "#bdae98",
-            "bold": false,
-            "italic": true,
-            "overline": false,
-            "overlineRanges": []
-          }
-        }
-      },
-      {
-        "id": "TEXT-24",
-        "name": "TEXT",
-        "pos": {
-          "x": 0.07500000000000018,
-          "y": -3.395
-        },
-        "groupName": "group_1798491474723",
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "size": 1,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "text": "S = D₃ ⊕ D₂ ⊕ D₁ ⊕ D₀ ⊕ P     •     Even OK = S     •     Odd OK = S",
-            "fontFamily": "STIX Two Math",
-            "fontSize": 0.2,
-            "color": "#bdae98",
-            "bold": false,
-            "italic": true,
-            "overline": false,
-            "overlineRanges": [
-              {
-                "start": 46,
-                "end": 47
-              }
-            ]
-          }
-        }
       }
     ],
     "simulationSemantics": "strict",
@@ -882,33 +746,6 @@
     "wires": [
       {
         "id": "wire1",
-        "startComponentIndex": 0,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 5,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_TOGGLE_SWITCH-1-output-1-1",
-        "endTerminalId": "Terminal_XOR_GATE-6-input-1-1"
-      },
-      {
-        "id": "wire2",
-        "startComponentIndex": 1,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 5,
-        "endTerminalIndex": 1,
-        "startTerminalId": "Terminal_TOGGLE_SWITCH-2-output-1-1",
-        "endTerminalId": "Terminal_XOR_GATE-6-input-2-1"
-      },
-      {
-        "id": "wire3",
-        "startComponentIndex": 2,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 6,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_TOGGLE_SWITCH-3-output-1-1",
-        "endTerminalId": "Terminal_XOR_GATE-7-input-1-1"
-      },
-      {
-        "id": "wire4",
         "startComponentIndex": 3,
         "startTerminalIndex": 0,
         "endComponentIndex": 6,
@@ -917,12 +754,39 @@
         "endTerminalId": "Terminal_XOR_GATE-7-input-2-1"
       },
       {
+        "id": "wire2",
+        "startComponentIndex": 2,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 6,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-3-output-1-1",
+        "endTerminalId": "Terminal_XOR_GATE-7-input-1-1"
+      },
+      {
+        "id": "wire3",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 5,
+        "endTerminalIndex": 1,
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-2-output-1-1",
+        "endTerminalId": "Terminal_XOR_GATE-6-input-2-1"
+      },
+      {
+        "id": "wire4",
+        "startComponentIndex": 0,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 5,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_TOGGLE_SWITCH-1-output-1-1",
+        "endTerminalId": "Terminal_XOR_GATE-6-input-1-1"
+      },
+      {
         "id": "wire5",
-        "startComponentIndex": 5,
+        "startComponentIndex": 6,
         "startTerminalIndex": 2,
         "endComponentIndex": 12,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_XOR_GATE-6-output-1-1",
+        "startTerminalId": "Terminal_XOR_GATE-7-output-1-1",
         "endTerminalId": "JUNCTION-13"
       },
       {
@@ -939,17 +803,17 @@
         "startComponentIndex": 13,
         "startTerminalIndex": 0,
         "endComponentIndex": 7,
-        "endTerminalIndex": 0,
+        "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-14",
-        "endTerminalId": "Terminal_XOR_GATE-8-input-1-1"
+        "endTerminalId": "Terminal_XOR_GATE-8-input-2-1"
       },
       {
         "id": "wire8",
-        "startComponentIndex": 6,
+        "startComponentIndex": 5,
         "startTerminalIndex": 2,
         "endComponentIndex": 14,
         "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_XOR_GATE-7-output-1-1",
+        "startTerminalId": "Terminal_XOR_GATE-6-output-1-1",
         "endTerminalId": "JUNCTION-15"
       },
       {
@@ -966,9 +830,9 @@
         "startComponentIndex": 15,
         "startTerminalIndex": 0,
         "endComponentIndex": 7,
-        "endTerminalIndex": 1,
+        "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-16",
-        "endTerminalId": "Terminal_XOR_GATE-8-input-2-1"
+        "endTerminalId": "Terminal_XOR_GATE-8-input-1-1"
       },
       {
         "id": "wire11",
@@ -1008,6 +872,15 @@
       },
       {
         "id": "wire15",
+        "startComponentIndex": 9,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 10,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_INVERTER_GATE-10-output-1-1",
+        "endTerminalId": "Terminal_LED-11-input-1-1"
+      },
+      {
+        "id": "wire16",
         "startComponentIndex": 8,
         "startTerminalIndex": 2,
         "endComponentIndex": 18,
@@ -1016,7 +889,7 @@
         "endTerminalId": "JUNCTION-19"
       },
       {
-        "id": "wire16",
+        "id": "wire17",
         "startComponentIndex": 18,
         "startTerminalIndex": 0,
         "endComponentIndex": 11,
@@ -1025,7 +898,7 @@
         "endTerminalId": "Terminal_LED-12-input-1-1"
       },
       {
-        "id": "wire17",
+        "id": "wire18",
         "startComponentIndex": 18,
         "startTerminalIndex": 0,
         "endComponentIndex": 19,
@@ -1034,25 +907,16 @@
         "endTerminalId": "JUNCTION-20"
       },
       {
-        "id": "wire18",
+        "id": "wire19",
         "startComponentIndex": 19,
         "startTerminalIndex": 0,
         "endComponentIndex": 9,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-20",
         "endTerminalId": "Terminal_INVERTER_GATE-10-input-1-1"
-      },
-      {
-        "id": "wire19",
-        "startComponentIndex": 9,
-        "startTerminalIndex": 1,
-        "endComponentIndex": 10,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_INVERTER_GATE-10-output-1-1",
-        "endTerminalId": "Terminal_LED-11-input-1-1"
       }
     ],
-    "nextComponentId": 43,
+    "nextComponentId": 21,
     "selectedComponentIds": [],
     "componentState": {
       "hiddenGroups": [],
@@ -1063,9 +927,9 @@
   },
   "workspace": {
     "center": {
-      "x": -0.2830067924645867,
-      "y": -1.0597997438661078
+      "x": 0.3197460971450123,
+      "y": -0.13873176865383235
     },
-    "zoom": 1.3340973634588393
+    "zoom": 1.5224166290238799
   }
 }
