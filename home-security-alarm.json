@@ -10,7 +10,7 @@
   "meta": {
     "id": "home-security-alarm",
     "title": "Home Security Alarm",
-    "description": "The alarm starts on because the system is armed (A) and the door sensor (D) is active. Turn D off to silence the alarm, then turn the window sensor (W) on to trigger it again. Disarm the system while W is still on. The OR gate still detects an active sensor, but the AND gate switches the alarm LED (Y) off.",
+    "description": "Either sensor can trigger the alarm when the system is armed. Turn on System armed (A) and Door sensor (D), and turn off Window sensor (W). The Alarm (Y) light comes on. Turn off D and the light goes out because both sensors are off. Turn on W and the light comes back on. Turn off A to disarm the system, and the light goes out even with W on.",
     "category": "Logic Gates",
     "difficulty": "beginner",
     "tags": [
@@ -19,12 +19,15 @@
       "or-gate",
       "combinational-logic",
       "boolean-logic",
-      "sensors"
+      "sensors",
+      "door sensor",
+      "window sensor",
+      "burglar alarm"
     ],
     "published": true,
     "author": "",
     "createdAt": "2026-12-28T01:14:59.436Z",
-    "updatedAt": "2026-12-28T17:03:43.085Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "fileName": "home-security-alarm",
     "autoFileName": true
   },

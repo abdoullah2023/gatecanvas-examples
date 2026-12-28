@@ -10,7 +10,7 @@
   "meta": {
     "id": "half-adder",
     "title": "Half Adder",
-    "description": "Add two bits using XOR for the sum and AND for the carry. Read the LEDs as Carry then Sum. Try A = 1 and B = 1. Only Carry lights, so the result is 10 in binary, or 2 in decimal.",
+    "description": "A half adder adds two bits, each a 0 or a 1. Turn on A and turn off B. Only Sum (S) lights up because 1 plus 0 is 1. Now turn on B too. Sum goes dark and Carry (C) lights up because 1 plus 1 is 2. Read Carry first and Sum second to get 10, the binary way to write 2.",
     "category": "Arithmetic",
     "difficulty": "beginner",
     "tags": [
@@ -19,12 +19,15 @@
       "adder",
       "xor-gate",
       "and-gate",
-      "combinational-logic"
+      "combinational-logic",
+      "add two bits",
+      "sum",
+      "carry"
     ],
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-12-28T17:03:15.774Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "fileName": "half-adder",
     "autoFileName": true
   },

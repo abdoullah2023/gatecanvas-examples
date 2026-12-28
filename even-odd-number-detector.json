@@ -13,7 +13,7 @@
     "id": "even-odd-number-detector",
     "fileName": "even-odd-number-detector",
     "autoFileName": true,
-    "description": "Enter a number from 0 to 15 with the four switches. The top switch, B₀, controls the rightmost digit on the binary display. It feeds the Odd LED directly and the Even LED through a NOT gate. Start at 0110 (6). Flip B₀ to get 0111 (7), then flip B₃ to get 1111 (15). The Odd LED stays on because the last bit is still 1.",
+    "description": "The last digit of a binary number tells you whether the number is even or odd. Turn on only B₁ and B₂. The display shows 0110 and 6, and the Even light comes on because 0110 ends in 0. Turn on the top switch, B₀. The display changes to 0111 and 7, and the Odd light comes on because the last digit is now 1.",
     "author": "",
     "category": "Arithmetic",
     "difficulty": "beginner",
@@ -24,9 +24,12 @@
       "least-significant-bit",
       "not-gate",
       "radix-converter",
-      "combinational-logic"
+      "combinational-logic",
+      "even numbers",
+      "odd numbers",
+      "last digit"
     ],
-    "updatedAt": "2026-12-28T20:22:19.180Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "published": true
   },
   "circuit": {

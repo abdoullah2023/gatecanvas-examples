@@ -13,7 +13,7 @@
     "id": "gray-code-to-binary-converter",
     "fileName": "gray-code-to-binary-converter",
     "autoFileName": true,
-    "description": "Read both columns from bottom to top, starting at bit 3. The bottom Gray bit passes straight through. Each XOR gate combines the next Gray bit with the binary bit just decoded. The circuit starts at Gray code 0011, which gives binary 0010. Try 0100 and follow the signal upward to see why the output is 0111.",
+    "description": "This circuit turns Gray code back into binary, a way to write numbers using only 0 and 1. Read the G switches and B lights from bottom to top, with on for 1 and off for 0. Turn on only G₂ to enter 0100. The bottom light, B₃, copies G₃ and stays off. Above B₃, each light copies the one below if its switch is off and does the opposite if it’s on. That’s why B₂ turns on and B₁ and B₀ follow, showing 0111, or 7.",
     "author": "",
     "category": "Encoding",
     "difficulty": "beginner",
@@ -24,9 +24,12 @@
       "gray-to-binary",
       "decoder",
       "xor-gate",
-      "combinational-logic"
+      "combinational-logic",
+      "binary numbers",
+      "decoding",
+      "code conversion"
     ],
-    "updatedAt": "2026-12-28T18:51:03.326Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "published": true
   },
   "circuit": {

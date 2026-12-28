@@ -13,7 +13,7 @@
     "id": "de-morgan-s-laws",
     "fileName": "de-morgan-s-laws",
     "autoFileName": true,
-    "description": "Each row shows two equivalent circuits. In the first row, negating the output of AND gives the same result as OR with both inputs inverted. In the second row, negating the output of OR gives the same result as AND with both inputs inverted. The switches are independent. Try 00, 01, 10 and 11 on both sides of each row. With matching inputs, the two LEDs in that row always agree.",
+    "description": "De Morgan’s laws show how two different circuits can give the same answer. Each of the four circuits has its own A and B switches. Turn A on and B off in all four. Both Y₁ lights come on because each pair has at least one switch off. Both Y₂ lights stay dark because they need both switches off. Turn off every A switch and all four lights come on.",
     "author": "",
     "category": "Logic Gates",
     "difficulty": "beginner",
@@ -24,9 +24,11 @@
       "and-gate",
       "or-gate",
       "not-gate",
-      "truth-table"
+      "truth-table",
+      "matching outputs",
+      "logic rules"
     ],
-    "updatedAt": "2026-12-28T18:14:46.979Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "published": true
   },
   "circuit": {

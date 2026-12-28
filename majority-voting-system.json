@@ -10,7 +10,7 @@
   "meta": {
     "id": "majority-voting-system",
     "title": "Majority Voting System",
-    "description": "Each switch casts one vote. Set it to 1 for yes or 0 for no. The three AND gates check the pairs A and B, A and C, and B and C. The OR gate lights the LED when at least one pair votes yes. A and B start at 1. Turn A off to see the LED go dark, then turn C on to give B and C the majority.",
+    "description": "The Majority (Y) light shows when at least two of three voters say yes. Set each switch to on for yes or off for no. Turn on Voter A and Voter B and turn off Voter C. The light comes on because more than half the votes are yes. Turn off A and the light goes out. Turn on C and it lights up again because B and C now vote yes.",
     "category": "Logic Gates",
     "difficulty": "beginner",
     "tags": [
@@ -19,12 +19,15 @@
       "two-out-of-three",
       "and-gate",
       "or-gate",
-      "combinational-logic"
+      "combinational-logic",
+      "voting",
+      "yes or no",
+      "majority rule"
     ],
     "published": true,
     "author": "",
     "createdAt": "2026-12-28T01:24:16.371Z",
-    "updatedAt": "2026-12-28T17:05:56.653Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "fileName": "majority-voting-system",
     "autoFileName": true
   },

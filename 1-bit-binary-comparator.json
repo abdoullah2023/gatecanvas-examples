@@ -10,7 +10,7 @@
   "meta": {
     "id": "1-bit-binary-comparator",
     "title": "1-Bit Binary Comparator",
-    "description": "Compare two bits with AND, NOT and XNOR gates. Set A to 1 and B to 0 to light the top LED. Swap the bits to light the bottom LED. The middle LED lights when the bits match. Each bar in the formulas negates the expression beneath it.",
+    "description": "A comparator shows which of two bits is larger or whether they match. Each bit is 1 when its switch is on and 0 when it is off. Turn on A and turn off B. The A > B light comes on because 1 is greater than 0. Turn on B too, and A = B lights up because both bits are 1. Now turn off A to see A < B light up.",
     "category": "Arithmetic",
     "difficulty": "beginner",
     "tags": [
@@ -21,12 +21,16 @@
       "logic gates",
       "xnor",
       "and",
-      "not"
+      "not",
+      "compare bits",
+      "greater than",
+      "less than",
+      "equal to"
     ],
     "published": true,
     "author": "",
     "createdAt": null,
-    "updatedAt": "2026-12-28T16:54:12.612Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "fileName": "1-bit-binary-comparator",
     "autoFileName": true
   },

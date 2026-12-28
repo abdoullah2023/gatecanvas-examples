@@ -13,7 +13,7 @@
     "id": "even-odd-parity-checker",
     "fileName": "even-odd-parity-checker",
     "autoFileName": true,
-    "description": "Set D₃ through D₀ to the received data and P to the received parity bit. Read the LED for the parity rule you chose. With 1110 and P = 1 there are four ones, so Even OK lights up. Flip any one bit and the check fails for even parity. Flip a second bit and the check passes again, even though the message has changed. A parity check can miss any even number of bit flips.",
+    "description": "Parity tells you whether a message has an even or odd number of 1s. Switch P represents an extra bit (a 0 or a 1) sent with the four data bits to help spot errors. Turn on the top three switches and P, leaving the fourth switch off. The Even light comes on because the count includes P, making four 1s. Turn off P and the Odd light comes on because only three 1s remain. If you expected even parity, this warns you that a bit may have changed.",
     "author": "",
     "category": "Encoding",
     "difficulty": "beginner",
@@ -24,9 +24,12 @@
       "error-detection",
       "xor-gate",
       "4-bit",
-      "combinational-logic"
+      "combinational-logic",
+      "counting ones",
+      "parity bit",
+      "checking data"
     ],
-    "updatedAt": "2026-12-28T21:12:49.728Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "published": true
   },
   "circuit": {

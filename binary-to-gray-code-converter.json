@@ -13,7 +13,7 @@
     "id": "binary-to-gray-code-converter",
     "fileName": "binary-to-gray-code-converter",
     "autoFileName": true,
-    "description": "Read both columns from bottom to top, starting at bit 3. The bottom bit passes through unchanged. Each XOR gate compares two adjacent binary inputs. The circuit starts at binary 0011, which gives Gray code 0010. Change the input to 0100. Three binary bits change, but only one Gray bit changes as the output becomes 0110.",
+    "description": "In Gray code, counting up by one changes just one digit. Read the B switches and G lights from bottom to top, with on for 1 and off for 0. G₃ copies B₃, and the other lights turn on where neighboring switches differ. Turn on only B₀ and B₁ to enter 0011, the binary number for 3. Only G₁ lights up, showing 0010. With only B₂ on for 0100 (4), the lights show 0110, so only G₂ has changed.",
     "author": "",
     "category": "Encoding",
     "difficulty": "beginner",
@@ -24,9 +24,12 @@
       "binary-to-gray",
       "encoder",
       "xor-gate",
-      "combinational-logic"
+      "combinational-logic",
+      "counting",
+      "binary numbers",
+      "code conversion"
     ],
-    "updatedAt": "2026-12-28T18:50:43.368Z",
+    "updatedAt": "2026-12-28T21:28:43.951Z",
     "published": true
   },
   "circuit": {
