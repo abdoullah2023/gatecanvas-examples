@@ -1,0 +1,373 @@
+{
+  "format": "digital-logic-simulator-project",
+  "version": 5,
+  "meta": {
+    "title": "Untitled Circuit 2",
+    "createdAt": "2026-12-29T20:53:59.145Z",
+    "id": "3922b2bb-e2f7-48bb-bea0-a88e7e292acd",
+    "fileName": "untitled-circuit-2",
+    "autoFileName": true,
+    "description": "",
+    "author": "",
+    "category": null,
+    "difficulty": null,
+    "tags": [],
+    "updatedAt": "2026-12-29T20:58:29.162Z"
+  },
+  "circuit": {
+    "components": [
+      {
+        "id": "BINARY_COUNTER-1",
+        "name": "BINARY_COUNTER",
+        "pos": {
+          "x": -2.683333333333333,
+          "y": 0.95
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-q": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-reset": {
+              "active": false
+            },
+            "input-direction": {
+              "active": false
+            },
+            "input-enable": {
+              "active": false
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "storedValues": [
+              1
+            ],
+            "previousClockValue": 0
+          }
+        }
+      },
+      {
+        "id": "CLOCK-2",
+        "name": "CLOCK",
+        "pos": {
+          "x": -2.683333333333333,
+          "y": -0.5722218831380208
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "frequencyHz": 1,
+            "dutyCycle": 0.5,
+            "running": true
+          }
+        }
+      },
+      {
+        "id": "DECODER-3",
+        "name": "DECODER",
+        "pos": {
+          "x": -0.6611109415690104,
+          "y": 0.95
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 4,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-address": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "output-decoded": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            }
+          },
+          "state": {
+            "bitWidth": 3,
+            "useBusMode": false
+          }
+        }
+      },
+      {
+        "id": "LED-4",
+        "name": "LED",
+        "pos": {
+          "x": 0.8942936745292269,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "LED-5",
+        "name": "LED",
+        "pos": {
+          "x": 1.494293674529227,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "LED-6",
+        "name": "LED",
+        "pos": {
+          "x": 2.094293674529227,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "LED-7",
+        "name": "LED",
+        "pos": {
+          "x": 2.694293674529227,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "LED-8",
+        "name": "LED",
+        "pos": {
+          "x": 3.2942936745292273,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "LED-9",
+        "name": "LED",
+        "pos": {
+          "x": 3.8942936745292274,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "LED-10",
+        "name": "LED",
+        "pos": {
+          "x": 4.494293674529227,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      },
+      {
+        "id": "LED-11",
+        "name": "LED",
+        "pos": {
+          "x": 5.094293674529227,
+          "y": 2.6704641256442945
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "color": "#edc500",
+            "glowEnabled": true
+          }
+        }
+      }
+    ],
+    "simulationSemantics": "strict",
+    "pixelArtworks": [],
+    "subcircuitDefinitions": [],
+    "wires": [
+      {
+        "id": "wire1",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 0,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_CLOCK-2-output",
+        "endTerminalId": "Terminal_BINARY_COUNTER-1-input-clock"
+      }
+    ],
+    "nextComponentId": 12,
+    "selectedComponentIds": [],
+    "componentState": {
+      "hiddenGroups": [],
+      "lockedGroups": [],
+      "nextHiddenGroupId": 1,
+      "nextLockedGroupId": 1
+    }
+  },
+  "workspace": {
+    "center": {
+      "x": 1.980016725939087,
+      "y": 1.1352012430683052
+    },
+    "zoom": 1.5
+  }
+}

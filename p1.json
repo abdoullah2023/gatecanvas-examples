@@ -1,0 +1,1262 @@
+{
+  "format": "digital-logic-simulator-project",
+  "version": 7,
+  "thumbnail": {
+    "mimeType": "image/png",
+    "width": 1000,
+    "height": 382,
+    "data": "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"
+  },
+  "meta": {
+    "id": "electronic-dice",
+    "title": "Electronic Dice",
+    "description": "Hold the Roll push button to enable the 3-bit counter. The clock advances it 11 times per second. Counts 0 to 5 light the seven LEDs as faces 1 to 6. When Q₁ and Q₂ are both high, the reset gate clears the counter. Release Roll to hold the current face. The result depends on the timing of the release. Set the clock to 1 Hz to follow each change.",
+    "category": "Sequential Logic",
+    "difficulty": "intermediate",
+    "tags": ["electronic-dice", "binary-counter", "modulo-6", "clock", "push-button", "logic-gates", "led"],
+    "published": true,
+    "author": "",
+    "createdAt": "2026-12-29T20:55:18.402Z",
+    "updatedAt": "2026-12-29T20:55:18.402Z",
+    "fileName": "electronic-dice",
+    "autoFileName": true
+  },
+  "circuit": {
+    "components": [
+      {
+        "id": "RECTANGLE-1",
+        "name": "RECTANGLE",
+        "pos": { "x": 6.65, "y": 0 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": {
+            "width": 6.32,
+            "height": 6.32,
+            "color": "#8ca4bc",
+            "strokeWidth": 1.55,
+            "strokeOpacity": 0.85,
+            "directionAngle": 0,
+            "borderRadius": 0.62,
+            "fillColor": "#14212c",
+            "fillEnabled": false,
+            "fillOpacity": 0
+          }
+        }
+      },
+      {
+        "id": "BINARY_COUNTER-2",
+        "name": "BINARY_COUNTER",
+        "pos": { "x": -5.3, "y": 0 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 2.6,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": {
+            "input-reset": { "active": true },
+            "input-enable": { "active": true },
+            "input-direction": { "active": false },
+            "output-q": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "output-terminal-count": { "active": false }
+          },
+          "state": { "bitWidth": 3, "useBusMode": false, "storedValues": [0, 0, 1], "previousClockValue": null }
+        }
+      },
+      {
+        "id": "PUSH_BUTTON-3",
+        "name": "PUSH_BUTTON",
+        "pos": { "x": -8.73, "y": -0.34210526315789463 },
+        "groupName": null,
+        "geometry": {
+          "attachedLabel": {
+            "text": "Roll",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "top",
+            "gap": 0.17,
+            "size": 0.35,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#e9edf4",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 2.38,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": { "output-value": { "maxExpandedTerminals": 1, "useBusMode": false } },
+          "state": { "bitWidth": 1, "useBusMode": false, "isOn": false }
+        }
+      },
+      {
+        "id": "CLOCK-4",
+        "name": "CLOCK",
+        "pos": { "x": -8.73, "y": -2.62 },
+        "groupName": null,
+        "geometry": {
+          "attachedLabel": {
+            "text": "11 Hz",
+            "prefixNumber": null,
+            "suffixNumber": null,
+            "suffixNumberDisabled": false,
+            "visible": true,
+            "side": "bottom",
+            "gap": 0.12,
+            "size": 0.255,
+            "rotation": 0,
+            "opacity": 1,
+            "color": "#c6d4e5",
+            "bold": false
+          },
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1.83,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": { "output-value": { "maxExpandedTerminals": 1 } },
+          "state": { "bitWidth": 1, "useBusMode": false, "frequencyHz": 11, "dutyCycle": 0.5, "running": true }
+        }
+      },
+      {
+        "id": "OR_GATE-5",
+        "name": "OR_GATE",
+        "pos": { "x": 1.18, "y": 2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": {
+            "input-1": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "input-2": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "output-1": { "maxExpandedTerminals": 1, "useBusMode": false },
+            "input-3": { "maxExpandedTerminals": 8, "useBusMode": false }
+          },
+          "state": { "inputCount": 3, "bitWidth": 1, "useBusMode": false }
+        }
+      },
+      {
+        "id": "INVERTER_GATE-6",
+        "name": "INVERTER_GATE",
+        "pos": { "x": 1.18, "y": 0.775 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 0.94,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": {
+            "input-1": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "output-1": { "maxExpandedTerminals": 1, "useBusMode": false }
+          },
+          "state": { "inputCount": 1, "bitWidth": 1, "useBusMode": false }
+        }
+      },
+      {
+        "id": "AND_GATE-7",
+        "name": "AND_GATE",
+        "pos": { "x": 1.18, "y": -0.775 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": {
+            "input-1": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "input-2": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "output-1": { "maxExpandedTerminals": 1, "useBusMode": false }
+          },
+          "state": { "inputCount": 2, "bitWidth": 1, "useBusMode": false }
+        }
+      },
+      {
+        "id": "OR_GATE-8",
+        "name": "OR_GATE",
+        "pos": { "x": 1.18, "y": -2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": {
+            "input-1": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "input-2": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "output-1": { "maxExpandedTerminals": 1, "useBusMode": false }
+          },
+          "state": { "inputCount": 2, "bitWidth": 1, "useBusMode": false }
+        }
+      },
+      {
+        "id": "AND_GATE-9",
+        "name": "AND_GATE",
+        "pos": { "x": -0.83, "y": -2.92 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": {
+            "input-1": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "input-2": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "output-1": { "maxExpandedTerminals": 1, "useBusMode": false }
+          },
+          "state": { "inputCount": 2, "bitWidth": 1, "useBusMode": false }
+        }
+      },
+      {
+        "id": "AND_GATE-10",
+        "name": "AND_GATE",
+        "pos": { "x": -5.3, "y": 2.81570796460177 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 2,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "terminalsGroup": {
+            "input-1": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "input-2": { "maxExpandedTerminals": 8, "useBusMode": false },
+            "output-1": { "maxExpandedTerminals": 1, "useBusMode": false }
+          },
+          "state": { "inputCount": 2, "bitWidth": 1, "useBusMode": false }
+        }
+      },
+      {
+        "id": "LED-11",
+        "name": "LED",
+        "pos": { "x": 4.45, "y": 2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1.84,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "color": "#ffca25", "glowEnabled": true }
+        }
+      },
+      {
+        "id": "LED-12",
+        "name": "LED",
+        "pos": { "x": 8.850000000000001, "y": 2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1.84,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "color": "#ffca25", "glowEnabled": true }
+        }
+      },
+      {
+        "id": "LED-13",
+        "name": "LED",
+        "pos": { "x": 4.45, "y": 0 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1.84,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "color": "#ffca25", "glowEnabled": true }
+        }
+      },
+      {
+        "id": "LED-14",
+        "name": "LED",
+        "pos": { "x": 6.65, "y": 0 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 3,
+          "size": 1.84,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "color": "#ffca25", "glowEnabled": true }
+        }
+      },
+      {
+        "id": "LED-15",
+        "name": "LED",
+        "pos": { "x": 8.850000000000001, "y": 0 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 1,
+          "size": 1.84,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "color": "#ffca25", "glowEnabled": true }
+        }
+      },
+      {
+        "id": "LED-16",
+        "name": "LED",
+        "pos": { "x": 4.45, "y": -2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1.84,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "color": "#ffca25", "glowEnabled": true }
+        }
+      },
+      {
+        "id": "LED-17",
+        "name": "LED",
+        "pos": { "x": 8.850000000000001, "y": -2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 3,
+          "size": 1.84,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "color": "#ffca25", "glowEnabled": true }
+        }
+      },
+      {
+        "id": "JUNCTION-18",
+        "name": "JUNCTION",
+        "pos": { "x": -5.3, "y": -2.62 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-19",
+        "name": "JUNCTION",
+        "pos": { "x": -7.42, "y": 2.81570796460177 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-20",
+        "name": "JUNCTION",
+        "pos": { "x": -7.42, "y": 0.3421052631578948 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-21",
+        "name": "JUNCTION",
+        "pos": { "x": -3.2, "y": 2.5407079646017703 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-22",
+        "name": "JUNCTION",
+        "pos": { "x": -3.2, "y": 0 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-23",
+        "name": "JUNCTION",
+        "pos": { "x": -3.2, "y": -3.195 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-24",
+        "name": "JUNCTION",
+        "pos": { "x": -2.61, "y": 3.09070796460177 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-25",
+        "name": "JUNCTION",
+        "pos": { "x": -2.61, "y": 2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-26",
+        "name": "JUNCTION",
+        "pos": { "x": -2.61, "y": -0.5 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-27",
+        "name": "JUNCTION",
+        "pos": { "x": -2.61, "y": -1.9250000000000003 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-28",
+        "name": "JUNCTION",
+        "pos": { "x": -2.02, "y": 1.85929203539823 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-29",
+        "name": "JUNCTION",
+        "pos": { "x": -2.02, "y": 0.775 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-30",
+        "name": "JUNCTION",
+        "pos": { "x": -2.02, "y": 0.5 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-31",
+        "name": "JUNCTION",
+        "pos": { "x": -2.02, "y": -1.05 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-32",
+        "name": "JUNCTION",
+        "pos": { "x": -2.02, "y": -2.645 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-33",
+        "name": "JUNCTION",
+        "pos": { "x": 0.18, "y": -2.92 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-34",
+        "name": "JUNCTION",
+        "pos": { "x": 0.18, "y": -2.475 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-35",
+        "name": "JUNCTION",
+        "pos": { "x": 2.4, "y": 2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-36",
+        "name": "JUNCTION",
+        "pos": { "x": 2.96, "y": -2.2 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-37",
+        "name": "JUNCTION",
+        "pos": { "x": 2.4, "y": -1.34 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-38",
+        "name": "JUNCTION",
+        "pos": { "x": 8.850000000000001, "y": -1.34 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-39",
+        "name": "JUNCTION",
+        "pos": { "x": 2.96, "y": 1.34 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-40",
+        "name": "JUNCTION",
+        "pos": { "x": 8.850000000000001, "y": 1.34 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-41",
+        "name": "JUNCTION",
+        "pos": { "x": 6.65, "y": 0.775 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-42",
+        "name": "JUNCTION",
+        "pos": { "x": 4.45, "y": -0.775 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "JUNCTION-43",
+        "name": "JUNCTION",
+        "pos": { "x": 8.850000000000001, "y": -0.775 },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": { "bitWidth": 1 }
+        }
+      },
+      {
+        "id": "TEXT-44",
+        "name": "TEXT",
+        "pos": { "x": 0.2425, "y": 4.99820796460177 },
+        "groupName": "group_1798577718402",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": {
+            "text": "Electronic Dice",
+            "fontFamily": "Default",
+            "fontSize": 0.5,
+            "color": "#e9e9e9",
+            "bold": true,
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
+          }
+        }
+      },
+      {
+        "id": "TEXT-45",
+        "name": "TEXT",
+        "pos": { "x": 0.2425, "y": 4.48070796460177 },
+        "groupName": "group_1798577718402",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": {
+            "text": "Hold Roll to cycle through the six faces. Release it to keep the result.",
+            "fontFamily": "Default",
+            "fontSize": 0.2,
+            "color": "#a9c0d7",
+            "bold": false,
+            "italic": false,
+            "overline": false,
+            "overlineRanges": []
+          }
+        }
+      },
+      {
+        "id": "TEXT-46",
+        "name": "TEXT",
+        "pos": { "x": 0.2425, "y": -4.700375 },
+        "groupName": "group_1798577718403",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": {
+            "text": "The counter resets at 6. The center LED lights for odd faces.",
+            "fontFamily": "Default",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true,
+            "overline": false,
+            "overlineRanges": []
+          }
+        }
+      },
+      {
+        "id": "TEXT-47",
+        "name": "TEXT",
+        "pos": { "x": 0.2425, "y": -5.030375 },
+        "groupName": "group_1798577718403",
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": { "left": false, "right": false, "top": false, "bottom": false },
+          "state": {
+            "text": "Face = 1 + Q₀ + 2Q₁ + 4Q₂     •     Reset = Q₁ · Q₂",
+            "fontFamily": "STIX Two Math",
+            "fontSize": 0.2,
+            "color": "#bdae98",
+            "bold": false,
+            "italic": true,
+            "overline": false,
+            "overlineRanges": []
+          }
+        }
+      }
+    ],
+    "simulationSemantics": "strict",
+    "pixelArtworks": [],
+    "subcircuitDefinitions": [],
+    "wires": [
+      {
+        "id": "wire1",
+        "startComponentIndex": 2,
+        "startTerminalIndex": 0,
+        "startTerminalId": "Terminal_PUSH_BUTTON-3-output-1-1",
+        "endComponentIndex": 1,
+        "endTerminalIndex": 5,
+        "endTerminalId": "Terminal_BINARY_COUNTER-2-input-enable"
+      },
+      {
+        "id": "wire2",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 0,
+        "startTerminalId": "Terminal_CLOCK-4-output",
+        "endComponentIndex": 17,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-18"
+      },
+      {
+        "id": "wire3",
+        "startComponentIndex": 17,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-18",
+        "endComponentIndex": 1,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_BINARY_COUNTER-2-input-clock"
+      },
+      {
+        "id": "wire4",
+        "startComponentIndex": 9,
+        "startTerminalIndex": 2,
+        "startTerminalId": "Terminal_AND_GATE-10-output-1-1",
+        "endComponentIndex": 18,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-19"
+      },
+      {
+        "id": "wire5",
+        "startComponentIndex": 18,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-19",
+        "endComponentIndex": 19,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-20"
+      },
+      {
+        "id": "wire6",
+        "startComponentIndex": 19,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-20",
+        "endComponentIndex": 1,
+        "endTerminalIndex": 1,
+        "endTerminalId": "Terminal_BINARY_COUNTER-2-input-reset"
+      },
+      {
+        "id": "wire7",
+        "startComponentIndex": 20,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-21",
+        "endComponentIndex": 21,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-22"
+      },
+      {
+        "id": "wire8",
+        "startComponentIndex": 21,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-22",
+        "endComponentIndex": 22,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-23"
+      },
+      {
+        "id": "wire9",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 3,
+        "startTerminalId": "Terminal_BINARY_COUNTER-2-output-q-1",
+        "endComponentIndex": 21,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-22"
+      },
+      {
+        "id": "wire10",
+        "startComponentIndex": 20,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-21",
+        "endComponentIndex": 9,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_AND_GATE-10-input-1-1"
+      },
+      {
+        "id": "wire11",
+        "startComponentIndex": 20,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-21",
+        "endComponentIndex": 4,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_OR_GATE-5-input-1-1"
+      },
+      {
+        "id": "wire12",
+        "startComponentIndex": 22,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-23",
+        "endComponentIndex": 8,
+        "endTerminalIndex": 1,
+        "endTerminalId": "Terminal_AND_GATE-9-input-2-1"
+      },
+      {
+        "id": "wire13",
+        "startComponentIndex": 23,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-24",
+        "endComponentIndex": 24,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-25"
+      },
+      {
+        "id": "wire14",
+        "startComponentIndex": 24,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-25",
+        "endComponentIndex": 25,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-26"
+      },
+      {
+        "id": "wire15",
+        "startComponentIndex": 25,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-26",
+        "endComponentIndex": 26,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-27"
+      },
+      {
+        "id": "wire16",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 4,
+        "startTerminalId": "Terminal_BINARY_COUNTER-2-output-q-2",
+        "endComponentIndex": 25,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-26"
+      },
+      {
+        "id": "wire17",
+        "startComponentIndex": 23,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-24",
+        "endComponentIndex": 9,
+        "endTerminalIndex": 1,
+        "endTerminalId": "Terminal_AND_GATE-10-input-2-1"
+      },
+      {
+        "id": "wire18",
+        "startComponentIndex": 24,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-25",
+        "endComponentIndex": 4,
+        "endTerminalIndex": 1,
+        "endTerminalId": "Terminal_OR_GATE-5-input-2-1"
+      },
+      {
+        "id": "wire19",
+        "startComponentIndex": 25,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-26",
+        "endComponentIndex": 6,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_AND_GATE-7-input-1-1"
+      },
+      {
+        "id": "wire20",
+        "startComponentIndex": 26,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-27",
+        "endComponentIndex": 7,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_OR_GATE-8-input-1-1"
+      },
+      {
+        "id": "wire21",
+        "startComponentIndex": 27,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-28",
+        "endComponentIndex": 28,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-29"
+      },
+      {
+        "id": "wire22",
+        "startComponentIndex": 28,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-29",
+        "endComponentIndex": 29,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-30"
+      },
+      {
+        "id": "wire23",
+        "startComponentIndex": 29,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-30",
+        "endComponentIndex": 30,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-31"
+      },
+      {
+        "id": "wire24",
+        "startComponentIndex": 30,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-31",
+        "endComponentIndex": 31,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-32"
+      },
+      {
+        "id": "wire25",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 2,
+        "startTerminalId": "Terminal_BINARY_COUNTER-2-output-q-0",
+        "endComponentIndex": 29,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-30"
+      },
+      {
+        "id": "wire26",
+        "startComponentIndex": 27,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-28",
+        "endComponentIndex": 4,
+        "endTerminalIndex": 2,
+        "endTerminalId": "Terminal_OR_GATE-5-input-3-1"
+      },
+      {
+        "id": "wire27",
+        "startComponentIndex": 28,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-29",
+        "endComponentIndex": 5,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_INVERTER_GATE-6-input-1-1"
+      },
+      {
+        "id": "wire28",
+        "startComponentIndex": 30,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-31",
+        "endComponentIndex": 6,
+        "endTerminalIndex": 1,
+        "endTerminalId": "Terminal_AND_GATE-7-input-2-1"
+      },
+      {
+        "id": "wire29",
+        "startComponentIndex": 31,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-32",
+        "endComponentIndex": 8,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_AND_GATE-9-input-1-1"
+      },
+      {
+        "id": "wire30",
+        "startComponentIndex": 8,
+        "startTerminalIndex": 2,
+        "startTerminalId": "Terminal_AND_GATE-9-output-1-1",
+        "endComponentIndex": 32,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-33"
+      },
+      {
+        "id": "wire31",
+        "startComponentIndex": 32,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-33",
+        "endComponentIndex": 33,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-34"
+      },
+      {
+        "id": "wire32",
+        "startComponentIndex": 33,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-34",
+        "endComponentIndex": 7,
+        "endTerminalIndex": 1,
+        "endTerminalId": "Terminal_OR_GATE-8-input-2-1"
+      },
+      {
+        "id": "wire33",
+        "startComponentIndex": 4,
+        "startTerminalIndex": 3,
+        "startTerminalId": "Terminal_OR_GATE-5-output-1-1",
+        "endComponentIndex": 34,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-35"
+      },
+      {
+        "id": "wire34",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-35",
+        "endComponentIndex": 10,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_LED-11-input-1-1"
+      },
+      {
+        "id": "wire35",
+        "startComponentIndex": 34,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-35",
+        "endComponentIndex": 36,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-37"
+      },
+      {
+        "id": "wire36",
+        "startComponentIndex": 36,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-37",
+        "endComponentIndex": 37,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-38"
+      },
+      {
+        "id": "wire37",
+        "startComponentIndex": 37,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-38",
+        "endComponentIndex": 16,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_LED-17-input-1-1"
+      },
+      {
+        "id": "wire38",
+        "startComponentIndex": 7,
+        "startTerminalIndex": 2,
+        "startTerminalId": "Terminal_OR_GATE-8-output-1-1",
+        "endComponentIndex": 35,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-36"
+      },
+      {
+        "id": "wire39",
+        "startComponentIndex": 35,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-36",
+        "endComponentIndex": 15,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_LED-16-input-1-1"
+      },
+      {
+        "id": "wire40",
+        "startComponentIndex": 35,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-36",
+        "endComponentIndex": 38,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-39"
+      },
+      {
+        "id": "wire41",
+        "startComponentIndex": 38,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-39",
+        "endComponentIndex": 39,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-40"
+      },
+      {
+        "id": "wire42",
+        "startComponentIndex": 39,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-40",
+        "endComponentIndex": 11,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_LED-12-input-1-1"
+      },
+      {
+        "id": "wire43",
+        "startComponentIndex": 5,
+        "startTerminalIndex": 1,
+        "startTerminalId": "Terminal_INVERTER_GATE-6-output-1-1",
+        "endComponentIndex": 40,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-41"
+      },
+      {
+        "id": "wire44",
+        "startComponentIndex": 40,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-41",
+        "endComponentIndex": 13,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_LED-14-input-1-1"
+      },
+      {
+        "id": "wire45",
+        "startComponentIndex": 6,
+        "startTerminalIndex": 2,
+        "startTerminalId": "Terminal_AND_GATE-7-output-1-1",
+        "endComponentIndex": 41,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-42"
+      },
+      {
+        "id": "wire46",
+        "startComponentIndex": 41,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-42",
+        "endComponentIndex": 42,
+        "endTerminalIndex": 0,
+        "endTerminalId": "JUNCTION-43"
+      },
+      {
+        "id": "wire47",
+        "startComponentIndex": 42,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-43",
+        "endComponentIndex": 14,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_LED-15-input-1-1"
+      },
+      {
+        "id": "wire48",
+        "startComponentIndex": 41,
+        "startTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-42",
+        "endComponentIndex": 12,
+        "endTerminalIndex": 0,
+        "endTerminalId": "Terminal_LED-13-input-1-1"
+      }
+    ],
+    "nextComponentId": 48,
+    "selectedComponentIds": [],
+    "componentState": { "hiddenGroups": [], "lockedGroups": [], "nextHiddenGroupId": 1, "nextLockedGroupId": 1 }
+  },
+  "workspace": { "center": { "x": 0.2425, "y": 0.07766648230088502 }, "zoom": 1.14 }
+}
