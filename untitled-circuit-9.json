@@ -12,7 +12,7 @@
     "category": null,
     "difficulty": null,
     "tags": [],
-    "updatedAt": "2026-12-29T14:17:12.881Z"
+    "updatedAt": "2026-12-29T14:31:14.517Z"
   },
   "circuit": {
     "components": [
@@ -7596,78 +7596,6 @@
         }
       },
       {
-        "id": "JUNCTION-410",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -30.831600000000005,
-          "y": -13.378166356872988
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-411",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -30.831600000000005,
-          "y": -11.97816635687299
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-412",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -30.831600000000005,
-          "y": -14.778166356872987
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
         "id": "INVERTER_GATE-413",
         "name": "INVERTER_GATE",
         "pos": {
@@ -7852,54 +7780,6 @@
         }
       },
       {
-        "id": "JUNCTION-453",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -15.848366356872987
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-455",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -17.248366356872985
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
         "id": "AND_GATE-456",
         "name": "AND_GATE",
         "pos": {
@@ -7959,54 +7839,6 @@
             "inputCount": 4,
             "bitWidth": 1,
             "useBusMode": false
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-457",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -11.97816635687299
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-459",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -14.448366356872988
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
           }
         }
       },
@@ -8074,30 +7906,6 @@
         }
       },
       {
-        "id": "JUNCTION-463",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -13.04836635687299
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
         "id": "AND_GATE-464",
         "name": "AND_GATE",
         "pos": {
@@ -8157,30 +7965,6 @@
             "inputCount": 4,
             "bitWidth": 1,
             "useBusMode": false
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-465",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -10.248366356872985
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
           }
         }
       },
@@ -8248,30 +8032,6 @@
         }
       },
       {
-        "id": "JUNCTION-467",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -8.848366356872987
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
-          }
-        }
-      },
-      {
         "id": "AND_GATE-468",
         "name": "AND_GATE",
         "pos": {
@@ -8331,30 +8091,6 @@
             "inputCount": 4,
             "bitWidth": 1,
             "useBusMode": false
-          }
-        }
-      },
-      {
-        "id": "JUNCTION-469",
-        "name": "JUNCTION",
-        "pos": {
-          "x": -22.9316,
-          "y": -11.648366356872991
-        },
-        "groupName": null,
-        "geometry": {
-          "hidden": false,
-          "locked": false,
-          "rotation": 0,
-          "terminalsInverted": false,
-          "terminalSidesInverted": {
-            "left": false,
-            "right": false,
-            "top": false,
-            "bottom": false
-          },
-          "state": {
-            "bitWidth": 1
           }
         }
       },
@@ -15383,1144 +15119,973 @@
         "endTerminalId": "Terminal_OR_GATE-334-input-2-1"
       },
       {
-        "id": "wire505",
-        "startComponentIndex": 222,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 224,
-        "endTerminalIndex": 0,
-        "startTerminalId": "Terminal_TOGGLE_SWITCH-408-output-1-1",
-        "endTerminalId": "JUNCTION-410"
-      },
-      {
-        "id": "wire506",
-        "startComponentIndex": 224,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 225,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-410",
-        "endTerminalId": "JUNCTION-411"
-      },
-      {
-        "id": "wire507",
-        "startComponentIndex": 224,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 226,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-410",
-        "endTerminalId": "JUNCTION-412"
-      },
-      {
-        "id": "wire508",
-        "startComponentIndex": 226,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 223,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-412",
-        "endTerminalId": "Terminal_INVERTER_GATE-409-input-1-1"
-      },
-      {
-        "id": "wire622",
-        "startComponentIndex": 241,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 239,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-467",
-        "endTerminalId": "JUNCTION-465"
-      },
-      {
-        "id": "wire623",
-        "startComponentIndex": 239,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 243,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-465",
-        "endTerminalId": "JUNCTION-469"
-      },
-      {
-        "id": "wire624",
-        "startComponentIndex": 243,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 234,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-469",
-        "endTerminalId": "JUNCTION-457"
-      },
-      {
-        "id": "wire625",
-        "startComponentIndex": 234,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 237,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-457",
-        "endTerminalId": "JUNCTION-463"
-      },
-      {
-        "id": "wire626",
-        "startComponentIndex": 237,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 235,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-463",
-        "endTerminalId": "JUNCTION-459"
-      },
-      {
-        "id": "wire627",
-        "startComponentIndex": 235,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 231,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-459",
-        "endTerminalId": "JUNCTION-453"
-      },
-      {
-        "id": "wire628",
-        "startComponentIndex": 231,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 232,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-453",
-        "endTerminalId": "JUNCTION-455"
-      },
-      {
-        "id": "wire629",
-        "startComponentIndex": 225,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 234,
-        "endTerminalIndex": 0,
-        "startTerminalId": "JUNCTION-411",
-        "endTerminalId": "JUNCTION-457"
-      },
-      {
-        "id": "wire630",
-        "startComponentIndex": 241,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 245,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-467",
-        "endTerminalId": "Terminal_AND_GATE-471-input-4-1"
-      },
-      {
-        "id": "wire631",
-        "startComponentIndex": 239,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 240,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-465",
-        "endTerminalId": "Terminal_AND_GATE-466-input-4-1"
-      },
-      {
-        "id": "wire632",
-        "startComponentIndex": 243,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 242,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-469",
-        "endTerminalId": "Terminal_AND_GATE-468-input-4-1"
-      },
-      {
-        "id": "wire633",
-        "startComponentIndex": 237,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 238,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-463",
-        "endTerminalId": "Terminal_AND_GATE-464-input-4-1"
-      },
-      {
-        "id": "wire634",
-        "startComponentIndex": 235,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 236,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-459",
-        "endTerminalId": "Terminal_AND_GATE-462-input-4-1"
-      },
-      {
-        "id": "wire635",
-        "startComponentIndex": 231,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 233,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-453",
-        "endTerminalId": "Terminal_AND_GATE-456-input-4-1"
-      },
-      {
-        "id": "wire636",
-        "startComponentIndex": 232,
-        "startTerminalIndex": 0,
-        "endComponentIndex": 230,
-        "endTerminalIndex": 3,
-        "startTerminalId": "JUNCTION-455",
-        "endTerminalId": "Terminal_AND_GATE-452-input-4-1"
-      },
-      {
         "id": "wire637",
-        "startComponentIndex": 317,
+        "startComponentIndex": 306,
         "startTerminalIndex": 4,
-        "endComponentIndex": 318,
+        "endComponentIndex": 307,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_OR_GATE-548-output-1-1",
         "endTerminalId": "Terminal_INVERTER_GATE-549-input-1-1"
       },
       {
         "id": "wire638",
-        "startComponentIndex": 318,
+        "startComponentIndex": 307,
         "startTerminalIndex": 1,
-        "endComponentIndex": 330,
+        "endComponentIndex": 319,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-549-output-1-1",
         "endTerminalId": "JUNCTION-561"
       },
       {
         "id": "wire639",
-        "startComponentIndex": 330,
+        "startComponentIndex": 319,
         "startTerminalIndex": 0,
-        "endComponentIndex": 328,
+        "endComponentIndex": 317,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-561",
         "endTerminalId": "JUNCTION-559"
       },
       {
         "id": "wire640",
-        "startComponentIndex": 328,
+        "startComponentIndex": 317,
         "startTerminalIndex": 0,
-        "endComponentIndex": 331,
+        "endComponentIndex": 320,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-559",
         "endTerminalId": "Terminal_SEVEN_SEGMENT_DISPLAY-562-data-0"
       },
       {
         "id": "wire641",
-        "startComponentIndex": 314,
+        "startComponentIndex": 303,
         "startTerminalIndex": 6,
-        "endComponentIndex": 316,
+        "endComponentIndex": 305,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_OR_GATE-545-output-1-1",
         "endTerminalId": "Terminal_INVERTER_GATE-547-input-1-1"
       },
       {
         "id": "wire642",
-        "startComponentIndex": 316,
+        "startComponentIndex": 305,
         "startTerminalIndex": 1,
-        "endComponentIndex": 329,
+        "endComponentIndex": 318,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-547-output-1-1",
         "endTerminalId": "JUNCTION-560"
       },
       {
         "id": "wire643",
-        "startComponentIndex": 329,
+        "startComponentIndex": 318,
         "startTerminalIndex": 0,
-        "endComponentIndex": 325,
+        "endComponentIndex": 314,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-560",
         "endTerminalId": "JUNCTION-556"
       },
       {
         "id": "wire644",
-        "startComponentIndex": 325,
+        "startComponentIndex": 314,
         "startTerminalIndex": 0,
-        "endComponentIndex": 331,
+        "endComponentIndex": 320,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-556",
         "endTerminalId": "Terminal_SEVEN_SEGMENT_DISPLAY-562-data-1"
       },
       {
         "id": "wire645",
-        "startComponentIndex": 313,
+        "startComponentIndex": 302,
         "startTerminalIndex": 4,
-        "endComponentIndex": 315,
+        "endComponentIndex": 304,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_OR_GATE-544-output-1-1",
         "endTerminalId": "Terminal_INVERTER_GATE-546-input-1-1"
       },
       {
         "id": "wire646",
-        "startComponentIndex": 315,
+        "startComponentIndex": 304,
         "startTerminalIndex": 1,
-        "endComponentIndex": 327,
+        "endComponentIndex": 316,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-546-output-1-1",
         "endTerminalId": "JUNCTION-558"
       },
       {
         "id": "wire647",
-        "startComponentIndex": 327,
+        "startComponentIndex": 316,
         "startTerminalIndex": 0,
-        "endComponentIndex": 326,
+        "endComponentIndex": 315,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-558",
         "endTerminalId": "JUNCTION-557"
       },
       {
         "id": "wire648",
-        "startComponentIndex": 326,
+        "startComponentIndex": 315,
         "startTerminalIndex": 0,
-        "endComponentIndex": 331,
+        "endComponentIndex": 320,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-557",
         "endTerminalId": "Terminal_SEVEN_SEGMENT_DISPLAY-562-data-2"
       },
       {
         "id": "wire649",
-        "startComponentIndex": 311,
+        "startComponentIndex": 300,
         "startTerminalIndex": 5,
-        "endComponentIndex": 312,
+        "endComponentIndex": 301,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_OR_GATE-542-output-1-1",
         "endTerminalId": "Terminal_INVERTER_GATE-543-input-1-1"
       },
       {
         "id": "wire650",
-        "startComponentIndex": 312,
+        "startComponentIndex": 301,
         "startTerminalIndex": 1,
-        "endComponentIndex": 331,
+        "endComponentIndex": 320,
         "endTerminalIndex": 3,
         "startTerminalId": "Terminal_INVERTER_GATE-543-output-1-1",
         "endTerminalId": "Terminal_SEVEN_SEGMENT_DISPLAY-562-data-3"
       },
       {
         "id": "wire651",
-        "startComponentIndex": 310,
+        "startComponentIndex": 299,
         "startTerminalIndex": 6,
-        "endComponentIndex": 308,
+        "endComponentIndex": 297,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_OR_GATE-541-output-1-1",
         "endTerminalId": "Terminal_INVERTER_GATE-539-input-1-1"
       },
       {
         "id": "wire652",
-        "startComponentIndex": 308,
+        "startComponentIndex": 297,
         "startTerminalIndex": 1,
-        "endComponentIndex": 323,
+        "endComponentIndex": 312,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-539-output-1-1",
         "endTerminalId": "JUNCTION-554"
       },
       {
         "id": "wire653",
-        "startComponentIndex": 323,
+        "startComponentIndex": 312,
         "startTerminalIndex": 0,
-        "endComponentIndex": 324,
+        "endComponentIndex": 313,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-554",
         "endTerminalId": "JUNCTION-555"
       },
       {
         "id": "wire654",
-        "startComponentIndex": 324,
+        "startComponentIndex": 313,
         "startTerminalIndex": 0,
-        "endComponentIndex": 331,
+        "endComponentIndex": 320,
         "endTerminalIndex": 4,
         "startTerminalId": "JUNCTION-555",
         "endTerminalId": "Terminal_SEVEN_SEGMENT_DISPLAY-562-data-4"
       },
       {
         "id": "wire655",
-        "startComponentIndex": 307,
+        "startComponentIndex": 296,
         "startTerminalIndex": 5,
-        "endComponentIndex": 309,
+        "endComponentIndex": 298,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_OR_GATE-538-output-1-1",
         "endTerminalId": "Terminal_INVERTER_GATE-540-input-1-1"
       },
       {
         "id": "wire656",
-        "startComponentIndex": 309,
+        "startComponentIndex": 298,
         "startTerminalIndex": 1,
-        "endComponentIndex": 320,
+        "endComponentIndex": 309,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-540-output-1-1",
         "endTerminalId": "JUNCTION-551"
       },
       {
         "id": "wire657",
-        "startComponentIndex": 320,
+        "startComponentIndex": 309,
         "startTerminalIndex": 0,
-        "endComponentIndex": 321,
+        "endComponentIndex": 310,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-551",
         "endTerminalId": "JUNCTION-552"
       },
       {
         "id": "wire658",
-        "startComponentIndex": 321,
+        "startComponentIndex": 310,
         "startTerminalIndex": 0,
-        "endComponentIndex": 331,
+        "endComponentIndex": 320,
         "endTerminalIndex": 5,
         "startTerminalId": "JUNCTION-552",
         "endTerminalId": "Terminal_SEVEN_SEGMENT_DISPLAY-562-data-5"
       },
       {
         "id": "wire659",
-        "startComponentIndex": 305,
+        "startComponentIndex": 294,
         "startTerminalIndex": 4,
-        "endComponentIndex": 306,
+        "endComponentIndex": 295,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_OR_GATE-536-output-1-1",
         "endTerminalId": "Terminal_INVERTER_GATE-537-input-1-1"
       },
       {
         "id": "wire660",
-        "startComponentIndex": 306,
+        "startComponentIndex": 295,
         "startTerminalIndex": 1,
-        "endComponentIndex": 319,
+        "endComponentIndex": 308,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-537-output-1-1",
         "endTerminalId": "JUNCTION-550"
       },
       {
         "id": "wire661",
-        "startComponentIndex": 319,
+        "startComponentIndex": 308,
         "startTerminalIndex": 0,
-        "endComponentIndex": 322,
+        "endComponentIndex": 311,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-550",
         "endTerminalId": "JUNCTION-553"
       },
       {
         "id": "wire662",
-        "startComponentIndex": 322,
+        "startComponentIndex": 311,
         "startTerminalIndex": 0,
-        "endComponentIndex": 331,
+        "endComponentIndex": 320,
         "endTerminalIndex": 6,
         "startTerminalId": "JUNCTION-553",
         "endTerminalId": "Terminal_SEVEN_SEGMENT_DISPLAY-562-data-6"
       },
       {
         "id": "wire663",
-        "startComponentIndex": 278,
+        "startComponentIndex": 267,
         "startTerminalIndex": 0,
-        "endComponentIndex": 256,
+        "endComponentIndex": 245,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-509",
         "endTerminalId": "JUNCTION-487"
       },
       {
         "id": "wire664",
-        "startComponentIndex": 252,
+        "startComponentIndex": 241,
         "startTerminalIndex": 4,
-        "endComponentIndex": 278,
+        "endComponentIndex": 267,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-483-output-1-1",
         "endTerminalId": "JUNCTION-509"
       },
       {
         "id": "wire665",
-        "startComponentIndex": 256,
+        "startComponentIndex": 245,
         "startTerminalIndex": 0,
-        "endComponentIndex": 305,
+        "endComponentIndex": 294,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-487",
         "endTerminalId": "Terminal_OR_GATE-536-input-1-1"
       },
       {
         "id": "wire666",
-        "startComponentIndex": 262,
+        "startComponentIndex": 251,
         "startTerminalIndex": 0,
-        "endComponentIndex": 264,
+        "endComponentIndex": 253,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-493",
         "endTerminalId": "JUNCTION-495"
       },
       {
         "id": "wire667",
-        "startComponentIndex": 245,
+        "startComponentIndex": 234,
         "startTerminalIndex": 4,
-        "endComponentIndex": 262,
+        "endComponentIndex": 251,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-471-output-1-1",
         "endTerminalId": "JUNCTION-493"
       },
       {
         "id": "wire668",
-        "startComponentIndex": 264,
+        "startComponentIndex": 253,
         "startTerminalIndex": 0,
-        "endComponentIndex": 310,
+        "endComponentIndex": 299,
         "endTerminalIndex": 5,
         "startTerminalId": "JUNCTION-495",
         "endTerminalId": "Terminal_OR_GATE-541-input-6-1"
       },
       {
         "id": "wire669",
-        "startComponentIndex": 273,
+        "startComponentIndex": 262,
         "startTerminalIndex": 0,
-        "endComponentIndex": 268,
+        "endComponentIndex": 257,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-504",
         "endTerminalId": "JUNCTION-499"
       },
       {
         "id": "wire670",
-        "startComponentIndex": 268,
+        "startComponentIndex": 257,
         "startTerminalIndex": 0,
-        "endComponentIndex": 261,
+        "endComponentIndex": 250,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-499",
         "endTerminalId": "JUNCTION-492"
       },
       {
         "id": "wire671",
-        "startComponentIndex": 248,
+        "startComponentIndex": 237,
         "startTerminalIndex": 4,
-        "endComponentIndex": 268,
+        "endComponentIndex": 257,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-479-output-1-1",
         "endTerminalId": "JUNCTION-499"
       },
       {
         "id": "wire672",
-        "startComponentIndex": 273,
+        "startComponentIndex": 262,
         "startTerminalIndex": 0,
-        "endComponentIndex": 314,
+        "endComponentIndex": 303,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-504",
         "endTerminalId": "Terminal_OR_GATE-545-input-1-1"
       },
       {
         "id": "wire673",
-        "startComponentIndex": 261,
+        "startComponentIndex": 250,
         "startTerminalIndex": 0,
-        "endComponentIndex": 310,
+        "endComponentIndex": 299,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-492",
         "endTerminalId": "Terminal_OR_GATE-541-input-4-1"
       },
       {
         "id": "wire674",
-        "startComponentIndex": 279,
+        "startComponentIndex": 268,
         "startTerminalIndex": 0,
-        "endComponentIndex": 274,
+        "endComponentIndex": 263,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-510",
         "endTerminalId": "JUNCTION-505"
       },
       {
         "id": "wire675",
-        "startComponentIndex": 274,
+        "startComponentIndex": 263,
         "startTerminalIndex": 0,
-        "endComponentIndex": 270,
+        "endComponentIndex": 259,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-505",
         "endTerminalId": "JUNCTION-501"
       },
       {
         "id": "wire676",
-        "startComponentIndex": 270,
+        "startComponentIndex": 259,
         "startTerminalIndex": 0,
-        "endComponentIndex": 263,
+        "endComponentIndex": 252,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-501",
         "endTerminalId": "JUNCTION-494"
       },
       {
         "id": "wire677",
-        "startComponentIndex": 247,
+        "startComponentIndex": 236,
         "startTerminalIndex": 4,
-        "endComponentIndex": 274,
+        "endComponentIndex": 263,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-478-output-1-1",
         "endTerminalId": "JUNCTION-505"
       },
       {
         "id": "wire678",
-        "startComponentIndex": 279,
+        "startComponentIndex": 268,
         "startTerminalIndex": 0,
-        "endComponentIndex": 317,
+        "endComponentIndex": 306,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-510",
         "endTerminalId": "Terminal_OR_GATE-548-input-2-1"
       },
       {
         "id": "wire679",
-        "startComponentIndex": 270,
+        "startComponentIndex": 259,
         "startTerminalIndex": 0,
-        "endComponentIndex": 311,
+        "endComponentIndex": 300,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-501",
         "endTerminalId": "Terminal_OR_GATE-542-input-2-1"
       },
       {
         "id": "wire680",
-        "startComponentIndex": 263,
+        "startComponentIndex": 252,
         "startTerminalIndex": 0,
-        "endComponentIndex": 310,
+        "endComponentIndex": 299,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-494",
         "endTerminalId": "Terminal_OR_GATE-541-input-3-1"
       },
       {
         "id": "wire681",
-        "startComponentIndex": 271,
+        "startComponentIndex": 260,
         "startTerminalIndex": 0,
-        "endComponentIndex": 269,
+        "endComponentIndex": 258,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-502",
         "endTerminalId": "JUNCTION-500"
       },
       {
         "id": "wire682",
-        "startComponentIndex": 244,
+        "startComponentIndex": 233,
         "startTerminalIndex": 4,
-        "endComponentIndex": 269,
+        "endComponentIndex": 258,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-470-output-1-1",
         "endTerminalId": "JUNCTION-500"
       },
       {
         "id": "wire683",
-        "startComponentIndex": 271,
+        "startComponentIndex": 260,
         "startTerminalIndex": 0,
-        "endComponentIndex": 314,
+        "endComponentIndex": 303,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-502",
         "endTerminalId": "Terminal_OR_GATE-545-input-2-1"
       },
       {
         "id": "wire684",
-        "startComponentIndex": 266,
+        "startComponentIndex": 255,
         "startTerminalIndex": 0,
-        "endComponentIndex": 265,
+        "endComponentIndex": 254,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-497",
         "endTerminalId": "JUNCTION-496"
       },
       {
         "id": "wire685",
-        "startComponentIndex": 240,
+        "startComponentIndex": 231,
         "startTerminalIndex": 4,
-        "endComponentIndex": 265,
+        "endComponentIndex": 254,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-466-output-1-1",
         "endTerminalId": "JUNCTION-496"
       },
       {
         "id": "wire686",
-        "startComponentIndex": 266,
+        "startComponentIndex": 255,
         "startTerminalIndex": 0,
-        "endComponentIndex": 311,
+        "endComponentIndex": 300,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-497",
         "endTerminalId": "Terminal_OR_GATE-542-input-4-1"
       },
       {
         "id": "wire687",
-        "startComponentIndex": 276,
+        "startComponentIndex": 265,
         "startTerminalIndex": 0,
-        "endComponentIndex": 272,
+        "endComponentIndex": 261,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-507",
         "endTerminalId": "JUNCTION-503"
       },
       {
         "id": "wire688",
-        "startComponentIndex": 272,
+        "startComponentIndex": 261,
         "startTerminalIndex": 0,
-        "endComponentIndex": 260,
+        "endComponentIndex": 249,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-503",
         "endTerminalId": "JUNCTION-491"
       },
       {
         "id": "wire689",
-        "startComponentIndex": 242,
+        "startComponentIndex": 232,
         "startTerminalIndex": 4,
-        "endComponentIndex": 260,
+        "endComponentIndex": 249,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-468-output-1-1",
         "endTerminalId": "JUNCTION-491"
       },
       {
         "id": "wire690",
-        "startComponentIndex": 276,
+        "startComponentIndex": 265,
         "startTerminalIndex": 0,
-        "endComponentIndex": 317,
+        "endComponentIndex": 306,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-507",
         "endTerminalId": "Terminal_OR_GATE-548-input-3-1"
       },
       {
         "id": "wire691",
-        "startComponentIndex": 272,
+        "startComponentIndex": 261,
         "startTerminalIndex": 0,
-        "endComponentIndex": 314,
+        "endComponentIndex": 303,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-503",
         "endTerminalId": "Terminal_OR_GATE-545-input-3-1"
       },
       {
         "id": "wire692",
-        "startComponentIndex": 277,
+        "startComponentIndex": 266,
         "startTerminalIndex": 0,
-        "endComponentIndex": 258,
+        "endComponentIndex": 247,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-508",
         "endTerminalId": "JUNCTION-489"
       },
       {
         "id": "wire693",
-        "startComponentIndex": 258,
+        "startComponentIndex": 247,
         "startTerminalIndex": 0,
-        "endComponentIndex": 257,
+        "endComponentIndex": 246,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-489",
         "endTerminalId": "JUNCTION-488"
       },
       {
         "id": "wire694",
-        "startComponentIndex": 236,
+        "startComponentIndex": 229,
         "startTerminalIndex": 4,
-        "endComponentIndex": 257,
+        "endComponentIndex": 246,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-462-output-1-1",
         "endTerminalId": "JUNCTION-488"
       },
       {
         "id": "wire695",
-        "startComponentIndex": 277,
+        "startComponentIndex": 266,
         "startTerminalIndex": 0,
-        "endComponentIndex": 317,
+        "endComponentIndex": 306,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-508",
         "endTerminalId": "Terminal_OR_GATE-548-input-4-1"
       },
       {
         "id": "wire696",
-        "startComponentIndex": 258,
+        "startComponentIndex": 247,
         "startTerminalIndex": 0,
-        "endComponentIndex": 307,
+        "endComponentIndex": 296,
         "endTerminalIndex": 4,
         "startTerminalId": "JUNCTION-489",
         "endTerminalId": "Terminal_OR_GATE-538-input-5-1"
       },
       {
         "id": "wire697",
-        "startComponentIndex": 275,
+        "startComponentIndex": 264,
         "startTerminalIndex": 0,
-        "endComponentIndex": 267,
+        "endComponentIndex": 256,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-506",
         "endTerminalId": "JUNCTION-498"
       },
       {
         "id": "wire698",
-        "startComponentIndex": 267,
+        "startComponentIndex": 256,
         "startTerminalIndex": 0,
-        "endComponentIndex": 259,
+        "endComponentIndex": 248,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-498",
         "endTerminalId": "JUNCTION-490"
       },
       {
         "id": "wire699",
-        "startComponentIndex": 259,
+        "startComponentIndex": 248,
         "startTerminalIndex": 0,
-        "endComponentIndex": 255,
+        "endComponentIndex": 244,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-490",
         "endTerminalId": "JUNCTION-486"
       },
       {
         "id": "wire700",
-        "startComponentIndex": 238,
+        "startComponentIndex": 230,
         "startTerminalIndex": 4,
-        "endComponentIndex": 259,
+        "endComponentIndex": 248,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-464-output-1-1",
         "endTerminalId": "JUNCTION-490"
       },
       {
         "id": "wire701",
-        "startComponentIndex": 275,
+        "startComponentIndex": 264,
         "startTerminalIndex": 0,
-        "endComponentIndex": 314,
+        "endComponentIndex": 303,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-506",
         "endTerminalId": "Terminal_OR_GATE-545-input-4-1"
       },
       {
         "id": "wire702",
-        "startComponentIndex": 267,
+        "startComponentIndex": 256,
         "startTerminalIndex": 0,
-        "endComponentIndex": 313,
+        "endComponentIndex": 302,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-498",
         "endTerminalId": "Terminal_OR_GATE-544-input-2-1"
       },
       {
         "id": "wire703",
-        "startComponentIndex": 255,
+        "startComponentIndex": 244,
         "startTerminalIndex": 0,
-        "endComponentIndex": 305,
+        "endComponentIndex": 294,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-486",
         "endTerminalId": "Terminal_OR_GATE-536-input-4-1"
       },
       {
         "id": "wire704",
-        "startComponentIndex": 299,
+        "startComponentIndex": 288,
         "startTerminalIndex": 0,
-        "endComponentIndex": 290,
+        "endComponentIndex": 279,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-530",
         "endTerminalId": "JUNCTION-521"
       },
       {
         "id": "wire705",
-        "startComponentIndex": 290,
+        "startComponentIndex": 279,
         "startTerminalIndex": 0,
-        "endComponentIndex": 289,
+        "endComponentIndex": 278,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-521",
         "endTerminalId": "JUNCTION-520"
       },
       {
         "id": "wire706",
-        "startComponentIndex": 249,
+        "startComponentIndex": 238,
         "startTerminalIndex": 4,
-        "endComponentIndex": 299,
+        "endComponentIndex": 288,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-480-output-1-1",
         "endTerminalId": "JUNCTION-530"
       },
       {
         "id": "wire707",
-        "startComponentIndex": 290,
+        "startComponentIndex": 279,
         "startTerminalIndex": 0,
-        "endComponentIndex": 310,
+        "endComponentIndex": 299,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-521",
         "endTerminalId": "Terminal_OR_GATE-541-input-2-1"
       },
       {
         "id": "wire708",
-        "startComponentIndex": 289,
+        "startComponentIndex": 278,
         "startTerminalIndex": 0,
-        "endComponentIndex": 307,
+        "endComponentIndex": 296,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-520",
         "endTerminalId": "Terminal_OR_GATE-538-input-3-1"
       },
       {
         "id": "wire709",
-        "startComponentIndex": 301,
+        "startComponentIndex": 290,
         "startTerminalIndex": 0,
-        "endComponentIndex": 298,
+        "endComponentIndex": 287,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-532",
         "endTerminalId": "JUNCTION-529"
       },
       {
         "id": "wire710",
-        "startComponentIndex": 298,
+        "startComponentIndex": 287,
         "startTerminalIndex": 0,
-        "endComponentIndex": 284,
+        "endComponentIndex": 273,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-529",
         "endTerminalId": "JUNCTION-515"
       },
       {
         "id": "wire711",
-        "startComponentIndex": 250,
+        "startComponentIndex": 239,
         "startTerminalIndex": 4,
-        "endComponentIndex": 301,
+        "endComponentIndex": 290,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-481-output-1-1",
         "endTerminalId": "JUNCTION-532"
       },
       {
         "id": "wire712",
-        "startComponentIndex": 298,
+        "startComponentIndex": 287,
         "startTerminalIndex": 0,
-        "endComponentIndex": 313,
+        "endComponentIndex": 302,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-529",
         "endTerminalId": "Terminal_OR_GATE-544-input-1-1"
       },
       {
         "id": "wire713",
-        "startComponentIndex": 284,
+        "startComponentIndex": 273,
         "startTerminalIndex": 0,
-        "endComponentIndex": 307,
+        "endComponentIndex": 296,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-515",
         "endTerminalId": "Terminal_OR_GATE-538-input-2-1"
       },
       {
         "id": "wire714",
-        "startComponentIndex": 302,
+        "startComponentIndex": 291,
         "startTerminalIndex": 0,
-        "endComponentIndex": 293,
+        "endComponentIndex": 282,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-533",
         "endTerminalId": "JUNCTION-524"
       },
       {
         "id": "wire715",
-        "startComponentIndex": 293,
+        "startComponentIndex": 282,
         "startTerminalIndex": 0,
-        "endComponentIndex": 285,
+        "endComponentIndex": 274,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-524",
         "endTerminalId": "JUNCTION-516"
       },
       {
         "id": "wire716",
-        "startComponentIndex": 233,
+        "startComponentIndex": 228,
         "startTerminalIndex": 4,
-        "endComponentIndex": 285,
+        "endComponentIndex": 274,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-456-output-1-1",
         "endTerminalId": "JUNCTION-516"
       },
       {
         "id": "wire717",
-        "startComponentIndex": 302,
+        "startComponentIndex": 291,
         "startTerminalIndex": 0,
-        "endComponentIndex": 314,
+        "endComponentIndex": 303,
         "endTerminalIndex": 4,
         "startTerminalId": "JUNCTION-533",
         "endTerminalId": "Terminal_OR_GATE-545-input-5-1"
       },
       {
         "id": "wire718",
-        "startComponentIndex": 293,
+        "startComponentIndex": 282,
         "startTerminalIndex": 0,
-        "endComponentIndex": 313,
+        "endComponentIndex": 302,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-524",
         "endTerminalId": "Terminal_OR_GATE-544-input-3-1"
       },
       {
         "id": "wire719",
-        "startComponentIndex": 300,
+        "startComponentIndex": 289,
         "startTerminalIndex": 0,
-        "endComponentIndex": 296,
+        "endComponentIndex": 285,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-531",
         "endTerminalId": "JUNCTION-527"
       },
       {
         "id": "wire720",
-        "startComponentIndex": 296,
+        "startComponentIndex": 285,
         "startTerminalIndex": 0,
-        "endComponentIndex": 297,
+        "endComponentIndex": 286,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-527",
         "endTerminalId": "JUNCTION-528"
       },
       {
         "id": "wire721",
-        "startComponentIndex": 297,
+        "startComponentIndex": 286,
         "startTerminalIndex": 0,
-        "endComponentIndex": 282,
+        "endComponentIndex": 271,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-528",
         "endTerminalId": "JUNCTION-513"
       },
       {
         "id": "wire722",
-        "startComponentIndex": 230,
+        "startComponentIndex": 227,
         "startTerminalIndex": 4,
-        "endComponentIndex": 282,
+        "endComponentIndex": 271,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-452-output-1-1",
         "endTerminalId": "JUNCTION-513"
       },
       {
         "id": "wire723",
-        "startComponentIndex": 300,
+        "startComponentIndex": 289,
         "startTerminalIndex": 0,
-        "endComponentIndex": 314,
+        "endComponentIndex": 303,
         "endTerminalIndex": 5,
         "startTerminalId": "JUNCTION-531",
         "endTerminalId": "Terminal_OR_GATE-545-input-6-1"
       },
       {
         "id": "wire724",
-        "startComponentIndex": 296,
+        "startComponentIndex": 285,
         "startTerminalIndex": 0,
-        "endComponentIndex": 313,
+        "endComponentIndex": 302,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-527",
         "endTerminalId": "Terminal_OR_GATE-544-input-4-1"
       },
       {
         "id": "wire725",
-        "startComponentIndex": 297,
+        "startComponentIndex": 286,
         "startTerminalIndex": 0,
-        "endComponentIndex": 311,
+        "endComponentIndex": 300,
         "endTerminalIndex": 4,
         "startTerminalId": "JUNCTION-528",
         "endTerminalId": "Terminal_OR_GATE-542-input-5-1"
       },
       {
         "id": "wire726",
-        "startComponentIndex": 294,
+        "startComponentIndex": 283,
         "startTerminalIndex": 0,
-        "endComponentIndex": 292,
+        "endComponentIndex": 281,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-525",
         "endTerminalId": "JUNCTION-523"
       },
       {
         "id": "wire727",
-        "startComponentIndex": 292,
+        "startComponentIndex": 281,
         "startTerminalIndex": 0,
-        "endComponentIndex": 283,
+        "endComponentIndex": 272,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-523",
         "endTerminalId": "JUNCTION-514"
       },
       {
         "id": "wire728",
-        "startComponentIndex": 283,
+        "startComponentIndex": 272,
         "startTerminalIndex": 0,
-        "endComponentIndex": 287,
+        "endComponentIndex": 276,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-514",
         "endTerminalId": "JUNCTION-518"
       },
       {
         "id": "wire729",
-        "startComponentIndex": 246,
+        "startComponentIndex": 235,
         "startTerminalIndex": 4,
-        "endComponentIndex": 294,
+        "endComponentIndex": 283,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-472-output-1-1",
         "endTerminalId": "JUNCTION-525"
       },
       {
         "id": "wire730",
-        "startComponentIndex": 294,
+        "startComponentIndex": 283,
         "startTerminalIndex": 0,
-        "endComponentIndex": 311,
+        "endComponentIndex": 300,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-525",
         "endTerminalId": "Terminal_OR_GATE-542-input-3-1"
       },
       {
         "id": "wire731",
-        "startComponentIndex": 292,
+        "startComponentIndex": 281,
         "startTerminalIndex": 0,
-        "endComponentIndex": 310,
+        "endComponentIndex": 299,
         "endTerminalIndex": 4,
         "startTerminalId": "JUNCTION-523",
         "endTerminalId": "Terminal_OR_GATE-541-input-5-1"
       },
       {
         "id": "wire732",
-        "startComponentIndex": 283,
+        "startComponentIndex": 272,
         "startTerminalIndex": 0,
-        "endComponentIndex": 307,
+        "endComponentIndex": 296,
         "endTerminalIndex": 3,
         "startTerminalId": "JUNCTION-514",
         "endTerminalId": "Terminal_OR_GATE-538-input-4-1"
       },
       {
         "id": "wire733",
-        "startComponentIndex": 287,
+        "startComponentIndex": 276,
         "startTerminalIndex": 0,
-        "endComponentIndex": 305,
+        "endComponentIndex": 294,
         "endTerminalIndex": 2,
         "startTerminalId": "JUNCTION-518",
         "endTerminalId": "Terminal_OR_GATE-536-input-3-1"
       },
       {
         "id": "wire734",
-        "startComponentIndex": 303,
+        "startComponentIndex": 292,
         "startTerminalIndex": 0,
-        "endComponentIndex": 304,
+        "endComponentIndex": 293,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-534",
         "endTerminalId": "JUNCTION-535"
       },
       {
         "id": "wire735",
-        "startComponentIndex": 304,
+        "startComponentIndex": 293,
         "startTerminalIndex": 0,
-        "endComponentIndex": 295,
+        "endComponentIndex": 284,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-535",
         "endTerminalId": "JUNCTION-526"
       },
       {
         "id": "wire736",
-        "startComponentIndex": 295,
+        "startComponentIndex": 284,
         "startTerminalIndex": 0,
-        "endComponentIndex": 291,
+        "endComponentIndex": 280,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-526",
         "endTerminalId": "JUNCTION-522"
       },
       {
         "id": "wire737",
-        "startComponentIndex": 291,
+        "startComponentIndex": 280,
         "startTerminalIndex": 0,
-        "endComponentIndex": 288,
+        "endComponentIndex": 277,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-522",
         "endTerminalId": "JUNCTION-519"
       },
       {
         "id": "wire738",
-        "startComponentIndex": 288,
+        "startComponentIndex": 277,
         "startTerminalIndex": 0,
-        "endComponentIndex": 286,
+        "endComponentIndex": 275,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-519",
         "endTerminalId": "JUNCTION-517"
       },
       {
         "id": "wire739",
-        "startComponentIndex": 251,
+        "startComponentIndex": 240,
         "startTerminalIndex": 4,
-        "endComponentIndex": 304,
+        "endComponentIndex": 293,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-482-output-1-1",
         "endTerminalId": "JUNCTION-535"
       },
       {
         "id": "wire740",
-        "startComponentIndex": 303,
+        "startComponentIndex": 292,
         "startTerminalIndex": 0,
-        "endComponentIndex": 317,
+        "endComponentIndex": 306,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-534",
         "endTerminalId": "Terminal_OR_GATE-548-input-1-1"
       },
       {
         "id": "wire741",
-        "startComponentIndex": 295,
+        "startComponentIndex": 284,
         "startTerminalIndex": 0,
-        "endComponentIndex": 311,
+        "endComponentIndex": 300,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-526",
         "endTerminalId": "Terminal_OR_GATE-542-input-1-1"
       },
       {
         "id": "wire742",
-        "startComponentIndex": 291,
+        "startComponentIndex": 280,
         "startTerminalIndex": 0,
-        "endComponentIndex": 310,
+        "endComponentIndex": 299,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-522",
         "endTerminalId": "Terminal_OR_GATE-541-input-1-1"
       },
       {
         "id": "wire743",
-        "startComponentIndex": 288,
+        "startComponentIndex": 277,
         "startTerminalIndex": 0,
-        "endComponentIndex": 307,
+        "endComponentIndex": 296,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-519",
         "endTerminalId": "Terminal_OR_GATE-538-input-1-1"
       },
       {
         "id": "wire744",
-        "startComponentIndex": 286,
+        "startComponentIndex": 275,
         "startTerminalIndex": 0,
-        "endComponentIndex": 305,
+        "endComponentIndex": 294,
         "endTerminalIndex": 1,
         "startTerminalId": "JUNCTION-517",
         "endTerminalId": "Terminal_OR_GATE-536-input-2-1"
@@ -16529,14 +16094,14 @@
         "id": "wire745",
         "startComponentIndex": 32,
         "startTerminalIndex": 1,
-        "endComponentIndex": 332,
+        "endComponentIndex": 321,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-159-output-1-1",
         "endTerminalId": "JUNCTION-563"
       },
       {
         "id": "wire747",
-        "startComponentIndex": 333,
+        "startComponentIndex": 322,
         "startTerminalIndex": 0,
         "endComponentIndex": 15,
         "endTerminalIndex": 0,
@@ -16545,9 +16110,9 @@
       },
       {
         "id": "wire749",
-        "startComponentIndex": 334,
+        "startComponentIndex": 323,
         "startTerminalIndex": 0,
-        "endComponentIndex": 333,
+        "endComponentIndex": 322,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-565",
         "endTerminalId": "JUNCTION-564"
@@ -16556,16 +16121,16 @@
         "id": "wire750",
         "startComponentIndex": 17,
         "startTerminalIndex": 0,
-        "endComponentIndex": 334,
+        "endComponentIndex": 323,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-144-input-1-1",
         "endTerminalId": "JUNCTION-565"
       },
       {
         "id": "wire752",
-        "startComponentIndex": 335,
+        "startComponentIndex": 324,
         "startTerminalIndex": 0,
-        "endComponentIndex": 334,
+        "endComponentIndex": 323,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-566",
         "endTerminalId": "JUNCTION-565"
@@ -16574,7 +16139,7 @@
         "id": "wire753",
         "startComponentIndex": 19,
         "startTerminalIndex": 0,
-        "endComponentIndex": 335,
+        "endComponentIndex": 324,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-146-input-1-1",
         "endTerminalId": "JUNCTION-566"
@@ -16583,25 +16148,25 @@
         "id": "wire754",
         "startComponentIndex": 28,
         "startTerminalIndex": 0,
-        "endComponentIndex": 336,
+        "endComponentIndex": 325,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-155-input-1-1",
         "endTerminalId": "JUNCTION-567"
       },
       {
         "id": "wire759",
-        "startComponentIndex": 332,
+        "startComponentIndex": 321,
         "startTerminalIndex": 0,
-        "endComponentIndex": 335,
+        "endComponentIndex": 324,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-563",
         "endTerminalId": "JUNCTION-566"
       },
       {
         "id": "wire760",
-        "startComponentIndex": 332,
+        "startComponentIndex": 321,
         "startTerminalIndex": 0,
-        "endComponentIndex": 337,
+        "endComponentIndex": 326,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-563",
         "endTerminalId": "JUNCTION-569"
@@ -16610,16 +16175,16 @@
         "id": "wire762",
         "startComponentIndex": 21,
         "startTerminalIndex": 0,
-        "endComponentIndex": 337,
+        "endComponentIndex": 326,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-148-input-1-1",
         "endTerminalId": "JUNCTION-569"
       },
       {
         "id": "wire763",
-        "startComponentIndex": 337,
+        "startComponentIndex": 326,
         "startTerminalIndex": 0,
-        "endComponentIndex": 338,
+        "endComponentIndex": 327,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-569",
         "endTerminalId": "JUNCTION-570"
@@ -16628,25 +16193,25 @@
         "id": "wire765",
         "startComponentIndex": 24,
         "startTerminalIndex": 0,
-        "endComponentIndex": 338,
+        "endComponentIndex": 327,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-151-input-1-1",
         "endTerminalId": "JUNCTION-570"
       },
       {
         "id": "wire766",
-        "startComponentIndex": 338,
+        "startComponentIndex": 327,
         "startTerminalIndex": 0,
-        "endComponentIndex": 339,
+        "endComponentIndex": 328,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-570",
         "endTerminalId": "JUNCTION-571"
       },
       {
         "id": "wire767",
-        "startComponentIndex": 339,
+        "startComponentIndex": 328,
         "startTerminalIndex": 0,
-        "endComponentIndex": 336,
+        "endComponentIndex": 325,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-571",
         "endTerminalId": "JUNCTION-567"
@@ -16655,7 +16220,7 @@
         "id": "wire768",
         "startComponentIndex": 26,
         "startTerminalIndex": 0,
-        "endComponentIndex": 339,
+        "endComponentIndex": 328,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-153-input-1-1",
         "endTerminalId": "JUNCTION-571"
@@ -16664,14 +16229,14 @@
         "id": "wire769",
         "startComponentIndex": 31,
         "startTerminalIndex": 1,
-        "endComponentIndex": 340,
+        "endComponentIndex": 329,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-158-output-1-1",
         "endTerminalId": "JUNCTION-572"
       },
       {
         "id": "wire771",
-        "startComponentIndex": 341,
+        "startComponentIndex": 330,
         "startTerminalIndex": 0,
         "endComponentIndex": 15,
         "endTerminalIndex": 1,
@@ -16680,9 +16245,9 @@
       },
       {
         "id": "wire773",
-        "startComponentIndex": 342,
+        "startComponentIndex": 331,
         "startTerminalIndex": 0,
-        "endComponentIndex": 341,
+        "endComponentIndex": 330,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-574",
         "endTerminalId": "JUNCTION-573"
@@ -16691,16 +16256,16 @@
         "id": "wire774",
         "startComponentIndex": 16,
         "startTerminalIndex": 1,
-        "endComponentIndex": 342,
+        "endComponentIndex": 331,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-143-input-2-1",
         "endTerminalId": "JUNCTION-574"
       },
       {
         "id": "wire780",
-        "startComponentIndex": 343,
+        "startComponentIndex": 332,
         "startTerminalIndex": 0,
-        "endComponentIndex": 342,
+        "endComponentIndex": 331,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-575",
         "endTerminalId": "JUNCTION-574"
@@ -16709,16 +16274,16 @@
         "id": "wire781",
         "startComponentIndex": 19,
         "startTerminalIndex": 1,
-        "endComponentIndex": 343,
+        "endComponentIndex": 332,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-146-input-2-1",
         "endTerminalId": "JUNCTION-575"
       },
       {
         "id": "wire783",
-        "startComponentIndex": 344,
+        "startComponentIndex": 333,
         "startTerminalIndex": 0,
-        "endComponentIndex": 343,
+        "endComponentIndex": 332,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-576",
         "endTerminalId": "JUNCTION-575"
@@ -16727,7 +16292,7 @@
         "id": "wire784",
         "startComponentIndex": 20,
         "startTerminalIndex": 1,
-        "endComponentIndex": 344,
+        "endComponentIndex": 333,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-147-input-2-1",
         "endTerminalId": "JUNCTION-576"
@@ -16736,25 +16301,25 @@
         "id": "wire785",
         "startComponentIndex": 27,
         "startTerminalIndex": 1,
-        "endComponentIndex": 345,
+        "endComponentIndex": 334,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-154-input-2-1",
         "endTerminalId": "JUNCTION-577"
       },
       {
         "id": "wire790",
-        "startComponentIndex": 340,
+        "startComponentIndex": 329,
         "startTerminalIndex": 0,
-        "endComponentIndex": 344,
+        "endComponentIndex": 333,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-572",
         "endTerminalId": "JUNCTION-576"
       },
       {
         "id": "wire791",
-        "startComponentIndex": 340,
+        "startComponentIndex": 329,
         "startTerminalIndex": 0,
-        "endComponentIndex": 346,
+        "endComponentIndex": 335,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-572",
         "endTerminalId": "JUNCTION-579"
@@ -16763,25 +16328,25 @@
         "id": "wire793",
         "startComponentIndex": 23,
         "startTerminalIndex": 1,
-        "endComponentIndex": 346,
+        "endComponentIndex": 335,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-150-input-2-1",
         "endTerminalId": "JUNCTION-579"
       },
       {
         "id": "wire794",
-        "startComponentIndex": 346,
+        "startComponentIndex": 335,
         "startTerminalIndex": 0,
-        "endComponentIndex": 347,
+        "endComponentIndex": 336,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-579",
         "endTerminalId": "JUNCTION-580"
       },
       {
         "id": "wire795",
-        "startComponentIndex": 347,
+        "startComponentIndex": 336,
         "startTerminalIndex": 0,
-        "endComponentIndex": 345,
+        "endComponentIndex": 334,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-580",
         "endTerminalId": "JUNCTION-577"
@@ -16790,7 +16355,7 @@
         "id": "wire796",
         "startComponentIndex": 26,
         "startTerminalIndex": 1,
-        "endComponentIndex": 347,
+        "endComponentIndex": 336,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-153-input-2-1",
         "endTerminalId": "JUNCTION-580"
@@ -16799,14 +16364,14 @@
         "id": "wire797",
         "startComponentIndex": 30,
         "startTerminalIndex": 1,
-        "endComponentIndex": 348,
+        "endComponentIndex": 337,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-157-output-1-1",
         "endTerminalId": "JUNCTION-581"
       },
       {
         "id": "wire799",
-        "startComponentIndex": 349,
+        "startComponentIndex": 338,
         "startTerminalIndex": 0,
         "endComponentIndex": 15,
         "endTerminalIndex": 2,
@@ -16815,9 +16380,9 @@
       },
       {
         "id": "wire801",
-        "startComponentIndex": 350,
+        "startComponentIndex": 339,
         "startTerminalIndex": 0,
-        "endComponentIndex": 349,
+        "endComponentIndex": 338,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-583",
         "endTerminalId": "JUNCTION-582"
@@ -16826,16 +16391,16 @@
         "id": "wire802",
         "startComponentIndex": 16,
         "startTerminalIndex": 2,
-        "endComponentIndex": 350,
+        "endComponentIndex": 339,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-143-input-3-1",
         "endTerminalId": "JUNCTION-583"
       },
       {
         "id": "wire804",
-        "startComponentIndex": 351,
+        "startComponentIndex": 340,
         "startTerminalIndex": 0,
-        "endComponentIndex": 350,
+        "endComponentIndex": 339,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-584",
         "endTerminalId": "JUNCTION-583"
@@ -16844,16 +16409,16 @@
         "id": "wire805",
         "startComponentIndex": 17,
         "startTerminalIndex": 2,
-        "endComponentIndex": 351,
+        "endComponentIndex": 340,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-144-input-3-1",
         "endTerminalId": "JUNCTION-584"
       },
       {
         "id": "wire807",
-        "startComponentIndex": 352,
+        "startComponentIndex": 341,
         "startTerminalIndex": 0,
-        "endComponentIndex": 351,
+        "endComponentIndex": 340,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-585",
         "endTerminalId": "JUNCTION-584"
@@ -16862,7 +16427,7 @@
         "id": "wire808",
         "startComponentIndex": 18,
         "startTerminalIndex": 2,
-        "endComponentIndex": 352,
+        "endComponentIndex": 341,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-145-input-3-1",
         "endTerminalId": "JUNCTION-585"
@@ -16871,25 +16436,25 @@
         "id": "wire809",
         "startComponentIndex": 25,
         "startTerminalIndex": 2,
-        "endComponentIndex": 353,
+        "endComponentIndex": 342,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-152-input-3-1",
         "endTerminalId": "JUNCTION-586"
       },
       {
         "id": "wire814",
-        "startComponentIndex": 348,
+        "startComponentIndex": 337,
         "startTerminalIndex": 0,
-        "endComponentIndex": 352,
+        "endComponentIndex": 341,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-581",
         "endTerminalId": "JUNCTION-585"
       },
       {
         "id": "wire815",
-        "startComponentIndex": 348,
+        "startComponentIndex": 337,
         "startTerminalIndex": 0,
-        "endComponentIndex": 354,
+        "endComponentIndex": 343,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-581",
         "endTerminalId": "JUNCTION-588"
@@ -16898,25 +16463,25 @@
         "id": "wire817",
         "startComponentIndex": 23,
         "startTerminalIndex": 2,
-        "endComponentIndex": 354,
+        "endComponentIndex": 343,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-150-input-3-1",
         "endTerminalId": "JUNCTION-588"
       },
       {
         "id": "wire818",
-        "startComponentIndex": 354,
+        "startComponentIndex": 343,
         "startTerminalIndex": 0,
-        "endComponentIndex": 355,
+        "endComponentIndex": 344,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-588",
         "endTerminalId": "JUNCTION-589"
       },
       {
         "id": "wire819",
-        "startComponentIndex": 355,
+        "startComponentIndex": 344,
         "startTerminalIndex": 0,
-        "endComponentIndex": 353,
+        "endComponentIndex": 342,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-589",
         "endTerminalId": "JUNCTION-586"
@@ -16925,7 +16490,7 @@
         "id": "wire820",
         "startComponentIndex": 24,
         "startTerminalIndex": 2,
-        "endComponentIndex": 355,
+        "endComponentIndex": 344,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-151-input-3-1",
         "endTerminalId": "JUNCTION-589"
@@ -16934,14 +16499,14 @@
         "id": "wire821",
         "startComponentIndex": 29,
         "startTerminalIndex": 1,
-        "endComponentIndex": 356,
+        "endComponentIndex": 345,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_INVERTER_GATE-156-output-1-1",
         "endTerminalId": "JUNCTION-590"
       },
       {
         "id": "wire823",
-        "startComponentIndex": 357,
+        "startComponentIndex": 346,
         "startTerminalIndex": 0,
         "endComponentIndex": 15,
         "endTerminalIndex": 3,
@@ -16950,9 +16515,9 @@
       },
       {
         "id": "wire825",
-        "startComponentIndex": 358,
+        "startComponentIndex": 347,
         "startTerminalIndex": 0,
-        "endComponentIndex": 357,
+        "endComponentIndex": 346,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-592",
         "endTerminalId": "JUNCTION-591"
@@ -16961,16 +16526,16 @@
         "id": "wire826",
         "startComponentIndex": 16,
         "startTerminalIndex": 3,
-        "endComponentIndex": 358,
+        "endComponentIndex": 347,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-143-input-4-1",
         "endTerminalId": "JUNCTION-592"
       },
       {
         "id": "wire828",
-        "startComponentIndex": 359,
+        "startComponentIndex": 348,
         "startTerminalIndex": 0,
-        "endComponentIndex": 358,
+        "endComponentIndex": 347,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-593",
         "endTerminalId": "JUNCTION-592"
@@ -16979,16 +16544,16 @@
         "id": "wire829",
         "startComponentIndex": 17,
         "startTerminalIndex": 3,
-        "endComponentIndex": 359,
+        "endComponentIndex": 348,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-144-input-4-1",
         "endTerminalId": "JUNCTION-593"
       },
       {
         "id": "wire831",
-        "startComponentIndex": 360,
+        "startComponentIndex": 349,
         "startTerminalIndex": 0,
-        "endComponentIndex": 359,
+        "endComponentIndex": 348,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-594",
         "endTerminalId": "JUNCTION-593"
@@ -16997,16 +16562,16 @@
         "id": "wire832",
         "startComponentIndex": 18,
         "startTerminalIndex": 3,
-        "endComponentIndex": 360,
+        "endComponentIndex": 349,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-145-input-4-1",
         "endTerminalId": "JUNCTION-594"
       },
       {
         "id": "wire834",
-        "startComponentIndex": 361,
+        "startComponentIndex": 350,
         "startTerminalIndex": 0,
-        "endComponentIndex": 360,
+        "endComponentIndex": 349,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-595",
         "endTerminalId": "JUNCTION-594"
@@ -17015,16 +16580,16 @@
         "id": "wire835",
         "startComponentIndex": 19,
         "startTerminalIndex": 3,
-        "endComponentIndex": 361,
+        "endComponentIndex": 350,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-146-input-4-1",
         "endTerminalId": "JUNCTION-595"
       },
       {
         "id": "wire837",
-        "startComponentIndex": 362,
+        "startComponentIndex": 351,
         "startTerminalIndex": 0,
-        "endComponentIndex": 361,
+        "endComponentIndex": 350,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-596",
         "endTerminalId": "JUNCTION-595"
@@ -17033,25 +16598,25 @@
         "id": "wire838",
         "startComponentIndex": 20,
         "startTerminalIndex": 3,
-        "endComponentIndex": 362,
+        "endComponentIndex": 351,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-147-input-4-1",
         "endTerminalId": "JUNCTION-596"
       },
       {
         "id": "wire839",
-        "startComponentIndex": 356,
+        "startComponentIndex": 345,
         "startTerminalIndex": 0,
-        "endComponentIndex": 363,
+        "endComponentIndex": 352,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-590",
         "endTerminalId": "JUNCTION-597"
       },
       {
         "id": "wire840",
-        "startComponentIndex": 363,
+        "startComponentIndex": 352,
         "startTerminalIndex": 0,
-        "endComponentIndex": 362,
+        "endComponentIndex": 351,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-597",
         "endTerminalId": "JUNCTION-596"
@@ -17060,14 +16625,14 @@
         "id": "wire841",
         "startComponentIndex": 22,
         "startTerminalIndex": 3,
-        "endComponentIndex": 363,
+        "endComponentIndex": 352,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-149-input-4-1",
         "endTerminalId": "JUNCTION-597"
       },
       {
         "id": "wire843",
-        "startComponentIndex": 364,
+        "startComponentIndex": 353,
         "startTerminalIndex": 0,
         "endComponentIndex": 32,
         "endTerminalIndex": 0,
@@ -17076,7 +16641,7 @@
       },
       {
         "id": "wire845",
-        "startComponentIndex": 365,
+        "startComponentIndex": 354,
         "startTerminalIndex": 0,
         "endComponentIndex": 16,
         "endTerminalIndex": 0,
@@ -17085,9 +16650,9 @@
       },
       {
         "id": "wire847",
-        "startComponentIndex": 366,
+        "startComponentIndex": 355,
         "startTerminalIndex": 0,
-        "endComponentIndex": 365,
+        "endComponentIndex": 354,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-600",
         "endTerminalId": "JUNCTION-599"
@@ -17096,16 +16661,16 @@
         "id": "wire848",
         "startComponentIndex": 18,
         "startTerminalIndex": 0,
-        "endComponentIndex": 366,
+        "endComponentIndex": 355,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-145-input-1-1",
         "endTerminalId": "JUNCTION-600"
       },
       {
         "id": "wire850",
-        "startComponentIndex": 367,
+        "startComponentIndex": 356,
         "startTerminalIndex": 0,
-        "endComponentIndex": 366,
+        "endComponentIndex": 355,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-601",
         "endTerminalId": "JUNCTION-600"
@@ -17114,7 +16679,7 @@
         "id": "wire851",
         "startComponentIndex": 20,
         "startTerminalIndex": 0,
-        "endComponentIndex": 367,
+        "endComponentIndex": 356,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-147-input-1-1",
         "endTerminalId": "JUNCTION-601"
@@ -17123,16 +16688,16 @@
         "id": "wire852",
         "startComponentIndex": 14,
         "startTerminalIndex": 0,
-        "endComponentIndex": 368,
+        "endComponentIndex": 357,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-141-input-1-1",
         "endTerminalId": "JUNCTION-602"
       },
       {
         "id": "wire857",
-        "startComponentIndex": 364,
+        "startComponentIndex": 353,
         "startTerminalIndex": 0,
-        "endComponentIndex": 367,
+        "endComponentIndex": 356,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-598",
         "endTerminalId": "JUNCTION-601"
@@ -17141,7 +16706,7 @@
         "id": "wire860",
         "startComponentIndex": 25,
         "startTerminalIndex": 0,
-        "endComponentIndex": 369,
+        "endComponentIndex": 358,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-152-input-1-1",
         "endTerminalId": "JUNCTION-604"
@@ -17150,25 +16715,25 @@
         "id": "wire861",
         "startComponentIndex": 23,
         "startTerminalIndex": 0,
-        "endComponentIndex": 370,
+        "endComponentIndex": 359,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-150-input-1-1",
         "endTerminalId": "JUNCTION-605"
       },
       {
         "id": "wire862",
-        "startComponentIndex": 370,
+        "startComponentIndex": 359,
         "startTerminalIndex": 0,
-        "endComponentIndex": 371,
+        "endComponentIndex": 360,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-605",
         "endTerminalId": "JUNCTION-606"
       },
       {
         "id": "wire867",
-        "startComponentIndex": 371,
+        "startComponentIndex": 360,
         "startTerminalIndex": 0,
-        "endComponentIndex": 372,
+        "endComponentIndex": 361,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-606",
         "endTerminalId": "JUNCTION-609"
@@ -17177,43 +16742,43 @@
         "id": "wire869",
         "startComponentIndex": 22,
         "startTerminalIndex": 0,
-        "endComponentIndex": 373,
+        "endComponentIndex": 362,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-149-input-1-1",
         "endTerminalId": "JUNCTION-611"
       },
       {
         "id": "wire870",
-        "startComponentIndex": 373,
+        "startComponentIndex": 362,
         "startTerminalIndex": 0,
-        "endComponentIndex": 374,
+        "endComponentIndex": 363,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-611",
         "endTerminalId": "JUNCTION-612"
       },
       {
         "id": "wire872",
-        "startComponentIndex": 364,
+        "startComponentIndex": 353,
         "startTerminalIndex": 0,
-        "endComponentIndex": 375,
+        "endComponentIndex": 364,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-598",
         "endTerminalId": "JUNCTION-614"
       },
       {
         "id": "wire873",
-        "startComponentIndex": 375,
+        "startComponentIndex": 364,
         "startTerminalIndex": 0,
-        "endComponentIndex": 372,
+        "endComponentIndex": 361,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-614",
         "endTerminalId": "JUNCTION-609"
       },
       {
         "id": "wire874",
-        "startComponentIndex": 374,
+        "startComponentIndex": 363,
         "startTerminalIndex": 0,
-        "endComponentIndex": 375,
+        "endComponentIndex": 364,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-612",
         "endTerminalId": "JUNCTION-614"
@@ -17222,14 +16787,14 @@
         "id": "wire875",
         "startComponentIndex": 35,
         "startTerminalIndex": 0,
-        "endComponentIndex": 376,
+        "endComponentIndex": 365,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-162-output-1-1",
         "endTerminalId": "JUNCTION-615"
       },
       {
         "id": "wire876",
-        "startComponentIndex": 376,
+        "startComponentIndex": 365,
         "startTerminalIndex": 0,
         "endComponentIndex": 31,
         "endTerminalIndex": 0,
@@ -17238,7 +16803,7 @@
       },
       {
         "id": "wire878",
-        "startComponentIndex": 377,
+        "startComponentIndex": 366,
         "startTerminalIndex": 0,
         "endComponentIndex": 17,
         "endTerminalIndex": 1,
@@ -17247,9 +16812,9 @@
       },
       {
         "id": "wire880",
-        "startComponentIndex": 378,
+        "startComponentIndex": 367,
         "startTerminalIndex": 0,
-        "endComponentIndex": 377,
+        "endComponentIndex": 366,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-617",
         "endTerminalId": "JUNCTION-616"
@@ -17258,25 +16823,25 @@
         "id": "wire881",
         "startComponentIndex": 18,
         "startTerminalIndex": 1,
-        "endComponentIndex": 378,
+        "endComponentIndex": 367,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-145-input-2-1",
         "endTerminalId": "JUNCTION-617"
       },
       {
         "id": "wire882",
-        "startComponentIndex": 376,
+        "startComponentIndex": 365,
         "startTerminalIndex": 0,
-        "endComponentIndex": 379,
+        "endComponentIndex": 368,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-615",
         "endTerminalId": "JUNCTION-618"
       },
       {
         "id": "wire883",
-        "startComponentIndex": 379,
+        "startComponentIndex": 368,
         "startTerminalIndex": 0,
-        "endComponentIndex": 378,
+        "endComponentIndex": 367,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-618",
         "endTerminalId": "JUNCTION-617"
@@ -17285,7 +16850,7 @@
         "id": "wire884",
         "startComponentIndex": 21,
         "startTerminalIndex": 1,
-        "endComponentIndex": 379,
+        "endComponentIndex": 368,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-148-input-2-1",
         "endTerminalId": "JUNCTION-618"
@@ -17294,7 +16859,7 @@
         "id": "wire885",
         "startComponentIndex": 22,
         "startTerminalIndex": 1,
-        "endComponentIndex": 380,
+        "endComponentIndex": 369,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-149-input-2-1",
         "endTerminalId": "JUNCTION-619"
@@ -17303,16 +16868,16 @@
         "id": "wire887",
         "startComponentIndex": 14,
         "startTerminalIndex": 1,
-        "endComponentIndex": 381,
+        "endComponentIndex": 370,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-141-input-2-1",
         "endTerminalId": "JUNCTION-620"
       },
       {
         "id": "wire892",
-        "startComponentIndex": 380,
+        "startComponentIndex": 369,
         "startTerminalIndex": 0,
-        "endComponentIndex": 376,
+        "endComponentIndex": 365,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-619",
         "endTerminalId": "JUNCTION-615"
@@ -17321,25 +16886,25 @@
         "id": "wire893",
         "startComponentIndex": 24,
         "startTerminalIndex": 1,
-        "endComponentIndex": 382,
+        "endComponentIndex": 371,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-151-input-2-1",
         "endTerminalId": "JUNCTION-622"
       },
       {
         "id": "wire894",
-        "startComponentIndex": 382,
+        "startComponentIndex": 371,
         "startTerminalIndex": 0,
-        "endComponentIndex": 383,
+        "endComponentIndex": 372,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-622",
         "endTerminalId": "JUNCTION-623"
       },
       {
         "id": "wire903",
-        "startComponentIndex": 384,
+        "startComponentIndex": 373,
         "startTerminalIndex": 0,
-        "endComponentIndex": 381,
+        "endComponentIndex": 370,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-627",
         "endTerminalId": "JUNCTION-620"
@@ -17348,7 +16913,7 @@
         "id": "wire904",
         "startComponentIndex": 28,
         "startTerminalIndex": 1,
-        "endComponentIndex": 384,
+        "endComponentIndex": 373,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-155-input-2-1",
         "endTerminalId": "JUNCTION-627"
@@ -17357,59 +16922,59 @@
         "id": "wire907",
         "startComponentIndex": 25,
         "startTerminalIndex": 1,
-        "endComponentIndex": 385,
+        "endComponentIndex": 374,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-152-input-2-1",
         "endTerminalId": "JUNCTION-630"
       },
       {
         "id": "wire910",
-        "startComponentIndex": 385,
+        "startComponentIndex": 374,
         "startTerminalIndex": 0,
-        "endComponentIndex": 384,
+        "endComponentIndex": 373,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-630",
         "endTerminalId": "JUNCTION-627"
       },
       {
         "id": "wire913",
-        "startComponentIndex": 383,
+        "startComponentIndex": 372,
         "startTerminalIndex": 0,
-        "endComponentIndex": 386,
+        "endComponentIndex": 375,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-623",
         "endTerminalId": "JUNCTION-633"
       },
       {
         "id": "wire914",
-        "startComponentIndex": 372,
+        "startComponentIndex": 361,
         "startTerminalIndex": 0,
-        "endComponentIndex": 369,
+        "endComponentIndex": 358,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-609",
         "endTerminalId": "JUNCTION-604"
       },
       {
         "id": "wire915",
-        "startComponentIndex": 380,
+        "startComponentIndex": 369,
         "startTerminalIndex": 0,
-        "endComponentIndex": 386,
+        "endComponentIndex": 375,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-619",
         "endTerminalId": "JUNCTION-633"
       },
       {
         "id": "wire916",
-        "startComponentIndex": 386,
+        "startComponentIndex": 375,
         "startTerminalIndex": 0,
-        "endComponentIndex": 385,
+        "endComponentIndex": 374,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-633",
         "endTerminalId": "JUNCTION-630"
       },
       {
         "id": "wire925",
-        "startComponentIndex": 364,
+        "startComponentIndex": 353,
         "startTerminalIndex": 0,
         "endComponentIndex": 36,
         "endTerminalIndex": 0,
@@ -17420,14 +16985,14 @@
         "id": "wire927",
         "startComponentIndex": 34,
         "startTerminalIndex": 0,
-        "endComponentIndex": 387,
+        "endComponentIndex": 376,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-161-output-1-1",
         "endTerminalId": "JUNCTION-639"
       },
       {
         "id": "wire930",
-        "startComponentIndex": 388,
+        "startComponentIndex": 377,
         "startTerminalIndex": 0,
         "endComponentIndex": 19,
         "endTerminalIndex": 2,
@@ -17436,9 +17001,9 @@
       },
       {
         "id": "wire932",
-        "startComponentIndex": 387,
+        "startComponentIndex": 376,
         "startTerminalIndex": 0,
-        "endComponentIndex": 389,
+        "endComponentIndex": 378,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-639",
         "endTerminalId": "JUNCTION-642"
@@ -17447,16 +17012,16 @@
         "id": "wire934",
         "startComponentIndex": 22,
         "startTerminalIndex": 2,
-        "endComponentIndex": 389,
+        "endComponentIndex": 378,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-149-input-3-1",
         "endTerminalId": "JUNCTION-642"
       },
       {
         "id": "wire935",
-        "startComponentIndex": 389,
+        "startComponentIndex": 378,
         "startTerminalIndex": 0,
-        "endComponentIndex": 390,
+        "endComponentIndex": 379,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-642",
         "endTerminalId": "JUNCTION-643"
@@ -17465,7 +17030,7 @@
         "id": "wire937",
         "startComponentIndex": 21,
         "startTerminalIndex": 2,
-        "endComponentIndex": 390,
+        "endComponentIndex": 379,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-148-input-3-1",
         "endTerminalId": "JUNCTION-643"
@@ -17474,50 +17039,50 @@
         "id": "wire938",
         "startComponentIndex": 20,
         "startTerminalIndex": 2,
-        "endComponentIndex": 391,
+        "endComponentIndex": 380,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-147-input-3-1",
         "endTerminalId": "JUNCTION-644"
       },
       {
         "id": "wire939",
-        "startComponentIndex": 391,
+        "startComponentIndex": 380,
         "startTerminalIndex": 0,
-        "endComponentIndex": 392,
+        "endComponentIndex": 381,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-644",
         "endTerminalId": "JUNCTION-645"
       },
       {
         "id": "wire941",
-        "startComponentIndex": 390,
+        "startComponentIndex": 379,
         "startTerminalIndex": 0,
-        "endComponentIndex": 393,
+        "endComponentIndex": 382,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-643",
         "endTerminalId": "JUNCTION-647"
       },
       {
         "id": "wire942",
-        "startComponentIndex": 393,
+        "startComponentIndex": 382,
         "startTerminalIndex": 0,
-        "endComponentIndex": 388,
+        "endComponentIndex": 377,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-647",
         "endTerminalId": "JUNCTION-640"
       },
       {
         "id": "wire943",
-        "startComponentIndex": 392,
+        "startComponentIndex": 381,
         "startTerminalIndex": 0,
-        "endComponentIndex": 393,
+        "endComponentIndex": 382,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-645",
         "endTerminalId": "JUNCTION-647"
       },
       {
         "id": "wire946",
-        "startComponentIndex": 394,
+        "startComponentIndex": 383,
         "startTerminalIndex": 0,
         "endComponentIndex": 14,
         "endTerminalIndex": 2,
@@ -17526,7 +17091,7 @@
       },
       {
         "id": "wire947",
-        "startComponentIndex": 387,
+        "startComponentIndex": 376,
         "startTerminalIndex": 0,
         "endComponentIndex": 30,
         "endTerminalIndex": 0,
@@ -17535,9 +17100,9 @@
       },
       {
         "id": "wire949",
-        "startComponentIndex": 395,
+        "startComponentIndex": 384,
         "startTerminalIndex": 0,
-        "endComponentIndex": 394,
+        "endComponentIndex": 383,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-650",
         "endTerminalId": "JUNCTION-649"
@@ -17546,16 +17111,16 @@
         "id": "wire950",
         "startComponentIndex": 28,
         "startTerminalIndex": 2,
-        "endComponentIndex": 395,
+        "endComponentIndex": 384,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-155-input-3-1",
         "endTerminalId": "JUNCTION-650"
       },
       {
         "id": "wire952",
-        "startComponentIndex": 396,
+        "startComponentIndex": 385,
         "startTerminalIndex": 0,
-        "endComponentIndex": 395,
+        "endComponentIndex": 384,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-651",
         "endTerminalId": "JUNCTION-650"
@@ -17564,25 +17129,25 @@
         "id": "wire953",
         "startComponentIndex": 27,
         "startTerminalIndex": 2,
-        "endComponentIndex": 396,
+        "endComponentIndex": 385,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-154-input-3-1",
         "endTerminalId": "JUNCTION-651"
       },
       {
         "id": "wire954",
-        "startComponentIndex": 387,
+        "startComponentIndex": 376,
         "startTerminalIndex": 0,
-        "endComponentIndex": 397,
+        "endComponentIndex": 386,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-639",
         "endTerminalId": "JUNCTION-652"
       },
       {
         "id": "wire955",
-        "startComponentIndex": 397,
+        "startComponentIndex": 386,
         "startTerminalIndex": 0,
-        "endComponentIndex": 396,
+        "endComponentIndex": 385,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-652",
         "endTerminalId": "JUNCTION-651"
@@ -17591,7 +17156,7 @@
         "id": "wire956",
         "startComponentIndex": 26,
         "startTerminalIndex": 2,
-        "endComponentIndex": 397,
+        "endComponentIndex": 386,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-153-input-3-1",
         "endTerminalId": "JUNCTION-652"
@@ -17600,14 +17165,14 @@
         "id": "wire957",
         "startComponentIndex": 33,
         "startTerminalIndex": 0,
-        "endComponentIndex": 398,
+        "endComponentIndex": 387,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_TOGGLE_SWITCH-160-output-1-1",
         "endTerminalId": "JUNCTION-653"
       },
       {
         "id": "wire958",
-        "startComponentIndex": 398,
+        "startComponentIndex": 387,
         "startTerminalIndex": 0,
         "endComponentIndex": 29,
         "endTerminalIndex": 0,
@@ -17616,18 +17181,18 @@
       },
       {
         "id": "wire959",
-        "startComponentIndex": 398,
+        "startComponentIndex": 387,
         "startTerminalIndex": 0,
-        "endComponentIndex": 399,
+        "endComponentIndex": 388,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-653",
         "endTerminalId": "JUNCTION-654"
       },
       {
         "id": "wire961",
-        "startComponentIndex": 399,
+        "startComponentIndex": 388,
         "startTerminalIndex": 0,
-        "endComponentIndex": 400,
+        "endComponentIndex": 389,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-654",
         "endTerminalId": "JUNCTION-656"
@@ -17636,23 +17201,23 @@
         "id": "wire963",
         "startComponentIndex": 23,
         "startTerminalIndex": 3,
-        "endComponentIndex": 401,
+        "endComponentIndex": 390,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-150-input-4-1",
         "endTerminalId": "JUNCTION-658"
       },
       {
         "id": "wire964",
-        "startComponentIndex": 401,
+        "startComponentIndex": 390,
         "startTerminalIndex": 0,
-        "endComponentIndex": 400,
+        "endComponentIndex": 389,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-658",
         "endTerminalId": "JUNCTION-656"
       },
       {
         "id": "wire966",
-        "startComponentIndex": 402,
+        "startComponentIndex": 391,
         "startTerminalIndex": 0,
         "endComponentIndex": 14,
         "endTerminalIndex": 3,
@@ -17661,9 +17226,9 @@
       },
       {
         "id": "wire968",
-        "startComponentIndex": 403,
+        "startComponentIndex": 392,
         "startTerminalIndex": 0,
-        "endComponentIndex": 402,
+        "endComponentIndex": 391,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-660",
         "endTerminalId": "JUNCTION-659"
@@ -17672,16 +17237,16 @@
         "id": "wire969",
         "startComponentIndex": 28,
         "startTerminalIndex": 3,
-        "endComponentIndex": 403,
+        "endComponentIndex": 392,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-155-input-4-1",
         "endTerminalId": "JUNCTION-660"
       },
       {
         "id": "wire971",
-        "startComponentIndex": 404,
+        "startComponentIndex": 393,
         "startTerminalIndex": 0,
-        "endComponentIndex": 403,
+        "endComponentIndex": 392,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-661",
         "endTerminalId": "JUNCTION-660"
@@ -17690,16 +17255,16 @@
         "id": "wire972",
         "startComponentIndex": 27,
         "startTerminalIndex": 3,
-        "endComponentIndex": 404,
+        "endComponentIndex": 393,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-154-input-4-1",
         "endTerminalId": "JUNCTION-661"
       },
       {
         "id": "wire974",
-        "startComponentIndex": 405,
+        "startComponentIndex": 394,
         "startTerminalIndex": 0,
-        "endComponentIndex": 404,
+        "endComponentIndex": 393,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-662",
         "endTerminalId": "JUNCTION-661"
@@ -17708,16 +17273,16 @@
         "id": "wire975",
         "startComponentIndex": 26,
         "startTerminalIndex": 3,
-        "endComponentIndex": 405,
+        "endComponentIndex": 394,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-153-input-4-1",
         "endTerminalId": "JUNCTION-662"
       },
       {
         "id": "wire976",
-        "startComponentIndex": 398,
+        "startComponentIndex": 387,
         "startTerminalIndex": 0,
-        "endComponentIndex": 406,
+        "endComponentIndex": 395,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-653",
         "endTerminalId": "JUNCTION-663"
@@ -17726,25 +17291,25 @@
         "id": "wire978",
         "startComponentIndex": 24,
         "startTerminalIndex": 3,
-        "endComponentIndex": 406,
+        "endComponentIndex": 395,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-151-input-4-1",
         "endTerminalId": "JUNCTION-663"
       },
       {
         "id": "wire979",
-        "startComponentIndex": 406,
+        "startComponentIndex": 395,
         "startTerminalIndex": 0,
-        "endComponentIndex": 407,
+        "endComponentIndex": 396,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-663",
         "endTerminalId": "JUNCTION-664"
       },
       {
         "id": "wire980",
-        "startComponentIndex": 407,
+        "startComponentIndex": 396,
         "startTerminalIndex": 0,
-        "endComponentIndex": 405,
+        "endComponentIndex": 394,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-664",
         "endTerminalId": "JUNCTION-662"
@@ -17753,25 +17318,25 @@
         "id": "wire981",
         "startComponentIndex": 25,
         "startTerminalIndex": 3,
-        "endComponentIndex": 407,
+        "endComponentIndex": 396,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-152-input-4-1",
         "endTerminalId": "JUNCTION-664"
       },
       {
         "id": "wire982",
-        "startComponentIndex": 369,
+        "startComponentIndex": 358,
         "startTerminalIndex": 0,
-        "endComponentIndex": 408,
+        "endComponentIndex": 397,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-604",
         "endTerminalId": "JUNCTION-665"
       },
       {
         "id": "wire983",
-        "startComponentIndex": 408,
+        "startComponentIndex": 397,
         "startTerminalIndex": 0,
-        "endComponentIndex": 368,
+        "endComponentIndex": 357,
         "endTerminalIndex": 0,
         "startTerminalId": "JUNCTION-665",
         "endTerminalId": "JUNCTION-602"
@@ -17780,7 +17345,7 @@
         "id": "wire984",
         "startComponentIndex": 27,
         "startTerminalIndex": 0,
-        "endComponentIndex": 408,
+        "endComponentIndex": 397,
         "endTerminalIndex": 0,
         "startTerminalId": "Terminal_AND_GATE-154-input-1-1",
         "endTerminalId": "JUNCTION-665"
@@ -17797,9 +17362,9 @@
   },
   "workspace": {
     "center": {
-      "x": -2.8939525544133975,
-      "y": -28.520245673920858
+      "x": -2.42613691179078,
+      "y": -23.76688637723473
     },
-    "zoom": 0.8166169912567633
+    "zoom": 0.24290293734965143
   }
 }
