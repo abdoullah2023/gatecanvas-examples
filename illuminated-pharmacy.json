@@ -1,0 +1,5185 @@
+{
+  "format": "digital-logic-simulator-project",
+  "version": 5,
+  "meta": {
+    "title": "Illuminated Pharmacy",
+    "createdAt": "2027-01-01T01:12:46.972Z",
+    "id": "illuminated-pharmacy",
+    "fileName": "illuminated-pharmacy",
+    "autoFileName": true,
+    "description": "",
+    "author": "",
+    "category": null,
+    "difficulty": null,
+    "tags": [],
+    "updatedAt": "2027-01-01T01:14:37.551Z"
+  },
+  "circuit": {
+    "components": [
+      {
+        "id": "BINARY_COUNTER-3",
+        "name": "BINARY_COUNTER",
+        "pos": {
+          "x": 4.005987239097481,
+          "y": 8.597014925373136
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-q": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": false
+            },
+            "input-reset": {
+              "active": false
+            },
+            "input-direction": {
+              "active": false
+            },
+            "input-enable": {
+              "active": false
+            }
+          },
+          "state": {
+            "bitWidth": 2,
+            "useBusMode": false,
+            "storedValues": [
+              0,
+              1
+            ],
+            "previousClockValue": 1
+          }
+        }
+      },
+      {
+        "id": "CLOCK-4",
+        "name": "CLOCK",
+        "pos": {
+          "x": 2.0559872390974814,
+          "y": 8.597014925373136
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "output-value": {
+              "maxExpandedTerminals": 1
+            }
+          },
+          "state": {
+            "bitWidth": 1,
+            "useBusMode": false,
+            "frequencyHz": 1,
+            "dutyCycle": 0.5,
+            "running": true
+          }
+        }
+      },
+      {
+        "id": "LED_MATRIX-38",
+        "name": "LED_MATRIX",
+        "pos": {
+          "x": 10.20598723909748,
+          "y": 8.597014925373136
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "input-row": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": true
+            },
+            "input-column": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": true
+            },
+            "input-row-select": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": true
+            },
+            "input-column-select": {
+              "maxExpandedTerminals": 8,
+              "useBusMode": true
+            }
+          },
+          "state": {
+            "rows": 16,
+            "columns": 16,
+            "pixelSize": 0.25,
+            "inputMode": "rows",
+            "useBusMode": true,
+            "onColor": "#22c55e",
+            "pixelShape": "square"
+          }
+        }
+      },
+      {
+        "id": "SUBCIRCUIT-71",
+        "name": "SUBCIRCUIT",
+        "pos": {
+          "x": 6.40598723909748,
+          "y": 8.597014925373136
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "size": 1,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "terminalsGroup": {
+            "port-INPUT-1-output-value": {
+              "maxExpandedTerminals": 2
+            },
+            "port-OUTPUT-39-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-41-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-43-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-45-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-47-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-49-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-51-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-53-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-55-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-57-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-59-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-61-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-63-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-65-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-67-input-value": {
+              "maxExpandedTerminals": 16
+            },
+            "port-OUTPUT-69-input-value": {
+              "maxExpandedTerminals": 16
+            }
+          },
+          "state": {
+            "definitionId": "subcircuit-1798766038642-1",
+            "runtimeState": [
+              {
+                "id": "INPUT-1",
+                "name": "INPUT",
+                "configuration": "v2:720619713",
+                "state": {
+                  "valueBits": [
+                    false,
+                    true
+                  ]
+                },
+                "transient": null
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-72",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 2.530987239097481,
+          "y": 8.597014925373136
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-73",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 2.530987239097481,
+          "y": 7.872014925373136
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      },
+      {
+        "id": "JUNCTION-74",
+        "name": "JUNCTION",
+        "pos": {
+          "x": 4.005987239097481,
+          "y": 7.872014925373136
+        },
+        "groupName": null,
+        "geometry": {
+          "hidden": false,
+          "locked": false,
+          "rotation": 0,
+          "terminalsInverted": false,
+          "terminalSidesInverted": {
+            "left": false,
+            "right": false,
+            "top": false,
+            "bottom": false
+          },
+          "state": {
+            "bitWidth": 1
+          }
+        }
+      }
+    ],
+    "simulationSemantics": "strict",
+    "pixelArtworks": [],
+    "subcircuitDefinitions": [
+      {
+        "id": "subcircuit-1798766038642-1",
+        "name": "Illuminated Pharmacy",
+        "shortLabel": "IP",
+        "longLabel": "Illuminated Pharmacy",
+        "description": "",
+        "category": "Subcircuits",
+        "width": 1.2,
+        "height": 2.4000000000000004,
+        "fillColor": "#7c9ed9",
+        "ports": [
+          {
+            "id": "port-INPUT-1-output-value",
+            "name": "FRAME",
+            "labels": {
+              "scalar": "inp1_{index}",
+              "bus": "inp1_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "input",
+            "side": "left",
+            "order": 0,
+            "bitWidth": 2,
+            "useBusMode": false,
+            "bindings": [
+              {
+                "componentId": "INPUT-1",
+                "terminalId": "Terminal_INPUT-1-output",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "INPUT-1",
+                "terminalId": "Terminal_INPUT-1-output-bit-1",
+                "terminalBit": 0,
+                "bitIndex": 1
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-39-input-value",
+            "name": "Row 0",
+            "labels": {
+              "scalar": "out1_{index}",
+              "bus": "out1_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 1,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-39",
+                "terminalId": "Terminal_OUTPUT-39-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-41-input-value",
+            "name": "Row 1",
+            "labels": {
+              "scalar": "out2_{index}",
+              "bus": "out2_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 2,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-41",
+                "terminalId": "Terminal_OUTPUT-41-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-43-input-value",
+            "name": "Row 2",
+            "labels": {
+              "scalar": "out3_{index}",
+              "bus": "out3_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 3,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-43",
+                "terminalId": "Terminal_OUTPUT-43-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-45-input-value",
+            "name": "Row 3",
+            "labels": {
+              "scalar": "out4_{index}",
+              "bus": "out4_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 4,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-45",
+                "terminalId": "Terminal_OUTPUT-45-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-47-input-value",
+            "name": "Row 4",
+            "labels": {
+              "scalar": "out5_{index}",
+              "bus": "out5_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 5,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-47",
+                "terminalId": "Terminal_OUTPUT-47-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-49-input-value",
+            "name": "Row 5",
+            "labels": {
+              "scalar": "out6_{index}",
+              "bus": "out6_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 6,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-49",
+                "terminalId": "Terminal_OUTPUT-49-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-51-input-value",
+            "name": "Row 6",
+            "labels": {
+              "scalar": "out7_{index}",
+              "bus": "out7_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 7,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-51",
+                "terminalId": "Terminal_OUTPUT-51-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-53-input-value",
+            "name": "Row 7",
+            "labels": {
+              "scalar": "out8_{index}",
+              "bus": "out8_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 8,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-53",
+                "terminalId": "Terminal_OUTPUT-53-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-55-input-value",
+            "name": "Row 8",
+            "labels": {
+              "scalar": "out9_{index}",
+              "bus": "out9_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 9,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-55",
+                "terminalId": "Terminal_OUTPUT-55-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-57-input-value",
+            "name": "Row 9",
+            "labels": {
+              "scalar": "out10_{index}",
+              "bus": "out10_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 10,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-57",
+                "terminalId": "Terminal_OUTPUT-57-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-59-input-value",
+            "name": "Row 10",
+            "labels": {
+              "scalar": "out11_{index}",
+              "bus": "out11_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 11,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-59",
+                "terminalId": "Terminal_OUTPUT-59-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-61-input-value",
+            "name": "Row 11",
+            "labels": {
+              "scalar": "out12_{index}",
+              "bus": "out12_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 12,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-61",
+                "terminalId": "Terminal_OUTPUT-61-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-63-input-value",
+            "name": "Row 12",
+            "labels": {
+              "scalar": "out13_{index}",
+              "bus": "out13_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 13,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-63",
+                "terminalId": "Terminal_OUTPUT-63-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-65-input-value",
+            "name": "Row 13",
+            "labels": {
+              "scalar": "out14_{index}",
+              "bus": "out14_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 14,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-65",
+                "terminalId": "Terminal_OUTPUT-65-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-67-input-value",
+            "name": "Row 14",
+            "labels": {
+              "scalar": "out15_{index}",
+              "bus": "out15_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 15,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-67",
+                "terminalId": "Terminal_OUTPUT-67-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          },
+          {
+            "id": "port-OUTPUT-69-input-value",
+            "name": "Row 15",
+            "labels": {
+              "scalar": "out16_{index}",
+              "bus": "out16_[{msb}:0]"
+            },
+            "labelMode": "automatic",
+            "direction": "output",
+            "side": "right",
+            "order": 16,
+            "bitWidth": 16,
+            "useBusMode": true,
+            "bindings": [
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 0,
+                "bitIndex": 0
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 1,
+                "bitIndex": 1
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 2,
+                "bitIndex": 2
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 3,
+                "bitIndex": 3
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 4,
+                "bitIndex": 4
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 5,
+                "bitIndex": 5
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 6,
+                "bitIndex": 6
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 7,
+                "bitIndex": 7
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 8,
+                "bitIndex": 8
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 9,
+                "bitIndex": 9
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 10,
+                "bitIndex": 10
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 11,
+                "bitIndex": 11
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 12,
+                "bitIndex": 12
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 13,
+                "bitIndex": 13
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 14,
+                "bitIndex": 14
+              },
+              {
+                "componentId": "OUTPUT-69",
+                "terminalId": "Terminal_OUTPUT-69-input",
+                "terminalBit": 15,
+                "bitIndex": 15
+              }
+            ]
+          }
+        ],
+        "circuit": {
+          "components": [
+            {
+              "id": "INPUT-1",
+              "name": "INPUT",
+              "pos": {
+                "x": 0,
+                "y": 0
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": false
+                  }
+                },
+                "state": {
+                  "bitWidth": 2,
+                  "useBusMode": false,
+                  "valueBits": [
+                    false,
+                    false
+                  ],
+                  "bitsPerRow": 2
+                }
+              }
+            },
+            {
+              "id": "TEXT-2",
+              "name": "TEXT",
+              "pos": {
+                "x": -1.2374999999999998,
+                "y": 0
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "FRAME",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "SPLITTER-5",
+              "name": "SPLITTER",
+              "pos": {
+                "x": 1.6875,
+                "y": 0
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 2,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": true,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "bus": {
+                    "maxExpandedTerminals": 1,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 2,
+                  "terminalSpacing": null,
+                  "centerInput": true,
+                  "flipX": false,
+                  "flipY": false
+                }
+              }
+            },
+            {
+              "id": "ROM-6",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 0
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 15",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      3,
+                      "0x1ff8"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-7",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 1.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 14",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      3,
+                      "0x1008"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-8",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 2.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 13",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      2,
+                      "0x7e0"
+                    ],
+                    [
+                      3,
+                      "0x17e8"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-9",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 3.5999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 12",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      2,
+                      "0x420"
+                    ],
+                    [
+                      3,
+                      "0xf42f"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-10",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 4.8
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 11",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0x180"
+                    ],
+                    [
+                      2,
+                      "0x5a0"
+                    ],
+                    [
+                      3,
+                      "0x85a1"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-11",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 10",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0x180"
+                    ],
+                    [
+                      2,
+                      "0x3dbc"
+                    ],
+                    [
+                      3,
+                      "0xbdbd"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-12",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 7.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 9",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0x180"
+                    ],
+                    [
+                      2,
+                      "0x2184"
+                    ],
+                    [
+                      3,
+                      "0xa185"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-13",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 8.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 8",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0xff0"
+                    ],
+                    [
+                      2,
+                      "0x2ff4"
+                    ],
+                    [
+                      3,
+                      "0xaff5"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-14",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 9.6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 7",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0xff0"
+                    ],
+                    [
+                      2,
+                      "0x2ff4"
+                    ],
+                    [
+                      3,
+                      "0xaff5"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-15",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 10.799999999999999
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 6",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0x180"
+                    ],
+                    [
+                      2,
+                      "0x2184"
+                    ],
+                    [
+                      3,
+                      "0xa185"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-16",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 11.999999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 5",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0x180"
+                    ],
+                    [
+                      2,
+                      "0x3dbc"
+                    ],
+                    [
+                      3,
+                      "0xbdbd"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-17",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 13.199999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 4",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      1,
+                      "0x180"
+                    ],
+                    [
+                      2,
+                      "0x5a0"
+                    ],
+                    [
+                      3,
+                      "0x85a1"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-18",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 14.399999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 3",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      2,
+                      "0x420"
+                    ],
+                    [
+                      3,
+                      "0xf42f"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-19",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 15.599999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 2",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      2,
+                      "0x7e0"
+                    ],
+                    [
+                      3,
+                      "0x17e8"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-20",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 16.799999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 1",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      3,
+                      "0x1008"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "ROM-21",
+              "name": "ROM",
+              "pos": {
+                "x": 4.1375,
+                "y": 17.999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "output-data": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  },
+                  "input-address": {
+                    "maxExpandedTerminals": 8,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "addressWidth": 2,
+                  "singleLocation": false,
+                  "useBusMode": true,
+                  "romDocumentName": "Pixel artwork Row 0",
+                  "romDocumentDescription": "",
+                  "romDisplayFormat": "hexadecimal",
+                  "words": [
+                    [
+                      3,
+                      "0x1ff8"
+                    ]
+                  ]
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-22",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 0
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-23",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 1.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-24",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 2.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-25",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 3.5999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-26",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 4.8
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-27",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-28",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 7.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-29",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 8.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-30",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 9.6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-31",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 10.799999999999999
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-32",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 11.999999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-33",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 13.199999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-34",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 14.399999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-35",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 15.599999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-36",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 16.799999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "JUNCTION-37",
+              "name": "JUNCTION",
+              "pos": {
+                "x": 2.6375,
+                "y": 17.999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "bitWidth": 1
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-39",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 17.999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-40",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.178489532470703,
+                "y": 17.999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 0",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-41",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 16.799999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-42",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.135935821533204,
+                "y": 16.799999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 1",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-43",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 15.599999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-44",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.170713653564453,
+                "y": 15.599999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 2",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-45",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 14.399999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-46",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.173448028564454,
+                "y": 14.399999999999997
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 3",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-47",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 13.199999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-48",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.178831329345703,
+                "y": 13.199999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 4",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-49",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 11.999999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-50",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.169346466064454,
+                "y": 11.999999999999998
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 5",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-51",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 10.799999999999999
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-52",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.174131622314453,
+                "y": 10.799999999999999
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 6",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-53",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 9.6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-54",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.162254180908203,
+                "y": 9.6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 7",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-55",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 8.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-56",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.174387969970704,
+                "y": 8.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 8",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-57",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 7.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-58",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.174131622314453,
+                "y": 7.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 9",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-59",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-60",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.253941192626954,
+                "y": 6
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 10",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-61",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 4.8
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-62",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.211387481689453,
+                "y": 4.8
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 11",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-63",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 3.5999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-64",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.246165313720704,
+                "y": 3.5999999999999996
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 12",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-65",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 2.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-66",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.248899688720703,
+                "y": 2.4
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 13",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-67",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 1.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-68",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.254282989501954,
+                "y": 1.2
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 14",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            },
+            {
+              "id": "OUTPUT-69",
+              "name": "OUTPUT",
+              "pos": {
+                "x": 8.825000000000001,
+                "y": 0
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "terminalsGroup": {
+                  "input-value": {
+                    "maxExpandedTerminals": 64,
+                    "useBusMode": true
+                  }
+                },
+                "state": {
+                  "bitWidth": 16,
+                  "useBusMode": true,
+                  "bitsPerRow": 8
+                }
+              }
+            },
+            {
+              "id": "TEXT-70",
+              "name": "TEXT",
+              "pos": {
+                "x": 11.244798126220704,
+                "y": 0
+              },
+              "groupName": null,
+              "geometry": {
+                "hidden": false,
+                "locked": false,
+                "rotation": 0,
+                "size": 1,
+                "terminalsInverted": false,
+                "terminalSidesInverted": {
+                  "left": false,
+                  "right": false,
+                  "top": false,
+                  "bottom": false
+                },
+                "state": {
+                  "text": "Row 15",
+                  "fontFamily": "Default",
+                  "fontSize": 0.35,
+                  "color": "#e9e9e9",
+                  "bold": true,
+                  "italic": false,
+                  "overline": false,
+                  "overlineRanges": []
+                }
+              }
+            }
+          ],
+          "wires": [
+            {
+              "id": "wire1",
+              "startComponentIndex": 0,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 2,
+              "endTerminalIndex": 1,
+              "startTerminalId": "Terminal_INPUT-1-output",
+              "endTerminalId": "Terminal_SPLITTER-5-bit-0"
+            },
+            {
+              "id": "wire2",
+              "startComponentIndex": 0,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 2,
+              "endTerminalIndex": 2,
+              "startTerminalId": "Terminal_INPUT-1-output-bit-1",
+              "endTerminalId": "Terminal_SPLITTER-5-bit-1"
+            },
+            {
+              "id": "wire3",
+              "startComponentIndex": 19,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 20,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-22",
+              "endTerminalId": "JUNCTION-23"
+            },
+            {
+              "id": "wire4",
+              "startComponentIndex": 20,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 21,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-23",
+              "endTerminalId": "JUNCTION-24"
+            },
+            {
+              "id": "wire5",
+              "startComponentIndex": 21,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 22,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-24",
+              "endTerminalId": "JUNCTION-25"
+            },
+            {
+              "id": "wire6",
+              "startComponentIndex": 22,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 23,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-25",
+              "endTerminalId": "JUNCTION-26"
+            },
+            {
+              "id": "wire7",
+              "startComponentIndex": 23,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 24,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-26",
+              "endTerminalId": "JUNCTION-27"
+            },
+            {
+              "id": "wire8",
+              "startComponentIndex": 24,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 25,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-27",
+              "endTerminalId": "JUNCTION-28"
+            },
+            {
+              "id": "wire9",
+              "startComponentIndex": 25,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 26,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-28",
+              "endTerminalId": "JUNCTION-29"
+            },
+            {
+              "id": "wire10",
+              "startComponentIndex": 26,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 27,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-29",
+              "endTerminalId": "JUNCTION-30"
+            },
+            {
+              "id": "wire11",
+              "startComponentIndex": 27,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 28,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-30",
+              "endTerminalId": "JUNCTION-31"
+            },
+            {
+              "id": "wire12",
+              "startComponentIndex": 28,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 29,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-31",
+              "endTerminalId": "JUNCTION-32"
+            },
+            {
+              "id": "wire13",
+              "startComponentIndex": 29,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 30,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-32",
+              "endTerminalId": "JUNCTION-33"
+            },
+            {
+              "id": "wire14",
+              "startComponentIndex": 30,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 31,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-33",
+              "endTerminalId": "JUNCTION-34"
+            },
+            {
+              "id": "wire15",
+              "startComponentIndex": 31,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 32,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-34",
+              "endTerminalId": "JUNCTION-35"
+            },
+            {
+              "id": "wire16",
+              "startComponentIndex": 32,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 33,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-35",
+              "endTerminalId": "JUNCTION-36"
+            },
+            {
+              "id": "wire17",
+              "startComponentIndex": 33,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 34,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-36",
+              "endTerminalId": "JUNCTION-37"
+            },
+            {
+              "id": "wire18",
+              "startComponentIndex": 2,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 19,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_SPLITTER-5-bus",
+              "endTerminalId": "JUNCTION-22"
+            },
+            {
+              "id": "wire19",
+              "startComponentIndex": 34,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 18,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-37",
+              "endTerminalId": "Terminal_ROM-21-input-address-bus"
+            },
+            {
+              "id": "wire20",
+              "startComponentIndex": 33,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 17,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-36",
+              "endTerminalId": "Terminal_ROM-20-input-address-bus"
+            },
+            {
+              "id": "wire21",
+              "startComponentIndex": 32,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 16,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-35",
+              "endTerminalId": "Terminal_ROM-19-input-address-bus"
+            },
+            {
+              "id": "wire22",
+              "startComponentIndex": 31,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 15,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-34",
+              "endTerminalId": "Terminal_ROM-18-input-address-bus"
+            },
+            {
+              "id": "wire23",
+              "startComponentIndex": 30,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 14,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-33",
+              "endTerminalId": "Terminal_ROM-17-input-address-bus"
+            },
+            {
+              "id": "wire24",
+              "startComponentIndex": 29,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 13,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-32",
+              "endTerminalId": "Terminal_ROM-16-input-address-bus"
+            },
+            {
+              "id": "wire25",
+              "startComponentIndex": 28,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 12,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-31",
+              "endTerminalId": "Terminal_ROM-15-input-address-bus"
+            },
+            {
+              "id": "wire26",
+              "startComponentIndex": 27,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 11,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-30",
+              "endTerminalId": "Terminal_ROM-14-input-address-bus"
+            },
+            {
+              "id": "wire27",
+              "startComponentIndex": 26,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 10,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-29",
+              "endTerminalId": "Terminal_ROM-13-input-address-bus"
+            },
+            {
+              "id": "wire28",
+              "startComponentIndex": 25,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 9,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-28",
+              "endTerminalId": "Terminal_ROM-12-input-address-bus"
+            },
+            {
+              "id": "wire29",
+              "startComponentIndex": 24,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 8,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-27",
+              "endTerminalId": "Terminal_ROM-11-input-address-bus"
+            },
+            {
+              "id": "wire30",
+              "startComponentIndex": 23,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 7,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-26",
+              "endTerminalId": "Terminal_ROM-10-input-address-bus"
+            },
+            {
+              "id": "wire31",
+              "startComponentIndex": 22,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 6,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-25",
+              "endTerminalId": "Terminal_ROM-9-input-address-bus"
+            },
+            {
+              "id": "wire32",
+              "startComponentIndex": 21,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 5,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-24",
+              "endTerminalId": "Terminal_ROM-8-input-address-bus"
+            },
+            {
+              "id": "wire33",
+              "startComponentIndex": 20,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 4,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-23",
+              "endTerminalId": "Terminal_ROM-7-input-address-bus"
+            },
+            {
+              "id": "wire34",
+              "startComponentIndex": 19,
+              "startTerminalIndex": 0,
+              "endComponentIndex": 3,
+              "endTerminalIndex": 0,
+              "startTerminalId": "JUNCTION-22",
+              "endTerminalId": "Terminal_ROM-6-input-address-bus"
+            },
+            {
+              "id": "wire35",
+              "startComponentIndex": 18,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 35,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-21-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-39-input"
+            },
+            {
+              "id": "wire36",
+              "startComponentIndex": 17,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 37,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-20-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-41-input"
+            },
+            {
+              "id": "wire37",
+              "startComponentIndex": 16,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 39,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-19-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-43-input"
+            },
+            {
+              "id": "wire38",
+              "startComponentIndex": 15,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 41,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-18-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-45-input"
+            },
+            {
+              "id": "wire39",
+              "startComponentIndex": 14,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 43,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-17-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-47-input"
+            },
+            {
+              "id": "wire40",
+              "startComponentIndex": 13,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 45,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-16-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-49-input"
+            },
+            {
+              "id": "wire41",
+              "startComponentIndex": 12,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 47,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-15-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-51-input"
+            },
+            {
+              "id": "wire42",
+              "startComponentIndex": 11,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 49,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-14-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-53-input"
+            },
+            {
+              "id": "wire43",
+              "startComponentIndex": 10,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 51,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-13-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-55-input"
+            },
+            {
+              "id": "wire44",
+              "startComponentIndex": 9,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 53,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-12-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-57-input"
+            },
+            {
+              "id": "wire45",
+              "startComponentIndex": 8,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 55,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-11-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-59-input"
+            },
+            {
+              "id": "wire46",
+              "startComponentIndex": 7,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 57,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-10-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-61-input"
+            },
+            {
+              "id": "wire47",
+              "startComponentIndex": 6,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 59,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-9-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-63-input"
+            },
+            {
+              "id": "wire48",
+              "startComponentIndex": 5,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 61,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-8-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-65-input"
+            },
+            {
+              "id": "wire49",
+              "startComponentIndex": 4,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 63,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-7-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-67-input"
+            },
+            {
+              "id": "wire50",
+              "startComponentIndex": 3,
+              "startTerminalIndex": 1,
+              "endComponentIndex": 65,
+              "endTerminalIndex": 0,
+              "startTerminalId": "Terminal_ROM-6-output-data-bus",
+              "endTerminalId": "Terminal_OUTPUT-69-input"
+            }
+          ],
+          "nextComponentId": 71,
+          "selectedComponentIds": []
+        },
+        "revision": 2
+      }
+    ],
+    "wires": [
+      {
+        "id": "wire51",
+        "startComponentIndex": 1,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 4,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_CLOCK-4-output",
+        "endTerminalId": "JUNCTION-72"
+      },
+      {
+        "id": "wire52",
+        "startComponentIndex": 4,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 5,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-72",
+        "endTerminalId": "JUNCTION-73"
+      },
+      {
+        "id": "wire53",
+        "startComponentIndex": 5,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 6,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-73",
+        "endTerminalId": "JUNCTION-74"
+      },
+      {
+        "id": "wire54",
+        "startComponentIndex": 6,
+        "startTerminalIndex": 0,
+        "endComponentIndex": 0,
+        "endTerminalIndex": 0,
+        "startTerminalId": "JUNCTION-74",
+        "endTerminalId": "Terminal_BINARY_COUNTER-3-input-clock"
+      },
+      {
+        "id": "wire55",
+        "startComponentIndex": 0,
+        "startTerminalIndex": 1,
+        "endComponentIndex": 3,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_BINARY_COUNTER-3-output-q-0",
+        "endTerminalId": "Terminal_SUBCIRCUIT-71-port-INPUT-1-output-value-0"
+      },
+      {
+        "id": "wire56",
+        "startComponentIndex": 0,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 3,
+        "endTerminalIndex": 1,
+        "startTerminalId": "Terminal_BINARY_COUNTER-3-output-q-1",
+        "endTerminalId": "Terminal_SUBCIRCUIT-71-port-INPUT-1-output-value-1"
+      },
+      {
+        "id": "wire57",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 2,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 0,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-39-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-0-bus"
+      },
+      {
+        "id": "wire58",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 3,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 1,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-41-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-1-bus"
+      },
+      {
+        "id": "wire59",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 4,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 2,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-43-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-2-bus"
+      },
+      {
+        "id": "wire60",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 5,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 3,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-45-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-3-bus"
+      },
+      {
+        "id": "wire61",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 6,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 4,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-47-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-4-bus"
+      },
+      {
+        "id": "wire62",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 7,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 5,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-49-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-5-bus"
+      },
+      {
+        "id": "wire63",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 8,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 6,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-51-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-6-bus"
+      },
+      {
+        "id": "wire64",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 9,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 7,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-53-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-7-bus"
+      },
+      {
+        "id": "wire65",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 10,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 8,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-55-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-8-bus"
+      },
+      {
+        "id": "wire66",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 11,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 9,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-57-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-9-bus"
+      },
+      {
+        "id": "wire67",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 12,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 10,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-59-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-10-bus"
+      },
+      {
+        "id": "wire68",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 13,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 11,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-61-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-11-bus"
+      },
+      {
+        "id": "wire69",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 14,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 12,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-63-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-12-bus"
+      },
+      {
+        "id": "wire70",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 15,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 13,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-65-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-13-bus"
+      },
+      {
+        "id": "wire71",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 16,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 14,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-67-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-14-bus"
+      },
+      {
+        "id": "wire72",
+        "startComponentIndex": 3,
+        "startTerminalIndex": 17,
+        "endComponentIndex": 2,
+        "endTerminalIndex": 15,
+        "startTerminalId": "Terminal_SUBCIRCUIT-71-port-OUTPUT-69-input-value-bus",
+        "endTerminalId": "Terminal_LED_MATRIX-38-input-row-15-bus"
+      }
+    ],
+    "nextComponentId": 75,
+    "selectedComponentIds": [],
+    "componentState": {
+      "hiddenGroups": [],
+      "lockedGroups": [],
+      "nextHiddenGroupId": 1,
+      "nextLockedGroupId": 1
+    }
+  },
+  "workspace": {
+    "center": {
+      "x": 8.24648782702456,
+      "y": 7.037033143199022
+    },
+    "zoom": 0.9560539538087091
+  }
+}
