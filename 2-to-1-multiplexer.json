@@ -10,7 +10,8 @@
   "meta": {
     "title": "2-to-1 Multiplexer",
     "createdAt": "2027-01-02T13:08:07.606Z",
-    "id": "adea2306-55d0-452e-aa19-5a92fead3eb9",
+    "id": "2-to-1-multiplexer",
+    "published": true,
     "fileName": "2-to-1-multiplexer",
     "autoFileName": true,
     "description": "A multiplexer (MUX) lets you choose which of two inputs controls the output light Y. The bottom switch S₀ starts at 1, so it selects I₁ and the light is on. Set S₀ to 0 to select I₀. The light turns off because I₀ is 0. Now turn on I₀ to light it again. In the formula, the bar means NOT, the dot means AND and the plus sign means OR.",

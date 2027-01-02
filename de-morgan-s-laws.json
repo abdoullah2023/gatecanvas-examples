@@ -10,7 +10,8 @@
   "meta": {
     "title": "De Morgan’s Laws",
     "createdAt": "2027-01-02T13:14:27.509Z",
-    "id": "03082875-45e6-4c73-8df6-c8db034068e1",
+    "id": "de-morgan-s-laws",
+    "published": true,
     "fileName": "de-morgan-s-laws",
     "autoFileName": true,
     "description": "Each row shows two ways to get the same answer from A and B. Each Y₁ light comes on when at least one of its switches is off. Each Y₂ light needs both switches off. Turn off both A switches in the bottom row. Both Y₂ lights come on because both B switches are already off. In the formulas, · means AND, + means OR and a bar means NOT.",
